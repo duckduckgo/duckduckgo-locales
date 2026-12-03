@@ -2,15 +2,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: DuckDuckGo-1.0\n"
-"Last-Translator: Community\n"
-"Language-Team: DuckDuckGo Community <community@duckduckgo.com>\n"
 "POT-Creation-Date: 2019-01-16 23:42-0500\n"
 "PO-Revision-Date: 2019-01-16 23:42-0500\n"
+"Last-Translator: Community\n"
+"Language-Team: DuckDuckGo Community <community@duckduckgo.com>\n"
 "Language: pl_PL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
 
 # smartling.gettext_line_width = normalized : 79
 # smartling.placeholder_format=C
@@ -134,6 +135,12 @@ msgstr "Zablokowane próby przez DuckDuckGo w ciągu ostatnich 24 godzin: %1$s"
 #. A label that indicates a specific search result has been blocked by the safe search filter. The placeholder value is the name of the search result that was blocked.
 msgid "%s blocked by safe search."
 msgstr "%1$s – zablokowane przez Bezpieczne Wyszukiwanie."
+
+# smartling.placeholder_format=C
+#. Small label at the top of a popover promoting Duck.ai, DuckDuckGo's private AI chat, shown on search results when someone searches for an AI chatbot. Says that Duck.ai is made by DuckDuckGo. The first placeholder is 'Duck.ai', the second is 'DuckDuckGo'. Example: 'Duck.ai by DuckDuckGo'. Keep it short: it sits between the card edge and a close button.
+msgctxt "Duck.ai Promo Popover"
+msgid "%s by %s"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Label that's displayed next to a calories count below a web search result.
@@ -374,7 +381,8 @@ msgstr "Rankingi %1$s nie są jeszcze dostępne"
 #. Dismissible banner inside the chat input on a new chat when Opus is selected (any reasoning mode). The first placeholder is the model short name in bold (e.g. 'Opus 4.8'). The second is a 'Learn More' link to the usage-limits help page (currently hidden until the URL is final). Example: '<strong>Opus 4.8</strong> uses limits 2-5x faster than other models. <a>Learn More</a>'.
 msgctxt "Dismissible new-chat banner when Opus is selected"
 msgid "%s reaches usage limits 2-5x sooner than basic models. %s"
-msgstr "%1$s osiąga limity użycia 2-5 razy szybciej niż podstawowe modele. %2$s"
+msgstr ""
+"%1$s osiąga limity użycia 2-5 razy szybciej niż podstawowe modele. %2$s"
 
 # smartling.placeholder_format=C
 #. Warning text shown when approaching the dictation recording time limit. %s is replaced with the time remaining (e.g. '1:00').
@@ -531,6 +539,12 @@ msgstr ""
 "bezpłatną ofertę”."
 
 # smartling.placeholder_format=C
+#. Shows which clarifying question is displayed out of how many. The first %s is the current question number, the second %s is the total number of questions, e.g. 1/3.
+msgctxt "Progress counter on a Duck.ai question card, e.g. 1/3"
+msgid "%s/%s"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Instructions on which buttons and options the user has to click in order to add the DuckDuckGo extension to their browser.
 msgctxt "install-duckduckgo"
 msgid "%sClick %sAdd%sCheck %sAllow%s, then click %sOkay%s"
@@ -614,7 +628,8 @@ msgstr ""
 #. Tells the user to press and hold the DuckDuckGo app icon. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "%sLong-press%s the DuckDuckGo app icon on the home screen"
-msgstr "%1$sNaciśnij i przytrzymaj%2$s ikonę aplikacji DuckDuckGo na ekranie głównym"
+msgstr ""
+"%1$sNaciśnij i przytrzymaj%2$s ikonę aplikacji DuckDuckGo na ekranie głównym"
 
 # smartling.placeholder_format=C
 #. A message displayed when there is an error loading content or no results on requery
@@ -1037,7 +1052,8 @@ msgstr "Osiągnięto limit 6 godzin użytkowania."
 #. Displayed when the user has reached a fixed 6-hour Duck.ai usage limit. %s is the reset date/time formatted in the user's locale and reads as 'after <date/time>', e.g. 'after May 7, 2026, 5:00 PM'.
 msgctxt "Error message for fixed-window Duck.ai usage limit"
 msgid "6-hour usage limit reached. You can continue this chat after %s."
-msgstr "Osiągnięto limit 6 godzin użytkowania. Możesz kontynuować tę rozmowę po %1$s."
+msgstr ""
+"Osiągnięto limit 6 godzin użytkowania. Możesz kontynuować tę rozmowę po %1$s."
 
 # smartling.placeholder_format=C
 #. Displayed when the user has reached a bypassable 6-hour Duck.ai usage limit and can opt in to continue using the daily limit.
@@ -1190,8 +1206,8 @@ msgstr ""
 "Funkcja AI Chat umożliwia prowadzenie anonimowych rozmów z modelami czatu AI "
 "oferowanymi przez inne firmy. Wyłączenie tej opcji spowoduje ukrycie funkcji "
 "AI Chat w DuckDuckGo Search. Nawet w przypadku wyłączenia tego ustawienia "
-"możesz uzyskać dostęp do funkcji AI Chat na stronie "
-"%1$sduckduckgo.com/aichat%2$s."
+"możesz uzyskać dostęp do funkcji AI Chat na stronie %1$sduckduckgo.com/"
+"aichat%2$s."
 
 # smartling.placeholder_format=C
 #. A label for a setting that appears on a menu, used to control global AI features settings.
@@ -1332,6 +1348,12 @@ msgstr "Przerwany"
 #. It is not "About DuckDuckGo".
 msgid "About"
 msgstr "O nas"
+
+# smartling.placeholder_format=C
+#. Section heading in redesigned About IA for section showing general overview. Translate as a short heading meaning 'about' or 'overview' not 'About DuckDuckGo'
+msgctxt "Section heading in redesigned About IA"
+msgid "About"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Label for the 'About' item in the Search Assist overflow menu. Opens the 'About AI-Assisted Answers' explainer modal.
@@ -1681,6 +1703,14 @@ msgctxt ""
 "CTA button and icon toggle tooltip)"
 msgid "Add Page Content"
 msgstr "Dodaj zawartość strony"
+
+# smartling.placeholder_format=C
+#. Title-case label for the screenshot option in the attach dropdown menu. Opens a submenu of capture modes, or the browser's screen picker when only one mode exists.
+msgctxt ""
+"Attach dropdown menu item that captures a screenshot and attaches it to the "
+"AI chat message"
+msgid "Add Screenshot"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Title-case label for the tab-picker option in the attach dropdown menu.
@@ -2323,7 +2353,8 @@ msgstr "Usunąć również dane z serwera?"
 #. Explains that DuckDuckGo is available for multiple devices.
 msgctxt "mobile promotion on desktop"
 msgid "Also search privately on your iPad, iPhone, or Android!"
-msgstr "Możesz też wyszukiwać prywatnie na swoim iPadzie, iPhonie oraz Androidzie!"
+msgstr ""
+"Możesz też wyszukiwać prywatnie na swoim iPadzie, iPhonie oraz Androidzie!"
 
 # smartling.placeholder_format=C
 #. Keyboard shortcut for Duck.ai
@@ -2414,7 +2445,8 @@ msgctxt ""
 "Explanation of the AI chats key ID line on the Duck.ai sync diagnostics "
 "screen"
 msgid "An ID for the key that encrypts your synced chats, not the key itself"
-msgstr "Identyfikator klucza szyfrującego zsynchronizowane czaty, a nie sam klucz"
+msgstr ""
+"Identyfikator klucza szyfrującego zsynchronizowane czaty, a nie sam klucz"
 
 # smartling.placeholder_format=C
 #. Link text to the Duck.ai help pages, inserted at the start of DUCKCHAT_BONUS_MODAL_DISCLAIMER_ANONYMIZED_ID. Example: '<a>An anonymized ID</a> is used to manage your extra limits.'
@@ -2534,7 +2566,8 @@ msgstr ""
 # smartling.placeholder_format=C
 #. Body of the confirmation shown before pairing with a code from a link. 'Another device' is the device whose pairing code is in the link
 msgid "Another device will be able to access your synced Duck.ai chats."
-msgstr "Inne urządzenie będzie mieć dostęp do zsynchronizowanych czatów Duck.ai."
+msgstr ""
+"Inne urządzenie będzie mieć dostęp do zsynchronizowanych czatów Duck.ai."
 
 # smartling.placeholder_format=C
 #. Instant Answer tab name
@@ -2846,6 +2879,12 @@ msgstr "Zapytaj AI Chat o co chcesz"
 msgctxt "Tooltip text in duckbar tab"
 msgid "Ask AI privately"
 msgstr "Zapytaj AI prywatnie"
+
+# smartling.placeholder_format=C
+#. Button in a popover promoting Duck.ai, DuckDuckGo's private AI chat. Opens Duck.ai, where the user can ask an AI chatbot any question.
+msgctxt "Duck.ai Promo Popover"
+msgid "Ask Anything"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Label of the search results tab that sends the user's search to Duck.ai, the private AI chat. A short call to action: ask Duck.ai the question just searched for. Keep it short, like the other tab labels (All, Images, News).
@@ -3183,7 +3222,8 @@ msgstr ""
 # smartling.placeholder_format=C
 #. Disclaimer for the duckassist instant answer (based on generative AI) on mobile
 msgid "Auto-generated from sources. May be inaccurate."
-msgstr "Generowane automatycznie na podstawie źródeł. Może zawierać nieścisłości."
+msgstr ""
+"Generowane automatycznie na podstawie źródeł. Może zawierać nieścisłości."
 
 # smartling.placeholder_format=C
 msgctxt "settings"
@@ -3408,10 +3448,22 @@ msgid "Batch actions toolbar"
 msgstr "Pasek narzędzi działań zbiorczych"
 
 # smartling.placeholder_format=C
+#. Accessible name of a small bathtub in a corner of the search results page, with Dax the DuckDuckGo duck and toy rubber ducks in the water. Pressing it makes Dax dunk under the water and splash.
+msgid "Bath time. Press to splash."
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Cricket scorecard batting column header
 msgctxt "Sports module"
 msgid "Batter"
 msgstr "Pałkarz"
+
+# smartling.placeholder_format=C
+#. Shown in place of the model name on an AI answer that asks the user a few clarifying questions on a card before it answers. The short lead-in the AI wrote follows under it.
+msgctxt ""
+"Label above the lead-in of a Duck.ai answer that asks clarifying questions"
+msgid "Before I continue..."
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Placeholder text displayed while the assistant waits for the user to choose an action.
@@ -3600,7 +3652,8 @@ msgstr "Zablokuj tę witrynę we wszystkich wynikach"
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
 msgid "Block trackers and take control of your personal data"
-msgstr "Zablokuj skrypty śledzące i przejmij kontrolę nad swoimi danymi osobowymi"
+msgstr ""
+"Zablokuj skrypty śledzące i przejmij kontrolę nad swoimi danymi osobowymi"
 
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
@@ -3950,7 +4003,8 @@ msgstr "Burundi"
 #. The first %s is the action button label ('Continue'). The second %s is a clickable link with the text 'Privacy Policy and Terms of Service' that opens the policy in a new tab.
 msgctxt "Body copy of terms-of-service decision card on Duck.ai"
 msgid "By clicking '%s' you agree to our %s."
-msgstr "Klikając przycisk „%1$s”, akceptujesz postanowienia naszego dokumentu %2$s."
+msgstr ""
+"Klikając przycisk „%1$s”, akceptujesz postanowienia naszego dokumentu %2$s."
 
 # smartling.placeholder_format=C
 #. Text stating agreement to Duck.ai Privacy Policy and Terms of Service. Variables used to link to the Privacy Policy and Terms of Service content. Example: 'By clicking “Agree and Continue,” you accept Duck.ai’s Privacy Policy and Terms of Service.'
@@ -4399,7 +4453,8 @@ msgstr "Zmienia sposób wyświetlania adresów URL wyników"
 #. This is the description of a user setting
 msgctxt "settings"
 msgid "Changes how the header is displayed and its behavior as you scroll"
-msgstr "Zmienia sposób wyświetlania nagłówka i jego zachowanie podczas przewijania"
+msgstr ""
+"Zmienia sposób wyświetlania nagłówka i jego zachowanie podczas przewijania"
 
 # smartling.placeholder_format=C
 #. http://i.imgur.com/mcZdcaF.png
@@ -4418,7 +4473,8 @@ msgstr "Zmienia kolor tła na całej stronie"
 msgctxt "settings"
 msgid ""
 "Changes the background color of results on hover, modules, and dropdown menus"
-msgstr "Zmienia kolor tła wyników po najechaniu kursorem, modułów i rozwijanych menu"
+msgstr ""
+"Zmienia kolor tła wyników po najechaniu kursorem, modułów i rozwijanych menu"
 
 # smartling.placeholder_format=C
 #. http://i.imgur.com/NdpkbY0.png
@@ -4551,8 +4607,8 @@ msgstr ""
 "rozmów z zewnętrznymi modelami czatu AI, obsługującymi modele OpenAI, "
 "Anthropic i inne. Wyłączenie tej opcji spowoduje ukrycie przycisków czatu i "
 "linków w DuckDuckGo Search. Nawet w przypadku wyłączenia tego ustawienia "
-"możesz uzyskać dostęp do czatu, przechodząc pod adres "
-"%1$shttps://duck.ai%2$s bezpośrednio."
+"możesz uzyskać dostęp do czatu, przechodząc pod adres %1$shttps://duck."
+"ai%2$s bezpośrednio."
 
 # smartling.placeholder_format=C
 #. Text for the switch label that enables or disables the Chat History feature, a feature that stores the user's chats.
@@ -5636,6 +5692,12 @@ msgid "Close pinned chats onboarding"
 msgstr "Zamknij przypięte czaty dotyczące rozpoczęcia pracy"
 
 # smartling.placeholder_format=C
+#. Screen reader label for the X button that closes the card of clarifying questions the AI asks before answering. Closing keeps the answers given so far.
+msgctxt "Accessible label of the close button on a Duck.ai question card"
+msgid "Close questions"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Accessibility label for the close button in the chat search bar, which exits search mode and clears the query.
 msgctxt ""
 "Accessibility label for the button that exits chat search mode in Duck.ai"
@@ -6064,7 +6126,8 @@ msgstr "Kontynuuj z tą odpowiedzią"
 #. Description in the first tooltip shown when the user selects the 'Delete a chat' onboarding step. The Fire Button is DuckDuckGo's control for deleting a chat from history.
 msgctxt "Product-tour tooltip description"
 msgid "Continue recent chats here. Or delete them with the fire button."
-msgstr "Kontynuuj ostatnie czaty tutaj. Możesz też usunąć je przyciskiem Fire Button."
+msgstr ""
+"Kontynuuj ostatnie czaty tutaj. Możesz też usunąć je przyciskiem Fire Button."
 
 # smartling.placeholder_format=C
 #. In the context of an AI Chat, tooltip text for the button that allows the user to select an existing response from an AI model and continue the conversation with that AI model.
@@ -6338,6 +6401,13 @@ msgid "Costa Rica"
 msgstr "Kostaryka"
 
 # smartling.placeholder_format=C
+#. Inline error after a screenshot attempt fails. Not shown when the user cancels.
+msgctxt ""
+"Error message shown under the AI chat input when taking a screenshot failed"
+msgid "Couldn't capture screenshot"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Inline error shown on the recovery code screen when exportSyncSettings rejects.
 msgctxt "Error message when the recovery code fails to generate"
 msgid "Couldn't load your recovery code. Please close this and try again."
@@ -6467,7 +6537,8 @@ msgctxt "Share modal info bullet about public access"
 msgid ""
 "Creates a copy of the chat that can be viewed and saved by anyone who opens "
 "the link."
-msgstr "Tworzy kopię czatu, którą może wyświetlić i zapisać każdy, kto otworzy link."
+msgstr ""
+"Tworzy kopię czatu, którą może wyświetlić i zapisać każdy, kto otworzy link."
 
 # smartling.placeholder_format=C
 #. Explains that anyone with the link can view the shared copy.
@@ -6721,7 +6792,8 @@ msgstr "Osiągnięto dzienny limit"
 #. Displayed when the user has reached a fixed daily Duck.ai usage limit. %s is the reset date/time formatted in the user's locale and reads as 'after <date/time>', e.g. 'after May 7, 2026, 5:00 PM'.
 msgctxt "Error message for fixed-window Duck.ai usage limit"
 msgid "Daily usage limit reached. You can continue this chat after %s."
-msgstr "Osiągnięto dzienny limit użycia. Możesz kontynuować tę rozmowę po %1$s."
+msgstr ""
+"Osiągnięto dzienny limit użycia. Możesz kontynuować tę rozmowę po %1$s."
 
 # smartling.placeholder_format=C
 #. Displayed when the user has reached a bypassable daily Duck.ai usage limit and can opt in to continue using the weekly limit.
@@ -6825,6 +6897,16 @@ msgstr "Zakres dat"
 #. Drawn on the board of 'Dax Bricks', a small brick-breaking game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for a moment at the top when the player catches a falling power-up that puts a barrier under the plank (the paddle); it saves the next bread crumb (ball) that falls, then breaks.
 msgid "Dax shield!"
 msgstr "Tarcza Daxa!"
+
+# smartling.placeholder_format=C
+#. Accessible name of a small still drawing in a corner of the search results page, for people who turned off motion on their device: Dax, the DuckDuckGo duck, holding a leaf as an umbrella. No rain falls then, so the name offers no action. Keep the name Dax.
+msgid "Dax under an umbrella"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Accessible name of a small drawing in a corner of the search results page: Dax, the DuckDuckGo duck, holding a leaf as an umbrella while light rain falls around him. Pressing it makes the rain start again. Keep the name Dax.
+msgid "Dax under an umbrella. Press to make it rain."
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Heading for the table column indicating how many deaths there have been in that location
@@ -7152,6 +7234,12 @@ msgstr "Opisz zmiany na podstawie obrazu"
 msgctxt "Placeholder text for the image generation input field for follow-ups"
 msgid "Describe changes to continue editing this image"
 msgstr "Opisz zmiany, aby kontynuować edycję tego obrazu"
+
+# smartling.placeholder_format=C
+#. Placeholder and screen reader label for the text field under the answer options, where the user can write an answer instead of picking one.
+msgctxt "Placeholder of the free text field on a Duck.ai question card"
+msgid "Describe something different"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Title shown when the user first enters Image Generation mode, prompting them to describe the image they want to create.
@@ -7868,6 +7956,14 @@ msgid "Drag %sThis Button%s on top of the home icon:"
 msgstr "Przeciągnij %1$sten przycisk%2$s na ikonę strony głównej:"
 
 # smartling.placeholder_format=C
+#. Title-case label in the Add Screenshot submenu.
+msgctxt ""
+"Screenshot submenu item: capture a region of the screen by dragging a "
+"rectangle"
+msgid "Drag to Select"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Indicates this is the number of draws for this team in e.g. soccer
 msgctxt "Sports module"
 msgid "Draws"
@@ -8043,6 +8139,14 @@ msgid "Duck.ai chat limits offer"
 msgstr "Oferta na limity czatów Duck.ai"
 
 # smartling.placeholder_format=C
+#. Announced by screen readers instead of the plain completion status when the AI assistant finishes a response by showing a card with questions, placed just above the box where the user types. Please keep the text as short as possible.
+msgctxt ""
+"AI Chat screen reader status announced when the assistant ends a response by "
+"asking the user questions in a card"
+msgid "Duck.ai has questions for you above the message box"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Displayed when the chat service has reached the maximum number of messages for one day.
 msgctxt "Error message for service limit"
 msgid ""
@@ -8121,7 +8225,8 @@ msgstr ""
 msgctxt "Error message for VQD error"
 msgid ""
 "Duck.ai is temporarily unavailable. Please refresh the page and try again."
-msgstr "Funkcja Duck.ai jest chwilowo niedostępna. Odśwież stronę i spróbuj ponownie."
+msgstr ""
+"Funkcja Duck.ai jest chwilowo niedostępna. Odśwież stronę i spróbuj ponownie."
 
 # smartling.placeholder_format=C
 #. Displayed when the AI chat service is temporarily unavailable.
@@ -8235,7 +8340,8 @@ msgstr ""
 #. Main body text of the RetentionBrowserPromo horizontal banner encouraging users to download the DuckDuckGo browser.
 msgctxt "Promotional banner body text"
 msgid "Duck.ai works best in the private and free DuckDuckGo browser!"
-msgstr "Duck.ai działa najlepiej w prywatnej i bezpłatnej przeglądarce DuckDuckGo!"
+msgstr ""
+"Duck.ai działa najlepiej w prywatnej i bezpłatnej przeglądarce DuckDuckGo!"
 
 # smartling.placeholder_format=C
 #. Meta keywords content for Duck.ai.
@@ -8420,7 +8526,8 @@ msgstr ""
 #. Displayed when the AI chat service is temporarily unavailable.
 msgctxt "Error message for service unavailability"
 msgid "DuckDuckGo AI Chat is temporarily unavailable. Please try again later."
-msgstr "DuckDuckGo AI Chat jest chwilowo niedostępny. Spróbuj ponownie później."
+msgstr ""
+"DuckDuckGo AI Chat jest chwilowo niedostępny. Spróbuj ponownie później."
 
 # smartling.placeholder_format=C
 #. Used in the desktop electron app instead of 'DuckDuckGo Subscription' since purchases happen on duckduckgo.com, not in the app.
@@ -9201,7 +9308,8 @@ msgstr "Upewnij się, że opcja „Lokalizacja” jest ustawiona na %1$szezwalaj
 #. Tells users how to enable location service.
 msgctxt "precise_user_location"
 msgid "Ensure 'Location' is set to %sallow%s."
-msgstr "Upewnij się, że opcja „Lokalizacja” jest ustawiona na %1$szezwalaj%2$s."
+msgstr ""
+"Upewnij się, że opcja „Lokalizacja” jest ustawiona na %1$szezwalaj%2$s."
 
 # smartling.placeholder_format=C
 #. Tells users where to find the location settings in the settings menu. Part of a list of instructions on how to enable location service.
@@ -9353,7 +9461,8 @@ msgstr "Gwinea Równikowa"
 #. Body text in a popover encouraging the user to try the DuckDuckGo browser
 msgctxt "Browser Promo Popover"
 msgid "Erase your browsing data in a flash with our %sFire Button%s"
-msgstr "Błyskawicznie usuń dane przeglądania za pomocą przycisku %1$sFire Button%2$s"
+msgstr ""
+"Błyskawicznie usuń dane przeglądania za pomocą przycisku %1$sFire Button%2$s"
 
 # smartling.placeholder_format=C
 msgid "Eritrea"
@@ -9416,6 +9525,14 @@ msgid "Expand Map"
 msgstr "Rozwiń mapę"
 
 # smartling.placeholder_format=C
+#. Screen reader label for the chevron next to the close button of a collapsed card of clarifying questions. Pressing it shows the question and its answer options again.
+msgctxt ""
+"Accessible label of the chevron that expands a minimized Duck.ai question "
+"card"
+msgid "Expand questions"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Accessible (screen-reader) label for the chevron button that expands the collapsed onboarding checklist to show its steps.
 msgctxt "Accessible label for the product-tour expand button"
 msgid "Expand tour"
@@ -9425,7 +9542,8 @@ msgstr "Rozwiń przewodnik"
 #. Subtitle for the Collaborations promotional card at the bottom of search results. Describes the branded merchandise line. 'Give a duck' is a wordplay on the DuckDuckGo brand name.
 msgctxt "SERP footer content"
 msgid "Expertly crafted products for people who give a duck about privacy."
-msgstr "Profesjonalnie wykonane produkty dla osób, które naprawdę dbają o prywatność."
+msgstr ""
+"Profesjonalnie wykonane produkty dla osób, które naprawdę dbają o prywatność."
 
 # smartling.placeholder_format=C
 #. Replaces the 'Expires <date>' line once the share has passed its expiry. The link no longer resolves, but the row stays until the user deletes it.
@@ -10138,6 +10256,12 @@ msgid "Free"
 msgstr "Bezpłatne"
 
 # smartling.placeholder_format=C
+#. Badge on a popover promoting Duck.ai, DuckDuckGo's private AI chat. Indicates that Duck.ai costs nothing to use.
+msgctxt "Duck.ai Promo Popover"
+msgid "Free"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Text for the badge displayed to indicate that the user does not have a subscription to DuckDuckGo. Free here refers to price (as in free of charge).
 msgctxt "Text for the free upgrade badge"
 msgid "Free"
@@ -10183,7 +10307,8 @@ msgstr "Bezpłatne i prywatne czaty anonimizowane przez nas"
 #. Text describing that chats are free, private and anonymized by us. Chats in this context are chats with AI (Artificial Intelligence) models, like GPT.
 msgctxt "Onboarding welcome screen private claim"
 msgid "Free and private chats, anonymized by us. No account required."
-msgstr "Darmowe i prywatne czaty, anonimizowane przez nas. Nie trzeba zakładać konta."
+msgstr ""
+"Darmowe i prywatne czaty, anonimizowane przez nas. Nie trzeba zakładać konta."
 
 # smartling.placeholder_format=C
 #. a filter for images with the CC BY-NC usage license
@@ -10389,6 +10514,11 @@ msgid "Games Played"
 msgstr "Rozegrane mecze"
 
 # smartling.placeholder_format=C
+#. Heading of a search results card that lists the small games made by DuckDuckGo (for example 'Dax Bricks'). Each game links to its own card, where it can be played.
+msgid "Games from DuckDuckGo"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. F1 standings table column: points gap to leader
 msgctxt "Sports module"
 msgid "Gap"
@@ -10432,19 +10562,22 @@ msgstr "Ogólnego przeznaczenia"
 #. Text with short description for an AI (Artificial Intelligence) Model that has a high moderation level. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "General purpose AI with high built-in moderation"
-msgstr "Sztuczna inteligencja ogólnego przeznaczenia z wysoką wbudowaną moderacją"
+msgstr ""
+"Sztuczna inteligencja ogólnego przeznaczenia z wysoką wbudowaną moderacją"
 
 # smartling.placeholder_format=C
 #. Text with short description for an AI (Artificial Intelligence) Model that has a low moderation level. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "General purpose AI with low built-in moderation"
-msgstr "Sztuczna inteligencja ogólnego przeznaczenia z niską wbudowaną moderacją"
+msgstr ""
+"Sztuczna inteligencja ogólnego przeznaczenia z niską wbudowaną moderacją"
 
 # smartling.placeholder_format=C
 #. Text with short description for an AI (Artificial Intelligence) Model that has a medium moderation level. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "General purpose AI with medium built-in moderation"
-msgstr "Sztuczna inteligencja ogólnego przeznaczenia ze średnią wbudowaną moderacją"
+msgstr ""
+"Sztuczna inteligencja ogólnego przeznaczenia ze średnią wbudowaną moderacją"
 
 # smartling.placeholder_format=C
 #. Text indicating that the AI (Artificial Intelligence) model is a model for general purpose use. General-purpose AI refers to AI systems that can perform a wide range of tasks, rather than being specialized for a specific task.
@@ -10839,7 +10972,8 @@ msgstr "Zyskaj więcej miejsca na czaty dzięki Sync & Backup."
 #. Invites the user to try Private Memory.
 msgctxt "Promo card above the Duck.ai chat input"
 msgid "Get more personal answers with on-device Private Memory"
-msgstr "Uzyskaj bardziej osobiste odpowiedzi dzięki pamięci prywatnej na urządzeniu"
+msgstr ""
+"Uzyskaj bardziej osobiste odpowiedzi dzięki pamięci prywatnej na urządzeniu"
 
 # smartling.placeholder_format=C
 #. 'Get' refers to downloading our free browser app
@@ -10945,8 +11079,8 @@ msgstr "Pobierz aplikację"
 msgctxt "Browser Promo Popover"
 msgid "Get the free DuckDuckGo Browser %sto block ads on YouTube.%s"
 msgstr ""
-"Pobierz darmową przeglądarkę DuckDuckGo, aby %1$sblokować reklamy na "
-"YouTube.%2$s"
+"Pobierz darmową przeglądarkę DuckDuckGo, aby %1$sblokować reklamy na YouTube."
+"%2$s"
 
 # smartling.placeholder_format=C
 #. Label for links to appropriate local health authorities
@@ -11071,7 +11205,8 @@ msgstr ""
 #. Tells user where to find location settings in the settings menu. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Go to %sPrivacy & Security > Location Services%s"
-msgstr "Wybierz kolejno %1$sPrywatność i bezpieczeństwo > Usługi lokalizacji%2$s"
+msgstr ""
+"Wybierz kolejno %1$sPrywatność i bezpieczeństwo > Usługi lokalizacji%2$s"
 
 # smartling.placeholder_format=C
 #. Tells users where to find the location settings in the settings menu. Part of a list of instructions on how to enable location service.
@@ -11617,7 +11752,8 @@ msgstr "Podaj powód negatywnej oceny"
 #. A subtitle of a page that encourages users to share DuckDuckGo with their friends.
 msgctxt "showcase_spread"
 msgid "Help your friends and family join the Duck Side!"
-msgstr "Pomóż swoim przyjaciołom oraz rodzinie dołączyć do społeczności DuckDuckGo!"
+msgstr ""
+"Pomóż swoim przyjaciołom oraz rodzinie dołączyć do społeczności DuckDuckGo!"
 
 # smartling.placeholder_format=C
 #. Text description for the Spread card in the SERP footer
@@ -12087,7 +12223,8 @@ msgctxt ""
 "screen"
 msgid ""
 "How much space Duck.ai uses on this device, and whether it’s nearly full"
-msgstr "Ile miejsca zajmuje Duck.ai na tym urządzeniu i czy zbliża się do limitu"
+msgstr ""
+"Ile miejsca zajmuje Duck.ai na tym urządzeniu i czy zbliża się do limitu"
 
 # smartling.placeholder_format=C
 #. A header for the feedback form in the assist negative feedback flow. The user is being asked to update how often they want AI-assisted answers to appear.
@@ -12347,7 +12484,8 @@ msgstr "Jeśli chcesz nas wesprzeć, %1$spomóż nam rozpowszechnić DuckDuckGo%
 msgid ""
 "If you want to use DuckDuckGo without JavaScript, please use our %s or %s "
 "versions."
-msgstr "Jeśli chcesz używać DuckDuckGo bez JavaScript, użyj wersji %1$s lub %2$s."
+msgstr ""
+"Jeśli chcesz używać DuckDuckGo bez JavaScript, użyj wersji %1$s lub %2$s."
 
 #  Safari homepage instruction
 # smartling.placeholder_format=C
@@ -12575,7 +12713,8 @@ msgstr "W menu na górze ekranu wybierz %1$sNarzędzia%2$s > %3$sUstawienia%4$s"
 # smartling.placeholder_format=C
 #. Tells users how to add DuckDuckGo to the list of search engines in their browser.
 msgid "In the popup, check %sMake this my default search provider%s"
-msgstr "W wyskakującym okienku zaznacz %1$sUstaw jako domyślną wyszukiwarkę%2$s"
+msgstr ""
+"W wyskakującym okienku zaznacz %1$sUstaw jako domyślną wyszukiwarkę%2$s"
 
 #  IE 11 default search engine instruction
 # smartling.placeholder_format=C
@@ -12974,7 +13113,8 @@ msgstr "Jest szybka, bezpłatna i zapewnia Ci jeszcze większą ochronę online.
 msgctxt "settings"
 msgid ""
 "It's okay to (very infrequently) ask me about my experience using DuckDuckGo"
-msgstr "Zgadzam się na (bardzo rzadkie) pytania o moje doświadczenia z DuckDuckGo"
+msgstr ""
+"Zgadzam się na (bardzo rzadkie) pytania o moje doświadczenia z DuckDuckGo"
 
 # smartling.placeholder_format=C
 #. The name of the Italian language
@@ -13039,7 +13179,8 @@ msgstr "Dołącz do nas!"
 # smartling.placeholder_format=C
 msgctxt "showcase_donate"
 msgid "Join our $500,000 Privacy Challenge"
-msgstr "Dołącz do naszego konkursu na ochronę prywatności w wysokości 500 000 USD"
+msgstr ""
+"Dołącz do naszego konkursu na ochronę prywatności w wysokości 500 000 USD"
 
 # smartling.placeholder_format=C
 msgid "Jordan"
@@ -13690,7 +13831,8 @@ msgstr "Linki:"
 #. Prompt sent to the AI when the user taps the "What will I need?" page-suggestion chip.
 msgctxt "Page suggestion prompt"
 msgid "List the tools, materials, or prerequisites I need for this."
-msgstr "Wymień narzędzia, materiały lub warunki wstępne, których do tego potrzebuję."
+msgstr ""
+"Wymień narzędzia, materiały lub warunki wstępne, których do tego potrzebuję."
 
 # smartling.placeholder_format=C
 #. Used in 0-click bot for video results, e.g. <a href="https://duckduckgo.com/?q=blink182+song">https://duckduckgo.com/?q=blink182+song</a>
@@ -13811,7 +13953,8 @@ msgstr "Ładuj więcej obrazów podczas przewijania"
 # smartling.placeholder_format=C
 msgctxt "settings"
 msgid "Loads more results in Images, Videos, and Shopping when scrolling"
-msgstr "Automatycznie wczytuje więcej obrazów, filmów i zakupów podczas przewijania"
+msgstr ""
+"Automatycznie wczytuje więcej obrazów, filmów i zakupów podczas przewijania"
 
 # smartling.placeholder_format=C
 #. http://i.imgur.com/WTkvs9I.png
@@ -14526,6 +14669,13 @@ msgid "Middle"
 msgstr "Środek"
 
 # smartling.placeholder_format=C
+#. Screen reader label for the chevron next to the close button of the card of clarifying questions. Pressing it collapses the card to its title row and keeps the answers given so far.
+msgctxt ""
+"Accessible label of the chevron that minimizes a Duck.ai question card"
+msgid "Minimize questions"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. A feedback suggestion
 msgctxt "Feedback prompt"
 msgid "Misleading"
@@ -14749,7 +14899,8 @@ msgstr "Osiągnięty limit miesięczny"
 #. Displayed when the user has reached a fixed monthly Duck.ai usage limit. %s is the reset date/time formatted in the user's locale and reads as 'after <date/time>', e.g. 'after May 7, 2026, 5:00 PM'.
 msgctxt "Error message for fixed-window Duck.ai usage limit"
 msgid "Monthly usage limit reached. You can continue this chat after %s."
-msgstr "Osiągnięto miesięczny limit użycia. Możesz kontynuować tę rozmowę po %1$s."
+msgstr ""
+"Osiągnięto miesięczny limit użycia. Możesz kontynuować tę rozmowę po %1$s."
 
 # smartling.placeholder_format=C
 #. Used to point to additional social networking profiles (in results).
@@ -14887,6 +15038,11 @@ msgstr "Więcej na %1$s "
 #. More from [domain], used in 'site:' search.
 msgid "More from"
 msgstr "Więcej z"
+
+# smartling.placeholder_format=C
+#. Button on the search results card for a small game made by DuckDuckGo (for example 'Dax Bricks'). It shows the other games DuckDuckGo has made, each linking to its own search; while they show, the button says 'Show Less'.
+msgid "More games"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Text that appears before a list of website links that contain additional information on an answer provided in search results. For example: 'More in: Wikipedia'
@@ -15430,6 +15586,14 @@ msgid "Next"
 msgstr "Dalej"
 
 # smartling.placeholder_format=C
+#. Short button label next to the free text field. On mobile it shows in the bottom row once an answer is picked or typed for the current question. Pressing it shows the next clarifying question, keeping any answer picked so far.
+msgctxt ""
+"Visible label of the button that moves to the next question on a Duck.ai "
+"question card"
+msgid "Next"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Aria label for the next image navigation button on the image lightbox.
 msgctxt "Aria label for next image button"
 msgid "Next image"
@@ -15440,6 +15604,12 @@ msgstr "Następny obraz"
 msgctxt "image_detail_view"
 msgid "Next image"
 msgstr "Następny obraz"
+
+# smartling.placeholder_format=C
+#. Screen reader label for the right chevron that shows the next clarifying question on the card.
+msgctxt "Accessible label of the forward arrow on a Duck.ai question card"
+msgid "Next question"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Accessibility label for the button that scrolls the rich caption tab row right to reveal later tabs.
@@ -16446,6 +16616,14 @@ msgstr ""
 "każdym razem, gdy zapisze nowe wspomnienie."
 
 # smartling.placeholder_format=C
+#. What Private Memory saves.
+msgctxt "Point in the dialog that turns Private Memory on"
+msgid ""
+"Only saves what you tell it and shows you each time. No guessing, no "
+"surprises. You're always in control"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Shown above the Copy Report button. Anyone can send the link that opens this screen, so it warns the user to send the report only to DuckDuckGo support.
 msgctxt "Warning above the copy button on the Duck.ai sync diagnostics screen"
 msgid "Only share this report with DuckDuckGo support."
@@ -17179,6 +17357,16 @@ msgstr "Palestyna"
 # smartling.placeholder_format=C
 msgid "Panama"
 msgstr "Panama"
+
+# smartling.placeholder_format=C
+#. Accessible name of a paper airplane, with Dax the DuckDuckGo duck riding it, landed in a corner of the search results page, for people who turned off motion on their device: the airplane then stays where it is, so the name offers no action.
+msgid "Paper airplane"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Accessible name of a paper airplane, with Dax the DuckDuckGo duck riding it, that has flown across the search results page and landed in a corner. Pressing it throws the airplane again.
+msgid "Paper airplane. Press to throw it."
+msgstr ""
 
 # smartling.placeholder_format=C
 msgid "Papua New Guinea"
@@ -18279,6 +18467,12 @@ msgid "Previous image"
 msgstr "Poprzedni obraz"
 
 # smartling.placeholder_format=C
+#. Screen reader label for the left chevron that shows the previous clarifying question on the card.
+msgctxt "Accessible label of the back arrow on a Duck.ai question card"
+msgid "Previous question"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Accessibility label for the button that scrolls the rich caption tab row left to reveal earlier tabs.
 msgctxt "Rich caption tabbed snippet, horizontal tab scroll"
 msgid "Previous tabs"
@@ -18645,7 +18839,8 @@ msgstr "Chroń swoje dane podczas wyszukiwania i przeglądania."
 #. Shown on the Mac and Windows browser promo cards. DuckDuckGo's desktop browser protects your data across search, browsing, and AI chat.
 msgctxt "SERP footer content"
 msgid "Protect your data as you search, browse, and use AI."
-msgstr "Chroń swoje dane podczas wyszukiwania, przeglądania i korzystania z AI."
+msgstr ""
+"Chroń swoje dane podczas wyszukiwania, przeglądania i korzystania z AI."
 
 # smartling.placeholder_format=C
 #. A title above links to download the DuckDuckGo apps.
@@ -18772,6 +18967,13 @@ msgstr "Ćwierćfinały"
 msgctxt "language_name"
 msgid "Querétaro Otomi"
 msgstr "otomi"
+
+# smartling.placeholder_format=C
+#. Read by screen readers for the card of clarifying questions and for its question title. The first %s is the current question number, the second %s is the total number of questions.
+msgctxt ""
+"Screen reader description of the progress through a Duck.ai question card"
+msgid "Question %s of %s"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. A title for the quick links to social media section in About IA
@@ -18933,19 +19135,22 @@ msgstr "Wnioskowanie AI"
 #. Text with short description for a reasoning AI (Artificial Intelligence) Model that has a high moderation level. Reasoning refers to the AI ability to think logically to draw conclusions before providing an answer. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "Reasoning AI with high built-in moderation"
-msgstr "Rozumująca sztuczna inteligencja z wysokim poziomem wbudowanej moderacji"
+msgstr ""
+"Rozumująca sztuczna inteligencja z wysokim poziomem wbudowanej moderacji"
 
 # smartling.placeholder_format=C
 #. Text with short description for a reasoning AI (Artificial Intelligence) Model that has a low moderation level. Reasoning refers to the AI ability to think logically to draw conclusions before providing an answer. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "Reasoning AI with low built-in moderation"
-msgstr "Rozumująca sztuczna inteligencja z niskim poziomem wbudowanej moderacji"
+msgstr ""
+"Rozumująca sztuczna inteligencja z niskim poziomem wbudowanej moderacji"
 
 # smartling.placeholder_format=C
 #. Text with short description for a reasoning AI (Artificial Intelligence) Model that has a medium moderation level. Reasoning refers to the AI ability to think logically to draw conclusions before providing an answer. 'Built-in' in that sentence means that the moderation is part of the model.
 msgctxt "Label copy with short description of AI Model"
 msgid "Reasoning AI with medium built-in moderation"
-msgstr "Rozumująca sztuczna inteligencja ze średnim poziomem wbudowanej moderacji"
+msgstr ""
+"Rozumująca sztuczna inteligencja ze średnim poziomem wbudowanej moderacji"
 
 # smartling.placeholder_format=C
 #. Second, dimmer line of the highlight tooltip shown under the 'Try reasoning' item title when the user activates that onboarding step.
@@ -18965,7 +19170,8 @@ msgstr ""
 #. Non-dismissible banner at the top of the reasoning mode dropdown. Warns that reasoning modes consume usage limits more quickly. The placeholder is a 'Learn More' link to a help page about usage limits. Example: 'Reasoning is more thorough, but uses limits 2-5x faster. <a>Learn More</a>'.
 msgctxt "Usage warning in the reasoning mode dropdown"
 msgid "Reasoning is more thorough, but uses limits 2-5x faster. %s"
-msgstr "Rozumowanie jest dokładniejsze, ale zużywa limity 2-5 razy szybciej. %1$s"
+msgstr ""
+"Rozumowanie jest dokładniejsze, ale zużywa limity 2-5 razy szybciej. %1$s"
 
 # smartling.placeholder_format=C
 #. Accessibility label for the dropdown that allows users to select reasoning mode (Reasoning, Fast, Auto) for AI models that support it.
@@ -19085,6 +19291,13 @@ msgstr "Poleć podobne filmy lub programy."
 msgctxt "Page suggestion chip label"
 msgid "Recommend similar titles"
 msgstr "Poleć podobne tytuły"
+
+# smartling.placeholder_format=C
+#. Short tag shown next to the answer option the AI suggests for a clarifying question. Nothing is picked for the user; the tag is only a hint. Screen readers read it with the option name.
+msgctxt ""
+"Small tag beside the suggested answer option on a Duck.ai question card"
+msgid "Recommended"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Error in the duck.ai chat input when a WebKit encoder failure produces an empty audio blob.
@@ -19346,6 +19559,12 @@ msgstr "Pamiętaj mój wybór (można zmienić w %1$s%2$s%3$sUstawieniach%4$s)"
 #. Button that saves the user's current settings. The placehoder is to wrap Settings in a link.
 msgid "Remember my choice (this can be changed in %sSettings%s)"
 msgstr "Pamiętaj mój wybór (można zmienić w %1$sUstawieniach%2$s)"
+
+# smartling.placeholder_format=C
+#. What Private Memory does.
+msgctxt "Point in the dialog that turns Private Memory on"
+msgid "Remembers key information, so you don't have to repeat yourself"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. What Private Memory does.
@@ -20219,8 +20438,8 @@ msgctxt "Body copy for the Sync & Backup intro screen"
 msgid ""
 "Save your Duck.ai chats between your devices with end-to-end encryption."
 msgstr ""
-"Zapisuj swoje czaty Duck.ai między urządzeniami dzięki szyfrowaniu typu "
-"end-to-end."
+"Zapisuj swoje czaty Duck.ai między urządzeniami dzięki szyfrowaniu typu end-"
+"to-end."
 
 # smartling.placeholder_format=C
 #. Short description shown in Chat History settings when sync is enabled, explaining chats are saved across all devices.
@@ -20386,6 +20605,13 @@ msgstr "Wyniki"
 # smartling.placeholder_format=C
 msgid "Scotland"
 msgstr "Szkocja"
+
+# smartling.placeholder_format=C
+#. Shown as the attachment name. Repeat captures get a number appended, e.g. "Screenshot 2".
+msgctxt ""
+"File name given to a captured screenshot attached to the AI chat message"
+msgid "Screenshot"
+msgstr ""
 
 #  Edge Legacy default search engine instruction
 # smartling.placeholder_format=C
@@ -20880,7 +21106,8 @@ msgstr ""
 #. Description explaining that chats are stored securely with encryption on DuckDuckGo's server.
 msgctxt "Sync feature benefit description"
 msgid "Securely stored on DuckDuckGo's server with end-to-end encryption."
-msgstr "Bezpieczne przechowywanie na serwerze DuckDuckGo z kompleksowym szyfrowaniem."
+msgstr ""
+"Bezpieczne przechowywanie na serwerze DuckDuckGo z kompleksowym szyfrowaniem."
 
 # smartling.placeholder_format=C
 #. List item explaining that synced chats are stored with end-to-end encryption on DuckDuckGo's server and only the user can access them.
@@ -21096,13 +21323,15 @@ msgstr "Wybierz %1$sDuckDuckGo%2$s i kliknij %3$sUstaw jako domyślną%4$s."
 # smartling.placeholder_format=C
 #. Tells users where in the settings menu they can change their default search engine.
 msgid "Select %sDuckDuckGo%s in the Default Search Engine drop down"
-msgstr "Wybierz %1$sDuckDuckGo%2$s w rozwijanym menu jako domyślną wyszukiwarkę"
+msgstr ""
+"Wybierz %1$sDuckDuckGo%2$s w rozwijanym menu jako domyślną wyszukiwarkę"
 
 # smartling.placeholder_format=C
 #. Tells users which setting to change to enable location service. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Select %sDuckDuckGo%s in the list and %sallow%s location access"
-msgstr "Wybierz %1$sDuckDuckGo%2$s z listy i %3$szezwól%4$s na dostęp do lokalizacji"
+msgstr ""
+"Wybierz %1$sDuckDuckGo%2$s z listy i %3$szezwól%4$s na dostęp do lokalizacji"
 
 #  IE 11 default search engine instruction
 # smartling.placeholder_format=C
@@ -21193,7 +21422,8 @@ msgstr "Wybierz %1$sUstawienia%2$s z rozwijanego menu."
 #. Instructions on how to change a browser's default search engine to DuckDuckGo.
 msgctxt "mobile homepage banner"
 msgid "Select %sSettings%s, then %sAdvanced settings%s"
-msgstr "Wybierz %1$sUstawienia%2$s, a następnie %3$sUstawienia zaawansowane%4$s"
+msgstr ""
+"Wybierz %1$sUstawienia%2$s, a następnie %3$sUstawienia zaawansowane%4$s"
 
 # smartling.placeholder_format=C
 #. Instructions on how to change a browser's default search engine to DuckDuckGo.
@@ -21251,6 +21481,12 @@ msgid "Select Settings > Location."
 msgstr "Wybierz Ustawienia > Lokalizacja."
 
 # smartling.placeholder_format=C
+#. Title-case label in the Add Screenshot submenu.
+msgctxt "Screenshot submenu item: pick a whole window or display to capture"
+msgid "Select Window or Display"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Bot challenge instructions
 msgctxt "Anomaly modal"
 msgid "Select all squares containing a duck:"
@@ -21261,6 +21497,13 @@ msgstr "Zaznacz wszystkie kwadraty zawierające kaczkę:"
 msgctxt "precise_user_location"
 msgid "Select an option to %sallow%s location access"
 msgstr "Wybierz opcję, aby %1$szezwolić%2$s na dostęp do lokalizacji"
+
+# smartling.placeholder_format=C
+#. Read by screen readers with the answer option the user has chosen on a clarifying question that allows only one answer. It is not visible; the option shows a check mark instead.
+msgctxt ""
+"Screen reader state of the chosen answer option on a Duck.ai question card"
+msgid "Selected"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Tells users where in the settings menu they can change their default search engine.
@@ -21304,6 +21547,30 @@ msgctxt ""
 "whose contentScope is a selection"
 msgid "Selection"
 msgstr "Zaznaczenie"
+
+# smartling.placeholder_format=C
+#. Read by screen readers after an answer option on a clarifying question that allows only one answer. It tells the user that choosing the option also shows the next question.
+msgctxt ""
+"Screen reader description of an answer option on a Duck.ai question card "
+"that is not the last question"
+msgid "Selects and goes to the next question"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Read by screen readers after an answer option on the last of several clarifying questions, when the question allows only one answer. It tells the user that choosing the option also sends all answers to the AI.
+msgctxt ""
+"Screen reader description of an answer option on the last question of a Duck."
+"ai question card with several questions"
+msgid "Selects and sends your answers"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Read by screen readers after an answer option on a card that asks only one clarifying question that allows only one answer. Choosing the option only selects it; the user can still type a note and then sends with the Submit button.
+msgctxt ""
+"Screen reader description of an answer option on a Duck.ai question card "
+"with a single question"
+msgid "Selects this answer"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Label for the semi-finals knockout stage in e.g. the soccer World Cup
@@ -21552,6 +21819,11 @@ msgid "Seychelles"
 msgstr "Seszele"
 
 # smartling.placeholder_format=C
+#. Accessible name of an icon button on the search results card for a small game made by DuckDuckGo (for example 'Dax Bricks'), and on the card that lists all of these games. It opens the device's share menu with a link to the game, or to the list of games.
+msgid "Share"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Label for the share action in the chat options menu and on assistant message actions.
 msgctxt "Button for sharing a chat or response"
 msgid "Share"
@@ -21580,7 +21852,8 @@ msgstr "Udostępnij"
 # smartling.placeholder_format=C
 msgctxt "homepage onboarding"
 msgid "Share DuckDuckGo and help friends take their privacy back!"
-msgstr "Udostępniaj informacje o DuckDuckGo i pomóż znajomym odzyskać prywatność!"
+msgstr ""
+"Udostępniaj informacje o DuckDuckGo i pomóż znajomym odzyskać prywatność!"
 
 # smartling.placeholder_format=C
 #. Text displayed on a button that opens a feedback modal when clicked.
@@ -22204,7 +22477,8 @@ msgstr "Wyświetla poziome linie pomiędzy stronami z wynikami wyszukiwania"
 # smartling.placeholder_format=C
 msgctxt "settings"
 msgid "Shows links to instructions for how to add DuckDuckGo to your browser"
-msgstr "Wyświetla łącza do instrukcji dodawania DuckDuckGo do Twojej przeglądarki"
+msgstr ""
+"Wyświetla łącza do instrukcji dodawania DuckDuckGo do Twojej przeglądarki"
 
 # smartling.placeholder_format=C
 #. An option that shows AI-assisted answers more frequently.
@@ -22220,7 +22494,8 @@ msgstr "Wyświetla najczęściej odwiedzane łącza na stronie nowej karty"
 # smartling.placeholder_format=C
 msgctxt "settings"
 msgid "Shows occasional reminders to add DuckDuckGo to your browser"
-msgstr "Wyświetla sporadyczne przypomnienia o dodaniu DuckDuckGo do przeglądarki"
+msgstr ""
+"Wyświetla sporadyczne przypomnienia o dodaniu DuckDuckGo do przeglądarki"
 
 # smartling.placeholder_format=C
 msgctxt "settings"
@@ -22394,6 +22669,14 @@ msgid "Size:"
 msgstr "Rozmiar:"
 
 # smartling.placeholder_format=C
+#. Short button label in the bottom row of the card on mobile, shown while no answer is picked or typed for the current question. Pressing it moves to the next clarifying question, or sends the answers on the last one.
+msgctxt ""
+"Visible label of the bottom button on mobile that skips a question on a Duck."
+"ai question card"
+msgid "Skip"
+msgstr ""
+
+# smartling.placeholder_format=C
 #. An answer (unsure) shown in a small square window of a rubber duck toy on the search results page that answers yes-or-no questions when shaken, in the style of a fortune-telling toy. Keep it very short: every answer must fit the same small square at one font size.
 msgid "Sleep on it"
 msgstr "Przemyśl to"
@@ -22458,6 +22741,11 @@ msgstr "Kolor fragmentu tekstu"
 msgctxt "Weather IA"
 msgid "Snow"
 msgstr "Śnieg"
+
+# smartling.placeholder_format=C
+#. Accessible name of a small decorative snow globe in a corner of the search results page, with toy rubber ducks sitting on snow inside. Pressing it stirs the snow: it swirls and settles again, or, for people who turned off motion on their device, settles at once in a new place.
+msgid "Snow globe. Press to stir the snow."
+msgstr ""
 
 # smartling.placeholder_format=C
 msgid "Social"
@@ -23010,7 +23298,8 @@ msgstr "Zatrzymaj generowanie"
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
 msgid "Stop hidden trackers lurking on other websites."
-msgstr "Blokowanie mechanizmów śledzących ukrytych na innych stronach internetowych."
+msgstr ""
+"Blokowanie mechanizmów śledzących ukrytych na innych stronach internetowych."
 
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
@@ -23087,6 +23376,22 @@ msgstr "Temat:"
 #. Button that submits feedback.
 msgid "Submit"
 msgstr "Wyślij"
+
+# smartling.placeholder_format=C
+#. Short button label on the last clarifying question, in the same place as the Next button. Pressing it sends all answers to the AI.
+msgctxt ""
+"Visible label of the button that sends the answers on the last question of a "
+"Duck.ai question card"
+msgid "Submit"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Screen reader label for the arrow button that appears beside the free text field once the user types an answer on the last clarifying question. Pressing it sends all answers to the AI.
+msgctxt ""
+"Accessible label of the send arrow beside a typed answer on the last "
+"question of a Duck.ai question card"
+msgid "Submit answers"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Label showing what year a subreddit (discussion hosted on reddit.com) was created. To be displayed on a card about that subreddit. e.g. "Subreddit since 2019".
@@ -23631,7 +23936,8 @@ msgstr "Raport Sync & Backup"
 #. Notice shown under the recovery code explaining that backup data has an inactivity expiration.
 msgctxt "Inactivity notice on the Sync & Backup recovery code screen"
 msgid "Sync & Backup data can't be recovered after 18 months of inactivity."
-msgstr "Danych Sync & Backup nie można odzyskać po 18 miesiącach braku aktywności."
+msgstr ""
+"Danych Sync & Backup nie można odzyskać po 18 miesiącach braku aktywności."
 
 # smartling.placeholder_format=C
 #. Supporting copy under the cross-device sync headline in sync-enabled chat history about modals.
@@ -24231,7 +24537,8 @@ msgstr "Nie udało się wczytać gry. Spróbuj ponownie."
 msgctxt "Privacy claim description in Duck.ai chat"
 msgid ""
 "The model provider deletes any data associated with this chat within 30 days."
-msgstr "Dostawca modelu usuwa wszelkie dane związane z tym czatem w ciągu 30 dni."
+msgstr ""
+"Dostawca modelu usuwa wszelkie dane związane z tym czatem w ciągu 30 dni."
 
 # smartling.placeholder_format=C
 #. Description explaining that the AI model provider does not store any chat data on their servers.
@@ -24611,14 +24918,16 @@ msgstr "Tego obrazu nie dało się stworzyć."
 msgctxt "Error message when an uploaded file is not the right format"
 msgid ""
 "This image type is not supported, please attach a JPG,  PNG, WebP, or GIF"
-msgstr "Ten typ obrazu nie jest obsługiwany, dołącz plik JPG, PNG, WebP lub GIF"
+msgstr ""
+"Ten typ obrazu nie jest obsługiwany, dołącz plik JPG, PNG, WebP lub GIF"
 
 # smartling.placeholder_format=C
 #. Error message displayed when a file that the user tried to upload is not of a supported format
 msgctxt "Error message when an uploaded file is not the right format"
 msgid ""
 "This image type is not supported, please attach a JPG,  PNG, WebP, or GIF."
-msgstr "Ten typ obrazu nie jest obsługiwany, dołącz plik JPG, PNG, WebP lub GIF."
+msgstr ""
+"Ten typ obrazu nie jest obsługiwany, dołącz plik JPG, PNG, WebP lub GIF."
 
 # smartling.placeholder_format=C
 #. Given as an option to select when providing feedback
@@ -24711,7 +25020,8 @@ msgstr "Ta strona do działania wymaga włączonego Javascriptu."
 #. Information tooltip text explaining that the current page's content will be included with the chat message.
 msgctxt "Tooltip explaining that page content will be sent to Duck.ai"
 msgid "This page's content will be sent with your message to Duck.ai"
-msgstr "Zawartość tej strony zostanie wysłana wraz z Twoją wiadomością do Duck.ai"
+msgstr ""
+"Zawartość tej strony zostanie wysłana wraz z Twoją wiadomością do Duck.ai"
 
 # smartling.placeholder_format=C
 #. Category of feedback a user can select on a feedback form.
@@ -24770,7 +25080,8 @@ msgstr ""
 #. Error toast shown when a shared chat link cannot be opened because the link is incomplete or its key is incorrect.
 msgctxt "Toast when share decryption fails"
 msgid "This shared chat could not be opened. The link may be incomplete."
-msgstr "Nie udało się otworzyć tego udostępnionego czatu. Link może być niekompletny."
+msgstr ""
+"Nie udało się otworzyć tego udostępnionego czatu. Link może być niekompletny."
 
 # smartling.placeholder_format=C
 #. Error toast shown when a shared chat link cannot be opened because it was deleted or expired.
@@ -24837,7 +25148,8 @@ msgstr ""
 #. Message explaining what will happen when the user deletes an image.
 msgctxt "Confirmation message in delete image modal"
 msgid "This will delete your selected image. This cannot be undone."
-msgstr "Spowoduje to usunięcie wybranego obrazu. Tej czynności nie można cofnąć."
+msgstr ""
+"Spowoduje to usunięcie wybranego obrazu. Tej czynności nie można cofnąć."
 
 # smartling.placeholder_format=C
 #. Confirmation message asking if the user is sure they want to reset all of their settings.
@@ -24992,7 +25304,8 @@ msgstr "Aby kontynuować, musisz wyrazić zgodę na %1$s i %2$s Duck.ai"
 msgctxt ""
 "Copy stating agreement to AI Chat Privacy Policy and Terms of Service."
 msgid "To continue, you must agree to DuckDuckGo AI Chat’s %s and %s"
-msgstr "Aby kontynuować, musisz wyrazić zgodę na %1$s i %2$s DuckDuckGo AI Chat"
+msgstr ""
+"Aby kontynuować, musisz wyrazić zgodę na %1$s i %2$s DuckDuckGo AI Chat"
 
 # smartling.placeholder_format=C
 #. Instructions for how to print driving directions.
@@ -25056,13 +25369,15 @@ msgstr "Dziś"
 #. Headline of the one-time Duck.ai feature-discovery drawer shown to new installs under the search box. The two placeholders wrap a link-styled control ('disable in settings') that opens the 'Customize New Tab Page' menu.
 msgctxt "new tab page"
 msgid "Toggle to private AI chat or %sdisable in settings%s."
-msgstr "Przełącz na prywatny czat AI lub %1$swyłącz tę funkcję w ustawieniach%2$s."
+msgstr ""
+"Przełącz na prywatny czat AI lub %1$swyłącz tę funkcję w ustawieniach%2$s."
 
 # smartling.placeholder_format=C
 #. Headline of the one-time Duck.ai feature-discovery drawer shown to new installs under the search box. The first and last placeholders wrap a link-styled control that opens the 'Customize New Tab Page' menu; the middle placeholder is filled with the localized NTP_CUSTOMIZE button label.
 msgctxt "new tab page"
 msgid "Toggle to try private AI chat or %sdisable it in the %s menu.%s"
-msgstr "Przełącz, aby wypróbować prywatny czat AI, lub %1$swyłącz go w menu %2$s.%3$s"
+msgstr ""
+"Przełącz, aby wypróbować prywatny czat AI, lub %1$swyłącz go w menu %2$s.%3$s"
 
 # smartling.placeholder_format=C
 msgid "Togo"
@@ -25641,20 +25956,23 @@ msgstr "Spróbuj innych słów kluczowych."
 # smartling.placeholder_format=C
 #. Prompt encouraging the user to turn off their ad blocker to see more results for their query.
 msgid "Try disabling your ad blocker on DuckDuckGo to see more results."
-msgstr "Spróbuj wyłączyć blokadę reklam w DuckDuckGo, aby zobaczyć więcej wyników."
+msgstr ""
+"Spróbuj wyłączyć blokadę reklam w DuckDuckGo, aby zobaczyć więcej wyników."
 
 # smartling.placeholder_format=C
 #. Prompt to enable location access in order to get search results closer to the user's actual location.
 msgctxt "precise_user_location"
 msgid "Try enabling anonymous location for more accurate results."
-msgstr "Spróbuj włączyć anonimową lokalizację, aby uzyskać dokładniejsze wyniki."
+msgstr ""
+"Spróbuj włączyć anonimową lokalizację, aby uzyskać dokładniejsze wyniki."
 
 # smartling.placeholder_format=C
 #. Subtitle displayed on the screen of the onboarding where the user picks a chat model.
 msgctxt "Onboarding pick a chat model screen subtitle"
 msgid ""
 "Try experimenting with each model — they will provide different responses."
-msgstr "Spróbuj poeksperymentować z każdym modelem — otrzymasz różne odpowiedzi."
+msgstr ""
+"Spróbuj poeksperymentować z każdym modelem — otrzymasz różne odpowiedzi."
 
 # smartling.placeholder_format=C
 #. A prompt asking users to try searching with fewer words.
@@ -25862,7 +26180,8 @@ msgstr "Wypróbuj niedawno dodane modele open source, Llama 3.1 i Mixtral"
 #. Second, dimmer line of the tooltip that points at the onboarding checklist card. %s is the number of checklist steps the user has not done yet (always 2 or more, e.g. '5'). 'Duck.ai' is the product name and should not be translated.
 msgctxt "Product-tour tooltip description"
 msgid "Try these %s quick steps to make Duck.ai your own."
-msgstr "Wykonaj te szybkie kroki (%1$s), aby dostosować Duck.ai do swoich potrzeb."
+msgstr ""
+"Wykonaj te szybkie kroki (%1$s), aby dostosować Duck.ai do swoich potrzeb."
 
 # smartling.placeholder_format=C
 #. Message displayed to suggest the user to try the provided prompts or enter their own.
@@ -26074,7 +26393,8 @@ msgstr "Wyłącz:"
 #. Tells users which setting to change to enable location service. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Turn on %sPrecise Location%s for more accurate results"
-msgstr "Włącz opcję %1$sDokładna lokalizacja%2$s, aby uzyskać dokładniejsze wyniki."
+msgstr ""
+"Włącz opcję %1$sDokładna lokalizacja%2$s, aby uzyskać dokładniejsze wyniki."
 
 # smartling.placeholder_format=C
 #. A headline letting the user choose between two video player options
@@ -26348,14 +26668,15 @@ msgstr ""
 # smartling.placeholder_format=C
 #. Tells the user where to click in their browser. Part of a list of instructions on how to change the brower's home page.
 msgid "Under %sOpen with%s select %sA specific page or pages%s"
-msgstr "Pod %1$sOtwórz za pomocą%2$s wybierz %3$sKonkretna strona lub strony%4$s"
+msgstr ""
+"Pod %1$sOtwórz za pomocą%2$s wybierz %3$sKonkretna strona lub strony%4$s"
 
 # smartling.placeholder_format=C
 #. Tells the user where to click in their browser. Part of a list of instructions on how to change the brower's home page.
 msgid "Under %sSTARTUP > Homepage%s enter: https://duckduckgo.com"
 msgstr ""
-"Pod %1$sPrzy uruchomieniu > Strona główna \\%2$s wprowadź: "
-"https://duckduckgo.com"
+"Pod %1$sPrzy uruchomieniu > Strona główna \\%2$s wprowadź: https://"
+"duckduckgo.com"
 
 # smartling.placeholder_format=C
 #. Tells users where in the settings menu they can change their default search engine.
@@ -26365,13 +26686,15 @@ msgstr "Pod %1$sUstawienia wyszukiwania%2$s wybierz %3$sDuckDuckGo%4$s"
 # smartling.placeholder_format=C
 #. Tells users where in the settings menu they can change their default search engine.
 msgid "Under %sSearch in the address bar with%s select %sAdd New%s"
-msgstr "Pod %1$sWyszukaj w pasku adresu za pomocą%2$s wybierz %3$sDodaj nową%4$s"
+msgstr ""
+"Pod %1$sWyszukaj w pasku adresu za pomocą%2$s wybierz %3$sDodaj nową%4$s"
 
 #  Chrome 36 on macOS, 27 on Windows
 # smartling.placeholder_format=C
 #. Tells users where in the settings menu they can change their default search engine.
 msgid "Under %sSearch%s section, click %sManage search engines...%s"
-msgstr "W dziale %1$sWyszukiwanie%2$s kliknij %3$sZarządzaj wyszukiwarkami…%4$s"
+msgstr ""
+"W dziale %1$sWyszukiwanie%2$s kliknij %3$sZarządzaj wyszukiwarkami…%4$s"
 
 #  Opera homepage instruction
 # smartling.placeholder_format=C
@@ -26507,7 +26830,8 @@ msgstr "Odblokuj za pomocą subskrypcji DuckDuckGo"
 msgctxt "voice chat limit modal"
 msgid ""
 "Unlock advanced AI models and higher limits with a DuckDuckGo Subscription"
-msgstr "Odblokuj zaawansowane modele AI i wyższe limity dzięki subskrypcji DuckDuckGo"
+msgstr ""
+"Odblokuj zaawansowane modele AI i wyższe limity dzięki subskrypcji DuckDuckGo"
 
 # smartling.placeholder_format=C
 #. Text informing the user that advanced AI models can be unlocked with a subscription. The variable is used to insert a link that opens the subscription modal. Example: Unlock advanced AI models with a DuckDuckGo subscription.
@@ -26546,7 +26870,8 @@ msgctxt ""
 "Text shown in the subscription promo card, with a trailing call-to-action "
 "link."
 msgid "Unlock more capable AI models with a DuckDuckGo subscription. %s"
-msgstr "Odblokuj bardziej wydajne modele AI dzięki subskrypcji DuckDuckGo. %1$s"
+msgstr ""
+"Odblokuj bardziej wydajne modele AI dzięki subskrypcji DuckDuckGo. %1$s"
 
 # smartling.placeholder_format=C
 #. Copy on the sticky pill at the bottom of the mobile search results page that promotes the DuckDuckGo subscription. One of several messages rotated over time. 'Premium protections' are the paid subscription features.
@@ -26865,10 +27190,34 @@ msgid "Use"
 msgstr "Użyj"
 
 # smartling.placeholder_format=C
+#. Copy on the sticky pill at the bottom of the mobile search results page, shown when someone searches for an AI chat assistant. Tapping it opens Duck.ai, DuckDuckGo's private AI chat service. %s is the name of the assistant they searched for, either 'ChatGPT' or 'Claude' (brand names, not translated). Duck.ai is a brand name and must not be translated. Example: 'Use ChatGPT privately with Duck.ai'. Keep it short: it has to fit on one line on a phone.
+msgctxt "Mobile SERP Duck.ai badge"
+msgid "Use %s privately with Duck.ai"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Headline of a popover promoting Duck.ai, DuckDuckGo's private AI chat, shown on search results when someone searches for an AI chatbot. The placeholder is the name of that chatbot, which Duck.ai also offers (ChatGPT or Claude). 'No account required' means people can use it without signing up or logging in. The <br> is a line break: keep it, placing it where the headline reads best over two lines in your language. Example: 'Use ChatGPT privately,<br>no account required.'
+msgctxt "Duck.ai Promo Popover"
+msgid "Use %s privately,<br>no account required."
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Text for a promotional card that encourages users to use https://duck.ai to access the service faster. Example: 'Use duck.ai to get here faster'
 msgctxt "Promotional text encouraging users to use duck.ai"
 msgid "Use %s to get here faster"
 msgstr "Użyj %1$s, aby przejść tutaj szybciej"
+
+# smartling.placeholder_format=C
+#. Copy on the sticky pill at the bottom of the mobile search results page, shown when someone searches for an AI chat assistant that Duck.ai does not offer. Tapping it opens Duck.ai, DuckDuckGo's private AI chat service. 'AI' means artificial intelligence: use your language's usual abbreviation (for example 'IA' in French or Spanish, 'KI' in German). Duck.ai is a brand name and must not be translated. Keep it short: it has to fit on one line on a phone.
+msgctxt "Mobile SERP Duck.ai badge"
+msgid "Use AI privately with Duck.ai"
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Headline of a popover promoting Duck.ai, DuckDuckGo's private AI chat, shown on search results when someone searches for an AI chatbot that Duck.ai does not offer. 'AI' means AI chatbots in general; use the usual abbreviation in your language (e.g. 'IA'). 'No account required' means people can use it without signing up or logging in. The <br> is a line break: keep it, placing it where the headline reads best over two lines in your language.
+msgctxt "Duck.ai Promo Popover"
+msgid "Use AI privately,<br>no account required."
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Button that allows search results to be shown near the user's current location.
@@ -26948,6 +27297,27 @@ msgid "Use the Fire Button to delete a chat from history."
 msgstr "Użyj przycisku Fire Button, aby usunąć czat z historii."
 
 # smartling.placeholder_format=C
+#. Read by screen readers when the focus enters the card of clarifying questions on desktop. It explains the keys: up and down arrows move between the answer options and the text field, Enter or Space select the focused answer and, on a question that allows only one answer, then show the next question or send the answers on the last one, the digits 1 to 9 select the answer with that number and stay on the question, and left and right arrows show the previous or next question.
+msgctxt ""
+"Screen reader hint on a Duck.ai question card that explains its keyboard "
+"shortcuts"
+msgid ""
+"Use the up and down arrow keys to move between answers, Enter or Space to "
+"select one and go on if only one is allowed, number keys to select without "
+"going on, and the left and right arrow keys to change the question."
+msgstr ""
+
+# smartling.placeholder_format=C
+#. Read by screen readers when the focus enters a card that asks only one clarifying question, on desktop. It explains the keys: up and down arrows move between the answer options and the text field, and Enter, Space, or the digits 1 to 9 select an answer. Selecting does not send it; the user sends with the Submit button.
+msgctxt ""
+"Screen reader hint on a Duck.ai question card with a single question that "
+"explains its keyboard shortcuts"
+msgid ""
+"Use the up and down arrow keys to move between answers, and Enter, Space, or "
+"number keys to select one."
+msgstr ""
+
+# smartling.placeholder_format=C
 #. Body copy shown on the joiner device's success screen after a successful pairing, above the recovery code the user should save.
 msgctxt "Description for the joiner-device success screen"
 msgid ""
@@ -26970,7 +27340,8 @@ msgstr ""
 #. Prompt to ask the user if they want to use their approximate location for more accurate results
 msgctxt "DuckChat location prompt"
 msgid "Use your approximate location for more accurate results?"
-msgstr "Czy użyć Twojej przybliżonej lokalizacji, aby uzyskać dokładniejsze wyniki?"
+msgstr ""
+"Czy użyć Twojej przybliżonej lokalizacji, aby uzyskać dokładniejsze wyniki?"
 
 # smartling.placeholder_format=C
 #. When a user exports a chat they had with an AI model, this text goes before every user message in the downloaded file, indicating which message it is out of the total number of messages. Example: 'User prompt 3 of 5'
@@ -27425,7 +27796,8 @@ msgstr "Tapeta"
 #. Title of the one-time Duck.ai promo card on the Chrome New Tab Page.
 msgctxt "new tab page"
 msgid "Want easy access to private AI chat on the new tab page?"
-msgstr "Chcesz mieć łatwy dostęp do prywatnego czatu AI na stronie nowej karty?"
+msgstr ""
+"Chcesz mieć łatwy dostęp do prywatnego czatu AI na stronie nowej karty?"
 
 # smartling.placeholder_format=C
 #. A feedback suggestion
@@ -27605,7 +27977,8 @@ msgstr ""
 # smartling.placeholder_format=C
 msgctxt "homepage onboarding"
 msgid "We don't store your personal info or track you. Ever."
-msgstr "Nie przechowujemy informacji na Twój temat ani Cię nie śledzimy. Nigdy."
+msgstr ""
+"Nie przechowujemy informacji na Twój temat ani Cię nie śledzimy. Nigdy."
 
 # smartling.placeholder_format=C
 msgctxt "reasons-to-use-duckduckgo"
@@ -27689,7 +28062,8 @@ msgstr ""
 # smartling.placeholder_format=C
 msgctxt "homepage onboarding"
 msgid "We don’t track you in or out of private browsing mode."
-msgstr "Nie śledzimy Cię, niezależnie od tego czy używasz trybu incognito, czy nie."
+msgstr ""
+"Nie śledzimy Cię, niezależnie od tego czy używasz trybu incognito, czy nie."
 
 # smartling.placeholder_format=C
 #. Shown when a user arrives with a prompt in the URL but has not yet agreed to the Duck.ai terms of service. The pending prompt is shown as a chat bubble above this header, and a decision card with an Agree button is shown below.
@@ -27701,7 +28075,8 @@ msgstr "Nie śledzimy Cię. To jest nasza polityka prywatności w skrócie…"
 #. Displayed when the user's voice chat session is ended because of being inactive for too long.
 msgctxt "voice chat error"
 msgid "We ended the chat due to inactivity. Want to try again?"
-msgstr "Zakończyliśmy czat z powodu braku aktywności. Chcesz spróbować ponownie?"
+msgstr ""
+"Zakończyliśmy czat z powodu braku aktywności. Chcesz spróbować ponownie?"
 
 # smartling.placeholder_format=C
 #. Displayed when the user's voice chat session is ended because of being inactive for too long.
@@ -27988,7 +28363,8 @@ msgstr "Osiągnięto tygodniowy limit użycia"
 #. Displayed when the user has reached a fixed weekly Duck.ai usage limit. %s is the reset date/time formatted in the user's locale and reads as 'after <date/time>', e.g. 'after May 7, 2026, 5:00 PM'.
 msgctxt "Error message for fixed-window Duck.ai usage limit"
 msgid "Weekly usage limit reached. You can continue this chat after %s."
-msgstr "Osiągnięto tygodniowy limit użycia. Możesz kontynuować tę rozmowę po %1$s."
+msgstr ""
+"Osiągnięto tygodniowy limit użycia. Możesz kontynuować tę rozmowę po %1$s."
 
 # smartling.placeholder_format=C
 #. Displayed when the user has reached a bypassable weekly Duck.ai usage limit and can opt in to continue using the monthly limit.
@@ -28422,7 +28798,8 @@ msgctxt "cloudsave"
 msgid ""
 "What is the Cloud Save bookmarklet and how does it differ from the URL "
 "parameter bookmarklet?"
-msgstr "Czym jest skryptozakładka Cloud Save i czym różni się od skryptozakładki URL?"
+msgstr ""
+"Czym jest skryptozakładka Cloud Save i czym różni się od skryptozakładki URL?"
 
 # smartling.placeholder_format=C
 #. Text for a prompt suggestion for looking up the capital city of Albania.
@@ -28497,7 +28874,8 @@ msgstr "Na jaki temat chcesz przekazać opinię?"
 #. Explains the benefits of using our custom video player, the Duck Player
 msgid ""
 "What you watch in DuckDuckGo won't influence your recommendations on YouTube."
-msgstr "To, co oglądasz w DuckDuckGo, nie wpłynie na rekomendacje w serwisie YouTube."
+msgstr ""
+"To, co oglądasz w DuckDuckGo, nie wpłynie na rekomendacje w serwisie YouTube."
 
 # smartling.placeholder_format=C
 #. A link to a page that provides the latest updates on DuckDuckGo products. (https://duckduckgo.com/updates/)
@@ -28554,7 +28932,8 @@ msgstr ""
 msgctxt ""
 "Explanation of the Last fetch line on the Duck.ai sync diagnostics screen"
 msgid "When this page last checked for changes from your other devices"
-msgstr "Kiedy ta strona ostatnio sprawdzała zmiany na innych Twoich urządzeniach"
+msgstr ""
+"Kiedy ta strona ostatnio sprawdzała zmiany na innych Twoich urządzeniach"
 
 # smartling.placeholder_format=C
 #. Shown under the line 'Report time: 2026-10-28 14:32 UTC'. The line itself stays in English; only this explanation is translated.
@@ -28862,8 +29241,8 @@ msgid ""
 "Works right from your device to remove your email, name, address, and more "
 "from data broker sites."
 msgstr ""
-"Działa bezpośrednio z Twojego urządzenia, pozwalając usunąć Twój adres "
-"e-mail, imię i nazwisko, adres i inne dane z witryn brokerów danych."
+"Działa bezpośrednio z Twojego urządzenia, pozwalając usunąć Twój adres e-"
+"mail, imię i nazwisko, adres i inne dane z witryn brokerów danych."
 
 # smartling.placeholder_format=C
 #. Label for the global number of confirmed Covid 19 cases
@@ -29166,7 +29545,8 @@ msgstr ""
 #. Text informing the user that they can access DuckDuckGo AI Chat directly at a specific URL. The placeholder %s will be replaced with the link. Example: 'You can access DuckDuckGo AI Chat directly at duck.ai.'
 msgctxt "Information about direct access to DuckDuckGo AI Chat"
 msgid "You can access DuckDuckGo AI Chat directly at %s."
-msgstr "Możesz uzyskać dostęp do DuckDuckGo AI Chat bezpośrednio pod adresem %1$s."
+msgstr ""
+"Możesz uzyskać dostęp do DuckDuckGo AI Chat bezpośrednio pod adresem %1$s."
 
 # smartling.placeholder_format=C
 #. Search Assist is a feature that generates answers to search queries based on relevant content found on the web. Placeholder are for markup, please ignore. Please do not translate Search Assist.
@@ -29230,7 +29610,15 @@ msgstr ""
 #. A label shown after the user enables the remember setting toggle that lets them know they change change it, and links to the appropriate setting
 msgctxt "Third party map app picker feedback dialog"
 msgid "You can change this any time in %sSearch Settings%s"
-msgstr "Możesz to zmienić w dowolnym momencie w %1$sustawieniach wyszukiwania%2$s"
+msgstr ""
+"Możesz to zmienić w dowolnym momencie w %1$sustawieniach wyszukiwania%2$s"
+
+# smartling.placeholder_format=C
+#. Hint shown once in a banner below the Duck.ai chat input after the user has switched the chat to an AI model other than their default a few times. The placeholder is replaced with a 'Settings' link (DUCKCHAT_SETTINGS_TEXT) that opens Duck.ai Settings at the Chats section, where the default model is chosen.
+msgctxt ""
+"Hint below the Duck.ai chat input pointing to the default AI model setting"
+msgid "You can change your default AI model in %s"
+msgstr ""
 
 # smartling.placeholder_format=C
 #. Displayed when the user has reached a fixed weekly Duck.ai usage limit. %s is the reset date/time formatted in the user's locale, e.g. 'May 7, 2026, 5:00 PM'.
@@ -29275,7 +29663,8 @@ msgstr "Możesz kontynuować rozmowę, korzystając z limitu miesięcznego."
 #. Text displayed in a popover informing existing users that the chat save limit has been increased to 100.
 msgctxt "Popover text notifying users of increased chat limit from 30 to 100"
 msgid "You can now save up to 100 chats on this device. Chat away!"
-msgstr "Teraz możesz zapisać do 100 czatów na tym urządzeniu. Rozmawiajcie śmiało!"
+msgstr ""
+"Teraz możesz zapisać do 100 czatów na tym urządzeniu. Rozmawiajcie śmiało!"
 
 # smartling.placeholder_format=C
 #. Error message displayed when the user has attached more files than are allowed in a conversation. Placeholder is the maximum number of files. E.g. You can only attach 3 files per conversation
@@ -29352,7 +29741,8 @@ msgstr "Można przywrócić swoje ustawienia po usunięciu plików cookie."
 #. Text explaining the benefits of the cloud save feature.
 msgctxt "cloudsave"
 msgid "You can share your settings among computers and browsers."
-msgstr "Możesz używać tych samych ustawień na różnych komputerach i przeglądarkach."
+msgstr ""
+"Możesz używać tych samych ustawień na różnych komputerach i przeglądarkach."
 
 # smartling.placeholder_format=C
 #. Alternative option description on export screen.
@@ -29420,8 +29810,8 @@ msgid ""
 "You now have access to %s and %s, higher AI reasoning, and 2x higher usage "
 "limits than Plus."
 msgstr ""
-"Masz teraz dostęp do %1$s i %2$s, wyższego poziomu rozumowania AI i "
-"2-krotnie wyższych limitów użytkowania w porównaniu do wersji Plus."
+"Masz teraz dostęp do %1$s i %2$s, wyższego poziomu rozumowania AI i 2-"
+"krotnie wyższych limitów użytkowania w porównaniu do wersji Plus."
 
 # smartling.placeholder_format=C
 #. Description for the modal shown to users who have just upgraded to the Pro plan, explaining what they now have access to. %s is replaced with the name of a Pro-exclusive AI model (e.g. 'Claude Opus 4.6').
@@ -29619,7 +30009,8 @@ msgstr ""
 #. Description shown when the user has reached the maximum voice chat duration.
 msgctxt "voice chat duration limit modal"
 msgid "You've reached the maximum voice chat duration for a single session."
-msgstr "Osiągnięto maksymalny czas trwania czatu głosowego w ramach jednej sesji."
+msgstr ""
+"Osiągnięto maksymalny czas trwania czatu głosowego w ramach jednej sesji."
 
 # smartling.placeholder_format=C
 #. Description shown when the user has reached the daily voice chat limit.
@@ -29705,7 +30096,8 @@ msgstr "Twoja oferta czatów z limitem zwiększonym %1$s-krotnie jest aktywna!"
 msgctxt ""
 "Description shown under the title on the Sync & Backup settings screen"
 msgid "Your Duck.ai chats are being synced with end-to-end encryption."
-msgstr "Twoje czaty Duck.ai są synchronizowane z użyciem szyfrowania end-to-end."
+msgstr ""
+"Twoje czaty Duck.ai są synchronizowane z użyciem szyfrowania end-to-end."
 
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
@@ -29794,8 +30186,8 @@ msgid ""
 "Your browser provides a list of your most-visited sites. DuckDuckGo never "
 "has access to this data."
 msgstr ""
-"Twoja przeglądarka udostępnia listę najczęściej odwiedzanych "
-"witryn.DuckDuckGo nigdy nie ma dostępu do tych danych."
+"Twoja przeglądarka udostępnia listę najczęściej odwiedzanych witryn."
+"DuckDuckGo nigdy nie ma dostępu do tych danych."
 
 # smartling.placeholder_format=C
 msgctxt "new tab page"
@@ -29834,7 +30226,8 @@ msgstr ""
 #. Text for a promotional card that informs users that their chats with the AI model are private and are never saved or used to train AI models.
 msgctxt "Promotional text emphasizing privacy of user chats"
 msgid "Your chats are private, and are never used to train AI models"
-msgstr "Twoje czaty są prywatne i nigdy nie są wykorzystywane do trenowania modeli AI"
+msgstr ""
+"Twoje czaty są prywatne i nigdy nie są wykorzystywane do trenowania modeli AI"
 
 # smartling.placeholder_format=C
 #. Text for a description of the active privacy protection for DuckDuckGo's AI Chat feature.
