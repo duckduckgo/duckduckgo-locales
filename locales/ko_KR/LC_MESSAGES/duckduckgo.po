@@ -192,6 +192,30 @@ msgid "%s characters left"
 msgstr "%1$s 자 남음"
 
 # smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were not imported because chat history was full. The first %s is the number of chats left out, e.g. 60; the second is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "%s chats didn't fit. Chat history keeps up to %s chats."
+msgstr "%1$s 개의 채팅이 들어가지 못했어요. 채팅 기록에는 최대 %2$s 개의 채팅이 저장돼요."
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "%s chats imported"
+msgstr "채팅 %1$s 개를 가져왔어요"
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "%s chats imported"
+msgstr "채팅 %1$s 개를 가져왔어요"
+
+# smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were skipped because an earlier import already added them to chat history. %s is the number of chats skipped, e.g. 40.
+msgctxt "Message in the import result modal"
+msgid "%s chats were already in your chat history."
+msgstr "채팅 %1$s 개는 채팅 기록에 이미 있어요."
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for two seconds in the middle of the board when a supply drop (a crate hanging from a parachute) lands, naming what the crate holds. %s is the name of what it holds (GAMES_DAX_ARTILLERY_ITEM_*), for example 'Splitter crate!' or 'Shield crate!'. The player collects it by landing a shot on or beside it.
 msgid "%s crate!"
 msgstr "%1$s 상자!"
@@ -781,6 +805,14 @@ msgid "(allowed in this chat)"
 msgstr "(이 채팅에서 허용됨)"
 
 # smartling.placeholder_format=C
+#. Fills %s in 'Drop your file here %s' and 'Upload your file here %s', in lighter text. zip and json are file types: don't translate them, only 'or'.
+msgctxt ""
+"Accepted file types, after the label of the file area in the chat import "
+"modal"
+msgid "(zip or json)"
+msgstr "(zip 또는 json)"
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Flutter', a small game made by DuckDuckGo where Dax flies right through gates of blocks, flapping to stay in the gaps and collecting small groups of bread crumbs, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: a few characters. Shown for a moment beside Dax when he takes a treat (duck food in a bubble) or every crumb of a group (a 'bread run'), or where a tracker or a drone was when he shoots it: the points it gave. %s is the points, for example '150', so the whole reads '+150'. Keep the plus sign and %s, and add nothing unless your language needs a word or mark around the number.
 msgid "+%s"
 msgstr "+%1$s"
@@ -832,6 +864,30 @@ msgstr "지난 24시간 동안 DuckDuckGo가 1번의 시도 차단"
 msgctxt "Character count of a pasted-text attachment"
 msgid "1 character"
 msgstr "1자"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was not imported because chat history was full. %s is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "1 chat didn't fit. Chat history keeps up to %s chats."
+msgstr "1개의 채팅이 들어가지 못했어요. 채팅 기록에는 최대 %1$s개의 채팅이 저장돼요."
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "1 chat imported"
+msgstr "채팅 1개를 가져왔어요"
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "1 chat imported"
+msgstr "채팅 1개를 가져왔어요"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was skipped because an earlier import already added it to chat history.
+msgctxt "Message in the import result modal"
+msgid "1 chat was already in your chat history."
+msgstr "채팅 1개는 채팅 기록에 이미 있어요."
 
 # smartling.placeholder_format=C
 #. We realise this is the incorrect way to handle plurals. Sorry, we are working on a fix.
@@ -1163,7 +1219,7 @@ msgstr "%1$s<strong>에 대한 답변 표시</strong>"
 # smartling.placeholder_format=C
 #. Drawn in the top-left corner of each playing card of 'Dax Solitaire', a small card game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. One letter (two at most): the card is 36 pixels wide. The Ace (the card with value one, the lowest). Use the letter that playing cards show for the Ace in your language.
 msgid "A"
-msgstr ""
+msgstr "A"
 
 # smartling.placeholder_format=C
 #. Indicates the Win-Loss record of a team when playing away
@@ -1197,12 +1253,12 @@ msgstr "Search Assist가 네트워크 문제로 답변을 생성하지 못하고
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. The question at the top of the panel that the 'New deal' button opens: giving up the cards on the table for new ones costs one of the player's lives. Under it are two big buttons, 'Keep playing' and 'Deal again'.
 msgid "A new deal costs a life"
-msgstr ""
+msgstr "새 판을 시작하면 목숨 하나를 잃어요"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Question at the top of the panel that opens from the 'New puzzle' button, over two buttons: 'Keep playing' and 'New puzzle'.
 msgid "A new puzzle costs a life"
-msgstr ""
+msgstr "새 퍼즐을 시작하면 목숨 하나를 잃어요"
 
 # smartling.placeholder_format=C
 #. Text informing the user that a new version of AI Chat is available and they need to refresh the page.
@@ -1860,6 +1916,12 @@ msgid "Add premium protections today"
 msgstr "지금 프리미엄 보호 기능을 추가하세요"
 
 # smartling.placeholder_format=C
+#. Sentence case.
+msgctxt "Heading above the area where the exported file is dropped or selected"
+msgid "Add the file to import"
+msgstr "가져올 파일 추가"
+
+# smartling.placeholder_format=C
 #. Link to add the DuckDuckGo extension to the user's web browser. The placeholder is the name of the browser the user is currently using. For example: 'Add to Chrome'
 msgid "Add to %s"
 msgstr "%1$s에 추가"
@@ -2235,7 +2297,7 @@ msgstr "다 됐어요!"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown in large letters when the player clears a level: every card is on its nest (home). The next level follows.
 msgid "All home!"
-msgstr ""
+msgstr "모두 둥지에!"
 
 # smartling.placeholder_format=C
 #. Accessible label (aria-label) for the read-only textarea in the Customize Responses dialog that shows the combined instructions sent to the AI model. Announced by screen readers only, not visible on screen.
@@ -2734,7 +2796,7 @@ msgstr "링크가 있는 모든 사람이 채팅을 보고 사본을 저장할 �
 #. Shown before creating a share link. Further messages sent by the person sharing or by a recipient continuing their own copy will not be added to the shared chat.
 msgid ""
 "Anything sent afterward, by either party, will not be visible to others."
-msgstr ""
+msgstr "이후 어느 쪽에서 보내는 메시지도 다른 사람에게 표시되지 않아요."
 
 # smartling.placeholder_format=C
 msgid "Anywhere"
@@ -2905,7 +2967,7 @@ msgstr "방향키, 마우스, 드래그 - 이동"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. Shown under the start line: the arrow keys, a tap (forward) or a swipe on a touch screen make Dax hop one tile that way.
 msgid "Arrows, tap or swipe to hop"
-msgstr ""
+msgstr "방향키, 탭 또는 화면 밀기 - 한 칸 점프"
 
 # smartling.placeholder_format=C
 msgid "Aruba"
@@ -3626,7 +3688,7 @@ msgstr "최고 기록 %1$s"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown after a level is cleared, beside the time it took: the fastest time this level was cleared on this device before. The first %s is the minutes; the second and third are the tens and the ones of the seconds, so '2', '0' and '5' show 'Best 2:05'.
 msgid "Best %s:%s%s"
-msgstr ""
+msgstr "최고 기록 %1$s:%2$s%3$s"
 
 # smartling.placeholder_format=C
 #. Label for the best answer badge in the rich caption upvote carousel.
@@ -3959,6 +4021,23 @@ msgid "Breezy"
 msgstr "미풍"
 
 # smartling.placeholder_format=C
+#. Supporting copy under the import headline in the About Chat History modal. Only the text of ChatGPT conversations is imported: images, videos and personal data from the export are left out.
+msgctxt "Chat history about modal list item description"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr "대화를 가져오세요. 이미지, 동영상, 개인 정보는 가져오지 않아요."
+
+# smartling.placeholder_format=C
+#. Explains what the Import button does: the user picks the export file ChatGPT emailed them, and Duck.ai reads it locally to add those chats to Duck.ai's chat history.
+msgctxt ""
+"Description of the Import from ChatGPT row on the Duck.ai chat settings page"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr "대화를 가져오세요. 이미지, 동영상, 개인 정보는 가져오지 않아요."
+
+# smartling.placeholder_format=C
 msgid "British Virgin Islands"
 msgstr "영국령 버진아일랜드"
 
@@ -4092,7 +4171,7 @@ msgstr "브루나이 "
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown before the first move of each deal. A is the Ace and K the King, as on the cards: use the letters the cards show in your language (see the strings for the card letters).
 msgid "Build each nest up from A to K"
-msgstr ""
+msgstr "각 둥지를 A부터 K까지 쌓으세요"
 
 # smartling.placeholder_format=C
 #. Text that indicates which source an AI Model was built with, such as 'Built with Meta Llama 3'. Note that 'built' is used in the context of software, not of e.g. construction.
@@ -4161,6 +4240,8 @@ msgid ""
 "By enabling Private Memory, you consent to Duck.ai privately saving "
 "information from your prompts and including it in your chats when relevant."
 msgstr ""
+"비공개 메모리를 활성화함으로써, Duck.ai가 내 프롬프트에 있는 정보를 비공개로 저장하고 관련 있는 상황에서 내 채팅에 포함시키는 데 "
+"동의합니다."
 
 # smartling.placeholder_format=C
 #. Consent paragraph under the banner offering to turn on Private Memory. A 'Learn more' link follows.
@@ -4169,6 +4250,8 @@ msgid ""
 "By enabling Private Memory, you consent to Duck.ai privately saving "
 "information from your prompts and including it in your chats when relevant."
 msgstr ""
+"비공개 메모리를 활성화함으로써, Duck.ai가 내 프롬프트에 있는 정보를 비공개로 저장하고 관련 있는 상황에서 내 채팅에 포함시키는 데 "
+"동의합니다."
 
 # smartling.placeholder_format=C
 #. Followed by a Learn more link.
@@ -4176,9 +4259,7 @@ msgctxt "Consent line in the dialog that turns Private Memory on"
 msgid ""
 "By enabling Private Memory, you consent to privately saving information from "
 "your prompts."
-msgstr ""
-"비공개 메모리를 활성화함으로써, 내 프롬프트에 있는 정보를 비공개로 저장하는 "
-"데 동의합니다."
+msgstr "비공개 메모리를 활성화함으로써, 내 프롬프트에 있는 정보를 비공개로 저장하는 데 동의합니다."
 
 # smartling.placeholder_format=C
 #. Description for the consent highlight in the dictation consent modal. %s is replaced with a link to the help page.
@@ -4914,6 +4995,12 @@ msgid "Chat with popular AI models, anonymized by us."
 msgstr "DuckDuckGo의 익명화를 통해 인기 AI 모델과 채팅하세요."
 
 # smartling.placeholder_format=C
+#. After asking ChatGPT for an export, it sends the file by email.
+msgctxt "Second step in the chat import modal"
+msgid "ChatGPT will email you the file within 24 hours."
+msgstr "ChatGPT에서 24시간 이내에 파일을 이메일로 보내드려요."
+
+# smartling.placeholder_format=C
 #. Text for a button button that allows users to access their recent chat conversations. The translation should convey the meaning of 'recent activity' or 'recently generated conversations', not historical events or periods.
 msgctxt "Button text for showing chat history"
 msgid "Chats"
@@ -5194,7 +5281,7 @@ msgstr "음성 선택"
 # smartling.placeholder_format=C
 #. In the full-screen window of a small game made by DuckDuckGo (for example 'Dax Sudoku'). Heading over a row of buttons shown before a game starts, one for each difficulty the game has (for example Easy, Medium, Hard, Expert). The player picks the one to start on.
 msgid "Choose difficulty"
-msgstr ""
+msgstr "난이도 선택"
 
 # smartling.placeholder_format=C
 #. Body text of the VPN instant answer shown on the search results page. One of several messages rotated over time. '40+ server locations worldwide' are the VPN server locations the user can connect through; the VPN also helps block harmful sites and scams.
@@ -5402,7 +5489,7 @@ msgstr "자주 쿠키를 삭제하시나요?"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Big text on the banner when every cell of the puzzle is filled in correctly.
 msgid "Cleared!"
-msgstr ""
+msgstr "퍼즐 완료!"
 
 # smartling.placeholder_format=C
 #. Text explaining what happens to recent chats when browser data is cleared.
@@ -5552,7 +5639,7 @@ msgstr "확인을 클릭하세요."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown before the first move of a game, with a mouse or keyboard: a click moves a card to the best place it can go, a drag moves it where it is dropped; with the keyboard, the arrow keys choose a card, Space picks it up and puts it down, and F sends it to its nest.
 msgid "Click a card to move it. Keys: arrows, Space, F"
-msgstr ""
+msgstr "카드를 클릭해 이동하세요. 키: 방향키, 스페이스, F"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the flag hint before the first move, on the harder levels, with a mouse or keyboard. An open tile shows a number: how many trackers are next to it. Once the player has put that many flags next to it, a click on the number opens all its other neighbours at once.
@@ -6407,7 +6494,7 @@ msgstr "복사됨"
 #. Short tooltip, or on touch screens a short message, shown below the copy button of the translations module for 2 seconds after the user has copied the translated text to the clipboard.
 msgctxt "translations_module"
 msgid "Copied"
-msgstr ""
+msgstr "복사됨"
 
 # smartling.placeholder_format=C
 #. Title-case label that temporarily replaces Copy Report after the report was copied.
@@ -6450,7 +6537,7 @@ msgstr "복사"
 #. Short tooltip shown below the copy button of the translations module when the user hovers over it. The button copies the translated text to the clipboard.
 msgctxt "translations_module"
 msgid "Copy"
-msgstr ""
+msgstr "복사"
 
 # smartling.placeholder_format=C
 #. Instructions on how to change the default search engine
@@ -6589,6 +6676,18 @@ msgctxt ""
 "Error message shown under the AI chat input when taking a screenshot failed"
 msgid "Couldn't capture screenshot"
 msgstr "스크린샷을 캡처하지 못했어요"
+
+# smartling.placeholder_format=C
+#. Shown above the reason, e.g. the file isn't a ChatGPT export, or chat history is full.
+msgctxt "Title of the import result modal when no chat was imported"
+msgid "Couldn't import chats"
+msgstr "채팅을 가져오지 못했어요"
+
+# smartling.placeholder_format=C
+#. Shown when the import failed for another reason, e.g. a damaged file.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "Couldn't import this file. Try again."
+msgstr "이 파일을 가져오지 못했어요. 다시 시도하세요."
 
 # smartling.placeholder_format=C
 #. Inline error shown on the recovery code screen when exportSyncSettings rejects.
@@ -7106,7 +7205,7 @@ msgstr "우산 아래 있는 Dax. 비를 내리게 하려면 누르세요."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the button is 140 pixels wide. A big button on the panel that the 'New deal' button opens: it gives up the cards on the table and deals new ones on the same level, for one life.
 msgid "Deal again"
-msgstr ""
+msgstr "다시 나누기"
 
 # smartling.placeholder_format=C
 #. Heading for the table column indicating how many deaths there have been in that location
@@ -7512,7 +7611,7 @@ msgstr "기기 동기화 완료"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. A line of the bar over the board at the start of each level where the two long diagonals of the grid (tinted cells corner to corner) must also hold each number from 1 to 9 once. It states the rule: the diagonals hold each number once too.
 msgid "Diagonals: 1-9 once each too"
-msgstr ""
+msgstr "대각선: 1～9를 한 번씩"
 
 # smartling.placeholder_format=C
 #. Accessible label for the microphone button in the duck.ai chat input toolbar.
@@ -8203,12 +8302,12 @@ msgstr "드래그하여 선택"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the goal before the first move of a deal: the rules of this level. 'Draw %s': each tap on the face-down pile (the stock) turns this many cards face up, '1' or '3'. '%s passes': how many times in all the player may go through the whole stock, 2 or more (for example '3 passes'). Keep the middle dot (·) as the separator.
 msgid "Draw %s · %s passes"
-msgstr ""
+msgstr "한 번에 %1$s장 · 덱 %2$s회 순환"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the goal before the first move of a deal: the rules of this level. 'Draw %s': each tap on the face-down pile (the stock) turns this many cards face up, '1' or '3'. 'Unlimited passes': the player may go through the whole stock as many times as they like. Keep the middle dot (·) as the separator.
 msgid "Draw %s · Unlimited passes"
-msgstr ""
+msgstr "한 번에 %1$s장 · 덱 무제한 순환"
 
 # smartling.placeholder_format=C
 #. Indicates this is the number of draws for this team in e.g. soccer
@@ -8250,6 +8349,12 @@ msgstr "드롭골"
 msgctxt "Drop PDF files to be uploaded to the Duck.ai chat conversation"
 msgid "Drop your PDF files"
 msgstr "PDF 파일을 끌어오세요"
+
+# smartling.placeholder_format=C
+#. Shown on larger screens, where the exported file can be dragged onto this area. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the area that takes a dropped file, in the chat import modal"
+msgid "Drop your file here %s"
+msgstr "여기에 파일을 드롭하세요 %1$s"
 
 # smartling.placeholder_format=C
 #. Text shown when user is dragging files over the AI chat interface to add images to the current AI chat message being composed.
@@ -8356,6 +8461,8 @@ msgid ""
 "Duck.ai can remember %s for future chats. It only remembers specific "
 "statements you make and informs you when it saves a new memory."
 msgstr ""
+"Duck.ai가 향후 채팅을 위해 '%1$s'(을)를 기억할 수 있습니다. 사용자가 직접 언급한 특정 내용만 기억하고, 새 메모리를 "
+"저장할 때마다 사용자에게 알립니다."
 
 # smartling.placeholder_format=C
 #. Explains Private Memory.
@@ -8932,8 +9039,8 @@ msgid ""
 "so your question is never tied to you. Your internet provider can’t even see "
 "what you search for."
 msgstr ""
-"DuckDuckGo는 검색 내용을 추적하거나 개인정보를 수집하지 않으므로, 질문이 사용"
-"자와 절대 결부되지 않습니다. 검색 내용은 통신사도 볼 수 없습니다."
+"DuckDuckGo는 검색 내용을 추적하거나 개인정보를 수집하지 않으므로, 질문이 사용자와 절대 결부되지 않습니다. 검색 내용은 통신사도 "
+"볼 수 없습니다."
 
 # smartling.placeholder_format=C
 msgctxt ""
@@ -8992,7 +9099,7 @@ msgstr "이 지역에서는 DuckDuckGo를 구독할 수 없습니다."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. A line of the count under 'Level cleared!'. The first %s is how many lost ducklings Dax brought to the nest (it counts up one by one), the second the points each adds, for example 'Ducklings 2 x 100'. The x means 'times'.
 msgid "Ducklings %s x %s"
-msgstr ""
+msgstr "아기 오리 %1$s x %2$s"
 
 # smartling.placeholder_format=C
 #. Label for the option prompting the AI assistant to use 'ducky' tone in its responses. When this option is selected, the AI assistant speaks like a duck.
@@ -9077,7 +9184,7 @@ msgid "Eastern Conference"
 msgstr "동부 콘퍼런스"
 
 # smartling.placeholder_format=C
-#. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the first and easiest. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53).
+#. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the level's difficulty, the first and easiest of three (easy, medium, hard). On easy levels the stock turns one card at a time with no limit on passes through it. It also labels a button under 'Choose difficulty' before the game starts, which starts the game on this difficulty.
 msgctxt "difficulty"
 msgid "Easy"
 msgstr "쉬움"
@@ -9398,7 +9505,7 @@ msgstr "암호화된 모델"
 #. Shown before and after creating a share link. Explains that DuckDuckGo cannot read the stored encrypted copy of the chat.
 msgid ""
 "Encrypted. Not even DuckDuckGo can read the shared chat once it is stored."
-msgstr ""
+msgstr "암호화됨. 공유 채팅이 저장되면 DuckDuckGo도 채팅 내용을 읽을 수 없어요."
 
 # smartling.placeholder_format=C
 #. Explains that the shared chat is encrypted so DuckDuckGo cannot read its contents.
@@ -9757,7 +9864,7 @@ msgstr "둘러보기 펼치기"
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the puzzle's difficulty. The game has four: easy (a small 4x4 grid), medium (6x6, then an easy 9x9), hard (9x9) and expert (9x9 with the diagonals too). This is the fourth and hardest. It also labels a button under 'Choose difficulty' before the game starts, which starts the game on this difficulty.
 msgctxt "difficulty"
 msgid "Expert"
-msgstr ""
+msgstr "전문가"
 
 # smartling.placeholder_format=C
 #. Subtitle for the Collaborations promotional card at the bottom of search results. Describes the branded merchandise line. 'Give a duck' is a wordplay on the DuckDuckGo brand name.
@@ -9934,6 +10041,13 @@ msgstr "채팅 내보내기"
 msgctxt "AI Chat - Tooltip for export chat action"
 msgid "Export conversation"
 msgstr "대화 내보내기"
+
+# smartling.placeholder_format=C
+#. ChatGPT is a product name, don't translate it.
+msgctxt ""
+"Title of the chat import modal that explains how to export chats from ChatGPT"
+msgid "Export from ChatGPT"
+msgstr "ChatGPT에서 내보내기"
 
 # smartling.placeholder_format=C
 #. In the context of an AI Chat, tooltip text for the button that exports the whole voice chat transcript to a text file.
@@ -11442,6 +11556,12 @@ msgid "Go to Search Engine."
 msgstr "검색 엔진으로 이동하세요."
 
 # smartling.placeholder_format=C
+#. Where to find the export in ChatGPT. Settings, Data Controls, Export data and Export are ChatGPT's own menu labels: use the labels ChatGPT shows in this language if they differ.
+msgctxt "First step in the chat import modal, under a link to chatgpt.com"
+msgid "Go to Settings › Data Controls › Export data › Export"
+msgstr "설정 › 데이터 제어 › 데이터 내보내기 › 내보내기로 이동하세요"
+
+# smartling.placeholder_format=C
 #. Accessibility label for the ball icon shown between the two teams' goalscorers in a soccer match timeline.
 msgctxt "Sports module"
 msgid "Goal"
@@ -11761,7 +11881,7 @@ msgid "Halftime"
 msgstr "하프타임"
 
 # smartling.placeholder_format=C
-#. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the last and hardest. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53).
+#. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the last and hardest. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53). It also labels a button under 'Choose difficulty' before the game starts, which starts the game on this difficulty.
 msgctxt "difficulty"
 msgid "Hard"
 msgstr "어려움"
@@ -11790,8 +11910,8 @@ msgid ""
 "Have a follow-up? Ask it in %sDuck.ai%s, our private AI chat with a choice "
 "of popular AIs like ChatGPT, Claude, and more."
 msgstr ""
-"후속 질문이 있나요? 저희의 비공개 AI 채팅인 %1$sDuck.ai%2$s에서 질문해 보세"
-"요, ChatGPT, Claude 등 인기 AI를 선택할 수 있어요."
+"후속 질문이 있나요? 저희의 비공개 AI 채팅인 %1$sDuck.ai%2$s에서 질문해 보세요, ChatGPT, Claude 등 인기 "
+"AI를 선택할 수 있어요."
 
 # smartling.placeholder_format=C
 #. Description of the daily/hourly weather condition, as returned from the (WeatherKit) API
@@ -12249,7 +12369,7 @@ msgstr "힌디어"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Label of a small button at the top: Dax, the DuckDuckGo duck mascot, hops onto a cell and fills in the right number, once a level. Keep it under 6 letters.
 msgid "Hint"
-msgstr ""
+msgstr "힌트"
 
 # smartling.placeholder_format=C
 #. Indicate that we have no chart data for prices of the current stock
@@ -12762,7 +12882,7 @@ msgctxt ""
 "Error message when image upload and image generation are temporarily turned "
 "off"
 msgid "Image features are currently unavailable. Please try again later."
-msgstr ""
+msgstr "현재 이미지 기능을 사용할 수 없습니다. 잠시 후 다시 시도하세요."
 
 # smartling.placeholder_format=C
 #. Error message displayed when Duck.ai image features (upload and generation) are disabled server-side
@@ -12886,6 +13006,12 @@ msgid "Images: %s"
 msgstr "이미지: %1$s"
 
 # smartling.placeholder_format=C
+#. Title-case button label. Opens a modal that explains how to export from ChatGPT and takes the exported file.
+msgctxt "Button on the Import from ChatGPT settings row"
+msgid "Import"
+msgstr "가져오기"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import Your Chats"
@@ -12898,10 +13024,42 @@ msgid "Import all your chats"
 msgstr "내 채팅 전부 가져오기"
 
 # smartling.placeholder_format=C
+#. Title-case label for the setting that imports chat history from another AI assistant's data export into Duck.ai.
+msgctxt ""
+"Title of the Import Chats from ChatGPT row on the Duck.ai chat settings page"
+msgid "Import from ChatGPT"
+msgstr "ChatGPT에서 가져오기"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import your chat history"
 msgstr "내 채팅 기록 가져오기"
+
+# smartling.placeholder_format=C
+#. Headline in the About Chat History modal saying that chats from ChatGPT can be imported into Duck.ai.
+msgctxt "Chat history about modal list item headline"
+msgid "Import your chats from ChatGPT"
+msgstr "ChatGPT에서 채팅 가져오기"
+
+# smartling.placeholder_format=C
+#. Shown in a chat imported from another AI assistant, where the imported history ends. The first %s is the assistant's product name, e.g. 'ChatGPT'; the second is the Duck.ai model the chat continues with, e.g. 'GPT-5 mini'.
+msgctxt "Divider in an imported chat, under the last imported message"
+msgid "Imported from %s · Switched to %s"
+msgstr "%1$s에서 가져옴 · %2$s(으)로 전환됨"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export and adds its chats to chat history.
+msgctxt ""
+"Status under the Import from ChatGPT settings row while an import runs"
+msgid "Importing"
+msgstr "가져오는 중"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export file and adds its chats to chat history.
+msgctxt "Title of the modal shown while chats are imported"
+msgid "Importing"
+msgstr "가져오는 중"
 
 # smartling.placeholder_format=C
 #. Title shown while importing chats.
@@ -13122,9 +13280,7 @@ msgctxt "Point in the dialog that turns Private Memory on"
 msgid ""
 "Information is stored privately and only sent to model providers when "
 "needed. Manage or turn off in Settings anytime."
-msgstr ""
-"정보는 비공개로 저장되며, 필요한 경우에만 모델 제공사에 전송됩니다. 설정에서 "
-"언제든 관리하거나 사용을 중지할 수 있습니다."
+msgstr "정보는 비공개로 저장되며, 필요한 경우에만 모델 제공사에 전송됩니다. 설정에서 언제든 관리하거나 사용을 중지할 수 있습니다."
 
 # smartling.placeholder_format=C
 #. Feedback option when AI response is up-to-date
@@ -13427,7 +13583,7 @@ msgstr "코트디부아르"
 # smartling.placeholder_format=C
 #. Drawn in the top-left corner of each playing card of 'Dax Solitaire', a small card game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. One letter (two at most): the card is 36 pixels wide. The Jack (the card above 10, drawn here as a duckling). Use the letter that playing cards show for the Jack in your language.
 msgid "J"
-msgstr ""
+msgstr "J"
 
 # smartling.placeholder_format=C
 msgid "Jamaica"
@@ -13483,7 +13639,7 @@ msgstr "방금"
 # smartling.placeholder_format=C
 #. Drawn in the top-left corner of each playing card of 'Dax Solitaire', a small card game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. One letter (two at most): the card is 36 pixels wide. The King (the highest card, drawn here as a drake with a crown). Also drawn faintly on an empty column, where only a King may go. Use the letter that playing cards show for the King in your language.
 msgid "K"
-msgstr ""
+msgstr "K"
 
 # smartling.placeholder_format=C
 #. The name of the Kannada language
@@ -14025,7 +14181,7 @@ msgstr "레벨 %1$s"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. The first line of the count under 'Level cleared!': the points added for clearing the level. %s is the points, for example '300'.
 msgid "Level bonus %s"
-msgstr ""
+msgstr "레벨 보너스 %1$s"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Bricks', a small brick-breaking game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for a moment when every brick of a level is broken.
@@ -14392,7 +14548,7 @@ msgstr "긴 발판!"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Second line of the start bar, on a touch screen: a long press switches between placing numbers and writing small pencil-mark notes in a cell.
 msgid "Long press for notes"
-msgstr ""
+msgstr "길게 눌러 메모"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under 'Pick a tile' before the first move, on a touch screen: holding a finger on a tile puts a flag on it, to mark a tracker.
@@ -14896,7 +15052,7 @@ msgid "Medals"
 msgstr "메달"
 
 # smartling.placeholder_format=C
-#. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the middle one. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53).
+#. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the middle one. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53). It also labels a button under 'Choose difficulty' before the game starts, which starts the game on this difficulty.
 msgctxt "difficulty"
 msgid "Medium"
 msgstr "중간"
@@ -14931,6 +15087,8 @@ msgid ""
 "Memories are stored privately and used to add context to your chats when "
 "relevant. Manage or turn off in Settings anytime."
 msgstr ""
+"메모리는 비공개로 저장되고, 관련이 있을 때 사용자의 채팅에 맥락을 더하는 데 사용됩니다. 설정에서 언제든 관리하거나 사용을 중지할 수 "
+"있습니다."
 
 # smartling.placeholder_format=C
 #. Note above the dimmed list while memory is off (paused) and memories are saved. Followed by a Learn more link.
@@ -15906,7 +16064,7 @@ msgstr "랩 신기록!"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Under the cleared banner. Shown after a level is cleared, beside the time it took, when that time beats the fastest time this level was cleared on this device before.
 msgid "New best!"
-msgstr ""
+msgstr "신기록!"
 
 # smartling.placeholder_format=C
 #. Response a user can select in a feedback form, indicating that they have a new browser or computer.
@@ -15923,7 +16081,7 @@ msgstr "새로운 채팅"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. A small button at the bottom left (64 pixels wide): it asks whether to give up the cards on the table and deal new ones, for a life. Also shown in large letters after the player does so.
 msgid "New deal"
-msgstr ""
+msgstr "새 판"
 
 # smartling.placeholder_format=C
 #. Title shown to the joiner device (the one that is not logged in) after the two devices have successfully paired. %s is a line break so the title wraps after "to"; rendered via <Translate>. This screen prompts the user to save the recovery code.
@@ -15951,12 +16109,12 @@ msgstr ""
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Label of a small button at the top (keep it under 11 letters), of the button on the panel that confirms it, and big text on the banner after: the player gives up this puzzle for a fresh one of the same level, which costs a life.
 msgid "New puzzle"
-msgstr ""
+msgstr "새 퍼즐"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. A line on the banner shown when a level is cleared, only before the first level where the two long diagonals of the grid (tinted cells corner to corner) must also hold each number once: it announces that the next level adds this rule.
 msgid "New rule: diagonals"
-msgstr ""
+msgstr "새 규칙: 대각선"
 
 # smartling.placeholder_format=C
 #. Question in a feedback form.
@@ -16273,12 +16431,12 @@ msgstr "%1$s%2$s%3$s에 대한 검색 결과가 더 이상 없습니다."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown in large letters when the cards on the table can no longer be moved in any useful way. The player loses a life and gets a new deal.
 msgid "No moves left"
-msgstr ""
+msgstr "더는 이동할 수 없어요"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown on the easy levels when the cards on the table can no longer be moved in any useful way: the player can take moves back with the 'Undo' button, or give up the cards with the 'New deal' button (for a life).
 msgid "No moves left. Undo, or New deal"
-msgstr ""
+msgstr "더는 이동할 수 없어요. 되돌리기 또는 새 판"
 
 # smartling.placeholder_format=C
 #. A message displayed when no news articles are found for a search query
@@ -16649,7 +16807,7 @@ msgstr "나중에"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. A neutral line in a bar over the top of the board when every cell is filled but the puzzle is not right: some number is used twice in a row, column or box, and those cells are outlined. It is a hint to look for repeats, not a scolding.
 msgid "Not quite. Check for repeats"
-msgstr ""
+msgstr "아직 맞지 않아요. 중복을 확인해 보세요"
 
 # smartling.placeholder_format=C
 #. Negative feedback reason for the Explore More module and its individual questions: the suggested questions are not relevant to what the user searched for.
@@ -16707,7 +16865,7 @@ msgstr "탐색해 볼 만하지 않아요"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Label of a small button at the top right. It switches between placing numbers and writing small pencil-mark notes in a cell. Keep it under 8 letters.
 msgid "Notes"
-msgstr ""
+msgstr "메모"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Said in a speech bubble over a tracker for a second and a half, now and then, as it fires a shot at Dax. A short joke in the tracker's voice, one of thirty; keep it short, as the bubble sits over a launcher on a board 320 pixels wide. The line is: Nothing to hide? (a tracker mocking the saying that only people with something to hide want privacy)
@@ -17060,7 +17218,7 @@ msgstr "온라인 기사"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown for a moment when the player drops a card other than a King on an empty column: the rule is that only a King (with any cards on it) may go to an empty column.
 msgid "Only a King"
-msgstr ""
+msgstr "K만 가능"
 
 # smartling.placeholder_format=C
 #. Menu option to only show search results from the selected site
@@ -18246,7 +18404,7 @@ msgstr "카테고리 선택"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. First line of a bar over the top of the board before the first move: tap a cell, then a number under the board.
 msgid "Pick a cell, then a number"
-msgstr ""
+msgstr "칸을 선택한 다음 숫자를 고르세요"
 
 # smartling.placeholder_format=C
 #. Text displayed in the header of the modal that allows the user to pick an AI chat model.
@@ -19443,7 +19601,7 @@ msgstr "피라미드 사구"
 # smartling.placeholder_format=C
 #. Drawn in the top-left corner of each playing card of 'Dax Solitaire', a small card game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. One letter (two at most): the card is 36 pixels wide. The Queen (the card above the Jack, drawn here as a hen duck). Use the letter that playing cards show for the Queen in your language.
 msgid "Q"
-msgstr ""
+msgstr "Q"
 
 # smartling.placeholder_format=C
 msgid "Qatar"
@@ -19593,6 +19751,12 @@ msgstr "%1$s 읽기"
 msgctxt "Assistant response tool result"
 msgid "Read this tab"
 msgstr "이 탭 읽기"
+
+# smartling.placeholder_format=C
+#. %s is the name of the export file the user picked, e.g. conversations.json.
+msgctxt "Progress message in the Importing modal, next to a spinner"
+msgid "Reading %s..."
+msgstr "%1$s 읽는 중..."
 
 # smartling.placeholder_format=C
 #. Text displayed while the AI assistant is reading a specific local document, such as an uploaded file or attached page context, while generating a response.
@@ -20426,9 +20590,8 @@ msgid ""
 "legal, financial, investment, or other professional advice. Search Assist is "
 "subject to our %sTerms of Service%s."
 msgstr ""
-"응답은 교육 목적으로만 제공되며 의학적, 법률적, 금융적, 투자, 그 밖의 전문적"
-"인 조언을 제공하기 위한 것이 아닙니다. Search Assist에는 %1$s서비스 약관%2$s"
-"이 적용됩니다."
+"응답은 교육 목적으로만 제공되며 의학적, 법률적, 금융적, 투자, 그 밖의 전문적인 조언을 제공하기 위한 것이 아닙니다. Search "
+"Assist에는 %1$s서비스 약관%2$s이 적용됩니다."
 
 # smartling.placeholder_format=C
 #. Fourth paragraph of a section inviting users to learn more about the duckassist instant answer (based on generative AI)
@@ -20620,7 +20783,7 @@ msgstr "이 레시피를 다른 제공량에 맞게 다시 작성해줘."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. A tip shown before the first level with a river: Dax must hop onto the floating logs, as a hop into the water costs a life (though Dax is a duck, the river's current is too strong).
 msgid "Ride the logs. The current is too strong!"
-msgstr ""
+msgstr "통나무를 타고 건너세요. 물살이 너무 세요!"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under 'Pick a tile' before the first move, with a mouse or keyboard: a right click on a tile, or the F key on the selected tile, puts a flag on it, to mark a tracker.
@@ -20630,7 +20793,7 @@ msgstr "우클릭 또는 F - 표시"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sudoku', a small number puzzle game made by DuckDuckGo (a grid of numbers where every row, column and box holds each number once), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Second line of the start bar, with a mouse or keys: a right click or the N key (for notes) switches between placing numbers and writing small pencil-mark notes in a cell.
 msgid "Right click or N for notes"
-msgstr ""
+msgstr "우클릭 또는 N - 메모"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. The name of a power-up the player collects from a supply drop: the next shot rolls downhill where it lands and blasts when it meets a launcher, a wall or the bottom of a valley. A weapon Dax holds and arms with the weapon button. One short word, used inside 'Roller crate!', 'Arm Roller x2', 'Roller armed' and 'Roller added!'.
@@ -20685,7 +20848,7 @@ msgstr "루틴"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. Under the score, on the left, during play. The first %s is the highest row Dax has reached in this level, the second is the row of the nest at the top, for example 'Row 12 of 30'.
 msgid "Row %s of %s"
-msgstr ""
+msgstr "행 %1$s / %2$s"
 
 # smartling.placeholder_format=C
 #. Cricket scorecard: runs full name (tooltip)
@@ -21311,9 +21474,8 @@ msgid ""
 "make mistakes, so we provide links to these sources in the answer, helping "
 "you check anything important."
 msgstr ""
-"Search Assist는 웹에서 찾은 페이지를 바탕으로 AI가 답변을 생성해요. AI는 실수"
-"할 수 있으므로, 답변에 출처 링크를 제공해 중요한 내용을 확인할 수 있도록 도와"
-"드려요."
+"Search Assist는 웹에서 찾은 페이지를 바탕으로 AI가 답변을 생성해요. AI는 실수할 수 있으므로, 답변에 출처 링크를 제공해 "
+"중요한 내용을 확인할 수 있도록 도와드려요."
 
 # smartling.placeholder_format=C
 #. Title of the modal that explains how Search Assist works and protects privacy, opened from the info (i) button on Search Assist and Explore More. Please do not translate Search Assist.
@@ -21837,6 +21999,12 @@ msgstr "자세한 내용은 %1$sURL 매개변수 참조 페이지를%2$s 참조�
 msgctxt "SERP footer content"
 msgid "See what’s new"
 msgstr "새로운 기능 보기"
+
+# smartling.placeholder_format=C
+#. Title-case button label. Opens the file picker to choose the file exported from ChatGPT.
+msgctxt "Button in the chat import modal"
+msgid "Select"
+msgstr "선택"
 
 # smartling.placeholder_format=C
 #. Text for a button that appears in the context menu of a chat in chat history, that allows the user to select the chat and begin batch selection mode.
@@ -23410,6 +23578,12 @@ msgid "Somalia"
 msgstr "소말리아"
 
 # smartling.placeholder_format=C
+#. Shown under the result when some chats in the export had no text Duck.ai could import, or failed to save.
+msgctxt "Message in the import result modal"
+msgid "Some chats couldn't be imported."
+msgstr "일부 채팅을 가져오지 못했어요."
+
+# smartling.placeholder_format=C
 #. A feedback suggestion
 msgctxt "Feedback prompt"
 msgid "Something else"
@@ -23504,7 +23678,7 @@ msgstr "죄송합니다. 예기치 않은 오류가 생겼습니다."
 # smartling.placeholder_format=C
 #. Error message for the duckassist instant answer (based on generative AI) when it declines or cannot answer the query
 msgid "Sorry, couldn't find an answer for you this time."
-msgstr ""
+msgstr "죄송해요, 이번에는 답변을 찾지 못했어요."
 
 # smartling.placeholder_format=C
 #. Error message for the duckassist instant answer (based on generative AI)
@@ -24886,7 +25060,7 @@ msgstr "장착을 누르거나 F를 눌러 사용하세요"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown before the first move of a game, on a touch screen: a tap moves a card to the best place it can go, a drag moves it where the finger drops it, and holding a finger on a card sends it to its nest (home).
 msgid "Tap a card to move it. Long press sends it home"
-msgstr ""
+msgstr "카드를 탭해 이동하세요. 길게 누르면 홈으로 보냅니다."
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the flag hint before the first move, on the harder levels, on a touch screen. An open tile shows a number: how many trackers are next to it. Once the player has put that many flags next to it, a tap on the number opens all its other neighbours at once.
@@ -25459,6 +25633,12 @@ msgid ""
 msgstr "이 기기는 앞으로 다른 기기에서 동기화된 데이터에 접근할 수 없습니다. 마지막 채팅 %1$s개는 로컬 저장소에 남습니다."
 
 # smartling.placeholder_format=C
+#. Shown when the chosen ChatGPT export is valid but contains no chats with text.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "This export has no chats to import."
+msgstr "이 내보내기 파일에 가져올 채팅이 없어요."
+
+# smartling.placeholder_format=C
 #. Error message displayed when the user tries to attach a file that exceeds the maximum allowed size. Placeholder is the size limit in megabytes. E.g. This file is too large. The maximum file size is 5 MB
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB"
@@ -25469,6 +25649,14 @@ msgstr "파일이 너무 큽니다. 파일 용량 한도는 %1$sMB입니다."
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB."
 msgstr "파일이 너무 큽니다. 파일 용량 한도는 %1$sMB입니다."
+
+# smartling.placeholder_format=C
+#. Shown when the chosen file is not a ChatGPT data export. ChatGPT sends the export as a ZIP file linked from an email.
+msgctxt "Message in the import result modal, after an import failed"
+msgid ""
+"This file isn't a ChatGPT export. Choose the ZIP file from ChatGPT's export "
+"email."
+msgstr "이 파일은 ChatGPT 내보내기 파일이 아니에요. ChatGPT 내보내기 이메일에 있는 ZIP 파일을 선택해 주세요."
 
 # smartling.placeholder_format=C
 #. Generic error message displayed when the user tries to upload an unsupported file type and we cannot determine the accepted types
@@ -25823,7 +26011,7 @@ msgstr "시간 %1$s"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Under the cleared banner. Shown after a level is cleared: the time the level took, in minutes and seconds. The first %s is the minutes; the second and third are the tens and the ones of the seconds, so '2', '0' and '5' show 'Time 2:05'. Keep the colon between them as your language writes a clock time.
 msgid "Time %s:%s%s"
-msgstr ""
+msgstr "시간 %1$s:%2$s%3$s"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown after a grid is cleared. %s is the points added for clearing it fast, for example '2,450'.
@@ -26307,7 +26495,7 @@ msgstr "나를 대하는 방식:"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Crossing', a small game made by DuckDuckGo where Dax the duck hops across lanes of road and river, one hop at a time, to reach a nest, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 264 pixels wide. A line of the count under 'Level cleared!'. The first %s is how many treats (duck food) Dax ate in the level (it counts up one by one), the second the points each adds, for example 'Treats 1 x 150'. The x means 'times'.
 msgid "Treats %s x %s"
-msgstr ""
+msgstr "간식 %1$s x %2$s"
 
 # smartling.placeholder_format=C
 #. For rankings of sports leagues that come out on a periodic basis such as weekly, this represents the change in the rank of the team/player over that time period. For example, if in week 1 team A was ranked #5 but in week 2 team A was ranked #11, the trend would be -6.
@@ -27307,7 +27495,7 @@ msgstr "주제 이해하기"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the button is 64 pixels wide. A small button at the bottom of the board, on the easy levels only: it takes back the player's last move.
 msgid "Undo"
-msgstr ""
+msgstr "실행 취소"
 
 # smartling.placeholder_format=C
 #. Link in the toast that takes back the memories just saved.
@@ -27725,6 +27913,12 @@ msgstr "정식 사용자로 업그레이드"
 msgctxt "Promotional CTA for PDF upload feature"
 msgid "Upload PDF"
 msgstr "PDF 업로드"
+
+# smartling.placeholder_format=C
+#. Shown instead of 'Drop your file here' on phones, where files can't be dragged. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the file area in the chat import modal on small screens"
+msgid "Upload your file here %s"
+msgstr "여기에 파일을 업로드해 주세요 %1$s"
 
 # smartling.placeholder_format=C
 #. Screen-reader label for the icon in front of the name of the person or channel that uploaded the video.
@@ -28672,7 +28866,7 @@ msgstr "우리는 %1$s프라이버시를 존중하는 검색 광고%2$s로 돈�
 msgid ""
 "We may run anonymous third-party safety checks when creating a share link. "
 "No personal information is shared."
-msgstr ""
+msgstr "공유 링크를 만들 때 익명으로 제3자 안전성 검사를 진행할 수 있습니다. 개인정보는 공유되지 않습니다."
 
 # smartling.placeholder_format=C
 #. Message describing how DuckDuckGo users location access anonymously to provide better search results.
@@ -30111,6 +30305,12 @@ msgid "You can continue this chat when your limit resets on %s."
 msgstr "%1$s에 한도가 초기화되면 이 채팅을 이어갈 수 있습니다."
 
 # smartling.placeholder_format=C
+#. Tells the user the chats are now in Duck.ai, so they no longer need the export file they downloaded from the other AI app.
+msgctxt "Message in the import result modal after chats were imported"
+msgid "You can delete the exported file now"
+msgstr "내보낸 파일은 이제 삭제해도 돼요"
+
+# smartling.placeholder_format=C
 #. Text explaning how to change a passphrase.
 msgctxt "cloudsave"
 msgid ""
@@ -30561,9 +30761,7 @@ msgctxt "Body of the offer shown after closing sync setup"
 msgid ""
 "Your Duck.ai chats will be saved and end-to-end encrypted. You can connect "
 "other devices anytime."
-msgstr ""
-"Duck.ai 채팅이 저장되며 종단간 암호화됩니다. 언제든지 다른 기기를 연결할 수 "
-"있습니다."
+msgstr "Duck.ai 채팅이 저장되며 종단간 암호화됩니다. 언제든지 다른 기기를 연결할 수 있습니다."
 
 # smartling.placeholder_format=C
 msgctxt "homepage ATB modal"
@@ -30803,8 +31001,7 @@ msgctxt "Point in the dialog that turns Private Memory on"
 msgid ""
 "Your messages and saved memories are encrypted and can never be read by "
 "DuckDuckGo."
-msgstr ""
-"메시지와 저장된 메모리는 암호화되어 있어 DuckDuckGo도 절대 읽을 수 없어요."
+msgstr "메시지와 저장된 메모리는 암호화되어 있어 DuckDuckGo도 절대 읽을 수 없어요."
 
 # smartling.placeholder_format=C
 #. Label for the input field where user can specify how the AI assistant should refer to itself. Example: 'Your name (is): Fred'
@@ -30887,7 +31084,7 @@ msgstr "너의 역할"
 #. Who can read memories.
 msgctxt "Point in the dialog that turns Private Memory on"
 msgid "Your saved memories are never read by DuckDuckGo."
-msgstr ""
+msgstr "저장된 메모리는 DuckDuckGo가 절대 읽지 않아요."
 
 # smartling.placeholder_format=C
 #. An item in the ads tooltip that explains that your searches can’t be tied back to you.

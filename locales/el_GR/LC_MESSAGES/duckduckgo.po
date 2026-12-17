@@ -196,6 +196,32 @@ msgid "%s characters left"
 msgstr "%1$s χαρακτήρες απομένουν"
 
 # smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were not imported because chat history was full. The first %s is the number of chats left out, e.g. 60; the second is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "%s chats didn't fit. Chat history keeps up to %s chats."
+msgstr ""
+"%1$s συνομιλίες δεν χωρούσαν. Το ιστορικό συνομιλιών χωράει έως και %2$s "
+"συνομιλίες."
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "%s chats imported"
+msgstr "Εισήχθησαν %1$s συνομιλίες"
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "%s chats imported"
+msgstr "Εισήχθησαν %1$s συνομιλίες"
+
+# smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were skipped because an earlier import already added them to chat history. %s is the number of chats skipped, e.g. 40.
+msgctxt "Message in the import result modal"
+msgid "%s chats were already in your chat history."
+msgstr "%1$s συνομιλίες υπήρχαν ήδη στο ιστορικό συνομιλιών σας."
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for two seconds in the middle of the board when a supply drop (a crate hanging from a parachute) lands, naming what the crate holds. %s is the name of what it holds (GAMES_DAX_ARTILLERY_ITEM_*), for example 'Splitter crate!' or 'Shield crate!'. The player collects it by landing a shot on or beside it.
 msgid "%s crate!"
 msgstr "Κιβώτιο %1$s!"
@@ -815,6 +841,14 @@ msgid "(allowed in this chat)"
 msgstr "(επιτρέπεται σε αυτή τη συνομιλία)"
 
 # smartling.placeholder_format=C
+#. Fills %s in 'Drop your file here %s' and 'Upload your file here %s', in lighter text. zip and json are file types: don't translate them, only 'or'.
+msgctxt ""
+"Accepted file types, after the label of the file area in the chat import "
+"modal"
+msgid "(zip or json)"
+msgstr "(zip ή json)"
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Flutter', a small game made by DuckDuckGo where Dax flies right through gates of blocks, flapping to stay in the gaps and collecting small groups of bread crumbs, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: a few characters. Shown for a moment beside Dax when he takes a treat (duck food in a bubble) or every crumb of a group (a 'bread run'), or where a tracker or a drone was when he shoots it: the points it gave. %s is the points, for example '150', so the whole reads '+150'. Keep the plus sign and %s, and add nothing unless your language needs a word or mark around the number.
 msgid "+%s"
 msgstr "+%1$s"
@@ -866,6 +900,32 @@ msgstr "Αποκλείστηκε 1 προσπάθεια από το DuckDuckGo �
 msgctxt "Character count of a pasted-text attachment"
 msgid "1 character"
 msgstr "1 χαρακτήρας"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was not imported because chat history was full. %s is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "1 chat didn't fit. Chat history keeps up to %s chats."
+msgstr ""
+"1 συνομιλία δεν χωρούσε. Το ιστορικό συνομιλιών χωράει έως και %1$s "
+"συνομιλίες."
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "1 chat imported"
+msgstr "Εισήχθη 1 συνομιλία"
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "1 chat imported"
+msgstr "Εισήχθη 1 συνομιλία"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was skipped because an earlier import already added it to chat history.
+msgctxt "Message in the import result modal"
+msgid "1 chat was already in your chat history."
+msgstr "1 συνομιλία υπήρχε ήδη στο ιστορικό συνομιλιών σας."
 
 # smartling.placeholder_format=C
 #. We realise this is the incorrect way to handle plurals. Sorry, we are working on a fix.
@@ -1930,6 +1990,12 @@ msgstr "Πρόσθεσε premium προστασίες σήμερα"
 msgctxt "SERP footer content"
 msgid "Add premium protections today"
 msgstr "Πρόσθεσε premium προστασίες σήμερα"
+
+# smartling.placeholder_format=C
+#. Sentence case.
+msgctxt "Heading above the area where the exported file is dropped or selected"
+msgid "Add the file to import"
+msgstr "Προσθέστε το αρχείο για εισαγωγή"
 
 # smartling.placeholder_format=C
 #. Link to add the DuckDuckGo extension to the user's web browser. The placeholder is the name of the browser the user is currently using. For example: 'Add to Chrome'
@@ -4135,6 +4201,27 @@ msgid "Breezy"
 msgstr "Ελαφρείς άνεμοι"
 
 # smartling.placeholder_format=C
+#. Supporting copy under the import headline in the About Chat History modal. Only the text of ChatGPT conversations is imported: images, videos and personal data from the export are left out.
+msgctxt "Chat history about modal list item description"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr ""
+"Μεταφέρετε τις συνομιλίες σας. Οι εικόνες, τα βίντεο και τα προσωπικά "
+"δεδομένα δεν εισάγονται."
+
+# smartling.placeholder_format=C
+#. Explains what the Import button does: the user picks the export file ChatGPT emailed them, and Duck.ai reads it locally to add those chats to Duck.ai's chat history.
+msgctxt ""
+"Description of the Import from ChatGPT row on the Duck.ai chat settings page"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr ""
+"Μεταφέρετε τις συνομιλίες σας. Οι εικόνες, τα βίντεο και τα προσωπικά "
+"δεδομένα δεν εισάγονται."
+
+# smartling.placeholder_format=C
 msgid "British Virgin Islands"
 msgstr "Βρετανικές Παρθένοι Νήσοι"
 
@@ -5126,6 +5213,12 @@ msgid "Chat with popular AI models, anonymized by us."
 msgstr "Συνομιλία με δημοφιλή μοντέλα τεχνητής νοημοσύνης, ανωνυμοποιημένη από εμάς."
 
 # smartling.placeholder_format=C
+#. After asking ChatGPT for an export, it sends the file by email.
+msgctxt "Second step in the chat import modal"
+msgid "ChatGPT will email you the file within 24 hours."
+msgstr "Το ChatGPT θα σας στείλει το αρχείο μέσω email εντός 24 ωρών."
+
+# smartling.placeholder_format=C
 #. Text for a button button that allows users to access their recent chat conversations. The translation should convey the meaning of 'recent activity' or 'recently generated conversations', not historical events or periods.
 msgctxt "Button text for showing chat history"
 msgid "Chats"
@@ -5806,14 +5899,12 @@ msgstr "Κάνε κλικ στο ΟΚ."
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown before the first move of a game, with a mouse or keyboard: a click moves a card to the best place it can go, a drag moves it where it is dropped; with the keyboard, the arrow keys choose a card, Space picks it up and puts it down, and F sends it to its nest.
 msgid "Click a card to move it. Keys: arrows, Space, F"
-msgstr ""
-"Κάντε κλικ σε ένα φύλλο για να το μετακινήσετε. Πλήκτρα: βέλη, Διάστημα, F"
+msgstr "Κάντε κλικ σε ένα φύλλο για να το μετακινήσετε. Πλήκτρα: βέλη, Διάστημα, F"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the flag hint before the first move, on the harder levels, with a mouse or keyboard. An open tile shows a number: how many trackers are next to it. Once the player has put that many flags next to it, a click on the number opens all its other neighbours at once.
 msgid "Click a number once its trackers are flagged"
-msgstr ""
-"Κάντε κλικ σε έναν αριθμό μόλις επισημανθούν οι εφαρμογές παρακολούθησής του"
+msgstr "Κάντε κλικ σε έναν αριθμό μόλις επισημανθούν οι εφαρμογές παρακολούθησής του"
 
 #  Maxthon default search engine instruction
 # smartling.placeholder_format=C
@@ -6195,8 +6286,7 @@ msgstr "Κλείνει σε 1 λεπτό"
 #. Shown under the title. Sync & Backup is the feature name.
 msgctxt "Body of the confirmation shown when closing sync setup"
 msgid "Closing this window will stop connecting Sync & Backup."
-msgstr ""
-"Το κλείσιμο αυτού του παραθύρου θα διακόψει τη σύνδεση του Sync & Backup."
+msgstr "Το κλείσιμο αυτού του παραθύρου θα διακόψει τη σύνδεση του Sync & Backup."
 
 # smartling.placeholder_format=C
 #. Label for a feature that saves user settings to the cloud.
@@ -6871,6 +6961,18 @@ msgctxt ""
 "Error message shown under the AI chat input when taking a screenshot failed"
 msgid "Couldn't capture screenshot"
 msgstr "Δεν ήταν δυνατή η λήψη στιγμιότυπου οθόνης"
+
+# smartling.placeholder_format=C
+#. Shown above the reason, e.g. the file isn't a ChatGPT export, or chat history is full.
+msgctxt "Title of the import result modal when no chat was imported"
+msgid "Couldn't import chats"
+msgstr "Δεν ήταν δυνατή η εισαγωγή των συνομιλιών"
+
+# smartling.placeholder_format=C
+#. Shown when the import failed for another reason, e.g. a damaged file.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "Couldn't import this file. Try again."
+msgstr "Δεν ήταν δυνατή η εισαγωγή αυτού του αρχείου. Προσπαθήστε ξανά."
 
 # smartling.placeholder_format=C
 #. Inline error shown on the recovery code screen when exportSyncSettings rejects.
@@ -8564,6 +8666,12 @@ msgstr "Ντροπ γκολ"
 msgctxt "Drop PDF files to be uploaded to the Duck.ai chat conversation"
 msgid "Drop your PDF files"
 msgstr "Αποθέστε τα αρχεία PDF σας"
+
+# smartling.placeholder_format=C
+#. Shown on larger screens, where the exported file can be dragged onto this area. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the area that takes a dropped file, in the chat import modal"
+msgid "Drop your file here %s"
+msgstr "Σύρετε το αρχείο σας εδώ %1$s"
 
 # smartling.placeholder_format=C
 #. Text shown when user is dragging files over the AI chat interface to add images to the current AI chat message being composed.
@@ -10381,6 +10489,13 @@ msgid "Export conversation"
 msgstr "Εξαγωγή συνομιλίας"
 
 # smartling.placeholder_format=C
+#. ChatGPT is a product name, don't translate it.
+msgctxt ""
+"Title of the chat import modal that explains how to export chats from ChatGPT"
+msgid "Export from ChatGPT"
+msgstr "Εξαγωγή από το ChatGPT"
+
+# smartling.placeholder_format=C
 #. In the context of an AI Chat, tooltip text for the button that exports the whole voice chat transcript to a text file.
 msgctxt "AI Chat - Tooltip for export chat action"
 msgid "Export transcript"
@@ -11957,6 +12072,12 @@ msgid "Go to Search Engine."
 msgstr "Πήγαινε στη «Μηχανή αναζήτησης»."
 
 # smartling.placeholder_format=C
+#. Where to find the export in ChatGPT. Settings, Data Controls, Export data and Export are ChatGPT's own menu labels: use the labels ChatGPT shows in this language if they differ.
+msgctxt "First step in the chat import modal, under a link to chatgpt.com"
+msgid "Go to Settings › Data Controls › Export data › Export"
+msgstr "Μεταβείτε στις Ρυθμίσεις › Έλεγχοι δεδομένων › Εξαγωγή δεδομένων › Εξαγωγή"
+
+# smartling.placeholder_format=C
 #. Accessibility label for the ball icon shown between the two teams' goalscorers in a soccer match timeline.
 msgctxt "Sports module"
 msgid "Goal"
@@ -13448,6 +13569,12 @@ msgid "Images: %s"
 msgstr "Εικόνες: %1$s"
 
 # smartling.placeholder_format=C
+#. Title-case button label. Opens a modal that explains how to export from ChatGPT and takes the exported file.
+msgctxt "Button on the Import from ChatGPT settings row"
+msgid "Import"
+msgstr "Εισαγωγή"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import Your Chats"
@@ -13460,10 +13587,42 @@ msgid "Import all your chats"
 msgstr "Εισαγάγετε όλες τις συνομιλίες σας"
 
 # smartling.placeholder_format=C
+#. Title-case label for the setting that imports chat history from another AI assistant's data export into Duck.ai.
+msgctxt ""
+"Title of the Import Chats from ChatGPT row on the Duck.ai chat settings page"
+msgid "Import from ChatGPT"
+msgstr "Εισαγωγή από το ChatGPT"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import your chat history"
 msgstr "Εισαγάγετε το ιστορικό συνομιλιών σας"
+
+# smartling.placeholder_format=C
+#. Headline in the About Chat History modal saying that chats from ChatGPT can be imported into Duck.ai.
+msgctxt "Chat history about modal list item headline"
+msgid "Import your chats from ChatGPT"
+msgstr "Εισαγάγετε τις συνομιλίες σας από το ChatGPT"
+
+# smartling.placeholder_format=C
+#. Shown in a chat imported from another AI assistant, where the imported history ends. The first %s is the assistant's product name, e.g. 'ChatGPT'; the second is the Duck.ai model the chat continues with, e.g. 'GPT-5 mini'.
+msgctxt "Divider in an imported chat, under the last imported message"
+msgid "Imported from %s · Switched to %s"
+msgstr "Έγινε εισαγωγή από το %1$s · Έγινε μετάβαση στο %2$s"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export and adds its chats to chat history.
+msgctxt ""
+"Status under the Import from ChatGPT settings row while an import runs"
+msgid "Importing"
+msgstr "Γίνεται εισαγωγή"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export file and adds its chats to chat history.
+msgctxt "Title of the modal shown while chats are imported"
+msgid "Importing"
+msgstr "Γίνεται εισαγωγή"
 
 # smartling.placeholder_format=C
 #. Title shown while importing chats.
@@ -14548,8 +14707,7 @@ msgstr "Αριστερά"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown under the start line: the Left and Right arrow keys turn the launcher's barrel, the Up and Down arrow keys set how hard the shot is thrown, and Space fires it.
 msgid "Left Right aim, Up Down power, Space fires"
-msgstr ""
-"Αριστερά δεξιά Στόχευση, Πάνω Κάτω Δύναμη, Κουμπί διαστήματος πυροβολεί"
+msgstr "Αριστερά δεξιά Στόχευση, Πάνω Κάτω Δύναμη, Κουμπί διαστήματος πυροβολεί"
 
 # smartling.placeholder_format=C
 #. A link to legal information.
@@ -15583,8 +15741,7 @@ msgstr ""
 #. Toast after Disable and Delete 1 Memory: memory was turned off for this chat and the memory it added was deleted. This can't be undone.
 msgctxt "Memory notice above the Duck.ai chat input"
 msgid "Memory is off for this chat. 1 memory deleted."
-msgstr ""
-"Η μνήμη είναι απενεργοποιημένη γι' αυτή τη συνομιλία. Διαγράφηκε 1 μνήμη."
+msgstr "Η μνήμη είναι απενεργοποιημένη γι' αυτή τη συνομιλία. Διαγράφηκε 1 μνήμη."
 
 # smartling.placeholder_format=C
 #. %s is a link that opens Private Memory in Duck.ai Settings, labeled Settings.
@@ -20317,6 +20474,12 @@ msgid "Read this tab"
 msgstr "Αναγνώστηκε αυτή η καρτέλα"
 
 # smartling.placeholder_format=C
+#. %s is the name of the export file the user picked, e.g. conversations.json.
+msgctxt "Progress message in the Importing modal, next to a spinner"
+msgid "Reading %s..."
+msgstr "Γίνεται ανάγνωση του %1$s…"
+
+# smartling.placeholder_format=C
 #. Text displayed while the AI assistant is reading a specific local document, such as an uploaded file or attached page context, while generating a response.
 msgctxt "Assistant response progress report"
 msgid "Reading document"
@@ -20818,8 +20981,7 @@ msgstr "Θυμάται βασικές πληροφορίες, ώστε να μη
 #. What Private Memory does.
 msgctxt "Point in the dialog that turns Private Memory on"
 msgid "Remembers key information, so you don’t have to repeat yourself."
-msgstr ""
-"Θυμάται βασικές πληροφορίες, ώστε να μην χρειάζεται να επαναλαμβάνεσαι."
+msgstr "Θυμάται βασικές πληροφορίες, ώστε να μην χρειάζεται να επαναλαμβάνεσαι."
 
 # smartling.placeholder_format=C
 #. Button to be reminded later to update, shown in a banner that appears in Duck.ai when a subscribed user is using an old version of the DuckDuckGo browser.
@@ -22675,6 +22837,12 @@ msgid "See what’s new"
 msgstr "Δες τι νέο υπάρχει"
 
 # smartling.placeholder_format=C
+#. Title-case button label. Opens the file picker to choose the file exported from ChatGPT.
+msgctxt "Button in the chat import modal"
+msgid "Select"
+msgstr "Επιλογή"
+
+# smartling.placeholder_format=C
 #. Text for a button that appears in the context menu of a chat in chat history, that allows the user to select the chat and begin batch selection mode.
 msgctxt ""
 "Button text for selecting a chat in the context menu in chat history and "
@@ -24309,6 +24477,12 @@ msgstr "Επιλύστε σύνθετα προβλήματα με τη νέα λ
 # smartling.placeholder_format=C
 msgid "Somalia"
 msgstr "Σομαλία"
+
+# smartling.placeholder_format=C
+#. Shown under the result when some chats in the export had no text Duck.ai could import, or failed to save.
+msgctxt "Message in the import result modal"
+msgid "Some chats couldn't be imported."
+msgstr "Δεν ήταν δυνατή η εισαγωγή ορισμένων συνομιλιών."
 
 # smartling.placeholder_format=C
 #. A feedback suggestion
@@ -26457,6 +26631,12 @@ msgstr ""
 "διαθέσιμες στον τοπικό χώρο αποθήκευσης."
 
 # smartling.placeholder_format=C
+#. Shown when the chosen ChatGPT export is valid but contains no chats with text.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "This export has no chats to import."
+msgstr "Το αρχείο εξαγωγής δεν περιέχει συνομιλίες για εισαγωγή."
+
+# smartling.placeholder_format=C
 #. Error message displayed when the user tries to attach a file that exceeds the maximum allowed size. Placeholder is the size limit in megabytes. E.g. This file is too large. The maximum file size is 5 MB
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB"
@@ -26467,6 +26647,16 @@ msgstr "Αυτό το αρχείο είναι πολύ μεγάλο. Το μέγ
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB."
 msgstr "Αυτό το αρχείο είναι πολύ μεγάλο. Το μέγιστο μέγεθος αρχείου είναι %1$s MB."
+
+# smartling.placeholder_format=C
+#. Shown when the chosen file is not a ChatGPT data export. ChatGPT sends the export as a ZIP file linked from an email.
+msgctxt "Message in the import result modal, after an import failed"
+msgid ""
+"This file isn't a ChatGPT export. Choose the ZIP file from ChatGPT's export "
+"email."
+msgstr ""
+"Αυτό το αρχείο δεν προέρχεται από εξαγωγή δεδομένων του ChatGPT. Επιλέξτε το "
+"αρχείο ZIP από το email εξαγωγής του ChatGPT."
 
 # smartling.placeholder_format=C
 #. Generic error message displayed when the user tries to upload an unsupported file type and we cannot determine the accepted types
@@ -28842,6 +29032,12 @@ msgstr "Αναβαθμίζω σε αποκλειστική χρήση"
 msgctxt "Promotional CTA for PDF upload feature"
 msgid "Upload PDF"
 msgstr "Μεταφόρτωση PDF"
+
+# smartling.placeholder_format=C
+#. Shown instead of 'Drop your file here' on phones, where files can't be dragged. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the file area in the chat import modal on small screens"
+msgid "Upload your file here %s"
+msgstr "Μεταφορτώστε το αρχείο σας εδώ %1$s"
 
 # smartling.placeholder_format=C
 #. Screen-reader label for the icon in front of the name of the person or channel that uploaded the video.
@@ -31400,6 +31596,12 @@ msgstr "Μπορείτε να αλλάξετε το προεπιλεγμένο �
 msgctxt "Error message for fixed-window Duck.ai usage limit"
 msgid "You can continue this chat when your limit resets on %s."
 msgstr "Μπορείς να συνεχίσεις αυτή τη συνομιλία όταν ανανεωθεί το όριό σου: %1$s."
+
+# smartling.placeholder_format=C
+#. Tells the user the chats are now in Duck.ai, so they no longer need the export file they downloaded from the other AI app.
+msgctxt "Message in the import result modal after chats were imported"
+msgid "You can delete the exported file now"
+msgstr "Μπορείτε τώρα να διαγράψετε το αρχείο εξαγωγής"
 
 # smartling.placeholder_format=C
 #. Text explaning how to change a passphrase.
