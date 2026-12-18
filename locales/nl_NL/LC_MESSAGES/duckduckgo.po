@@ -192,6 +192,32 @@ msgid "%s characters left"
 msgstr "%1$s tekens over"
 
 # smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were not imported because chat history was full. The first %s is the number of chats left out, e.g. 60; the second is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "%s chats didn't fit. Chat history keeps up to %s chats."
+msgstr ""
+"%1$s chats konden niet worden toegevoegd. Chatgeschiedenis bewaart maximaal "
+"%2$s chats."
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "%s chats imported"
+msgstr "%1$s chats geïmporteerd"
+
+# smartling.placeholder_format=C
+#. Shown when more than one chat was added to chat history. %s is the number of chats, e.g. 40.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "%s chats imported"
+msgstr "%1$s chats geïmporteerd"
+
+# smartling.placeholder_format=C
+#. Shown under the result when several chats from the export were skipped because an earlier import already added them to chat history. %s is the number of chats skipped, e.g. 40.
+msgctxt "Message in the import result modal"
+msgid "%s chats were already in your chat history."
+msgstr "%1$s chats stonden al in je chatgeschiedenis."
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Artillery', a small game made by DuckDuckGo where Dax and web trackers (drawn as round bugs with one eye) take turns lobbing shots at each other across a hill by choosing an angle and a power, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for two seconds in the middle of the board when a supply drop (a crate hanging from a parachute) lands, naming what the crate holds. %s is the name of what it holds (GAMES_DAX_ARTILLERY_ITEM_*), for example 'Splitter crate!' or 'Shield crate!'. The player collects it by landing a shot on or beside it.
 msgid "%s crate!"
 msgstr "%1$s-krat!"
@@ -803,6 +829,14 @@ msgid "(allowed in this chat)"
 msgstr "(toegestaan in deze chat)"
 
 # smartling.placeholder_format=C
+#. Fills %s in 'Drop your file here %s' and 'Upload your file here %s', in lighter text. zip and json are file types: don't translate them, only 'or'.
+msgctxt ""
+"Accepted file types, after the label of the file area in the chat import "
+"modal"
+msgid "(zip or json)"
+msgstr "(zip of json)"
+
+# smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Flutter', a small game made by DuckDuckGo where Dax flies right through gates of blocks, flapping to stay in the gaps and collecting small groups of bread crumbs, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: a few characters. Shown for a moment beside Dax when he takes a treat (duck food in a bubble) or every crumb of a group (a 'bread run'), or where a tracker or a drone was when he shoots it: the points it gave. %s is the points, for example '150', so the whole reads '+150'. Keep the plus sign and %s, and add nothing unless your language needs a word or mark around the number.
 msgid "+%s"
 msgstr "+%1$s"
@@ -854,6 +888,30 @@ msgstr "1 poging geblokkeerd door DuckDuckGo in de afgelopen 24 uur"
 msgctxt "Character count of a pasted-text attachment"
 msgid "1 character"
 msgstr "1 teken"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was not imported because chat history was full. %s is the chat history limit, e.g. 100.
+msgctxt "Message in the import result modal"
+msgid "1 chat didn't fit. Chat history keeps up to %s chats."
+msgstr "1 chat paste niet. Chatgeschiedenis bewaart maximaal %1$s chats."
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Status under the Import from ChatGPT settings row after an import"
+msgid "1 chat imported"
+msgstr "1 chat geïmporteerd"
+
+# smartling.placeholder_format=C
+#. Shown when exactly one chat was added to chat history.
+msgctxt "Title of the import result modal after chats were imported"
+msgid "1 chat imported"
+msgstr "1 chat geïmporteerd"
+
+# smartling.placeholder_format=C
+#. Shown under the result when one chat from the export was skipped because an earlier import already added it to chat history.
+msgctxt "Message in the import result modal"
+msgid "1 chat was already in your chat history."
+msgstr "1 chat stond al in je chatgeschiedenis."
 
 # smartling.placeholder_format=C
 #. We realise this is the incorrect way to handle plurals. Sorry, we are working on a fix.
@@ -1906,6 +1964,12 @@ msgid "Add premium protections today"
 msgstr "Voeg vandaag nog premiumbeveiligingen toe"
 
 # smartling.placeholder_format=C
+#. Sentence case.
+msgctxt "Heading above the area where the exported file is dropped or selected"
+msgid "Add the file to import"
+msgstr "Voeg het bestand toe dat je wilt importeren"
+
+# smartling.placeholder_format=C
 #. Link to add the DuckDuckGo extension to the user's web browser. The placeholder is the name of the browser the user is currently using. For example: 'Add to Chrome'
 msgid "Add to %s"
 msgstr "Toevoegen aan %1$s"
@@ -1925,6 +1989,18 @@ msgstr "Toevoegen aan Mijn chats"
 #. In the top menu under Goodies
 msgid "Add-ons"
 msgstr "Add-ons"
+
+# smartling.placeholder_format=C
+#. Alternative text that is used for export purposes when a file has been uploaded alongside an AI chat conversation. Placeholder is for the file name. E.g. 'Added file notes.pdf'
+msgctxt "Alternative text for files added to chat conversations for users"
+msgid "Added file %s"
+msgstr "Bestand %1$s toegevoegd"
+
+# smartling.placeholder_format=C
+#. Alternative text that is used both for accessibility and export purposes when an image has been uploaded alongside an AI chat conversation. Placeholder is for the image number. E.g. 'Added image 1'
+msgctxt "Alternative text for imges added to chat conversations for users"
+msgid "Added image %s"
+msgstr "Afbeelding %1$s toegevoegd"
 
 # smartling.placeholder_format=C
 #. Loading message shown when the image generation is nearing completion.
@@ -2789,6 +2865,11 @@ msgid "Any duration"
 msgstr "Elke duur"
 
 # smartling.placeholder_format=C
+#. Shown before and after creating a share link. Later messages are never added to the shared copy.
+msgid "Any further messages in this chat won’t be shared."
+msgstr "Berichten die hierna in deze chat worden verstuurd, worden niet gedeeld."
+
+# smartling.placeholder_format=C
 #. Shown in video filtering. https://duckduckgo.com/?q=videos+of+cats&iax=videos&ia=videos
 msgctxt "video-license"
 msgid "Any license"
@@ -2810,6 +2891,11 @@ msgctxt ""
 "Share modal info bullet about public access, shown once the link exists"
 msgid "Anyone with the link can view and save a copy of the chat."
 msgstr "Iedereen met de link kan de chat bekijken en een kopie ervan opslaan."
+
+# smartling.placeholder_format=C
+#. Shown after creating a link to a single Duck.ai response.
+msgid "Anyone with the link can view and save a copy of the response."
+msgstr "Iedereen met de link kan het antwoord bekijken en een kopie ervan opslaan."
 
 # smartling.placeholder_format=C
 #. Shown before creating a share link. Further messages sent by the person sharing or by a recipient continuing their own copy will not be added to the shared chat.
@@ -4087,6 +4173,27 @@ msgid "Breezy"
 msgstr "Bries"
 
 # smartling.placeholder_format=C
+#. Supporting copy under the import headline in the About Chat History modal. Only the text of ChatGPT conversations is imported: images, videos and personal data from the export are left out.
+msgctxt "Chat history about modal list item description"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr ""
+"Neem je gesprekken mee. Afbeeldingen, video's en persoonlijke gegevens "
+"worden niet geïmporteerd."
+
+# smartling.placeholder_format=C
+#. Explains what the Import button does: the user picks the export file ChatGPT emailed them, and Duck.ai reads it locally to add those chats to Duck.ai's chat history.
+msgctxt ""
+"Description of the Import from ChatGPT row on the Duck.ai chat settings page"
+msgid ""
+"Bring your conversations over. Images, videos, and personal data aren’t "
+"imported."
+msgstr ""
+"Neem je gesprekken mee. Afbeeldingen, video's en persoonlijke gegevens "
+"worden niet geïmporteerd."
+
+# smartling.placeholder_format=C
 msgid "British Virgin Islands"
 msgstr "Britse Maagdeneilanden"
 
@@ -5063,6 +5170,12 @@ msgstr "Chat met geavanceerde AI-modellen"
 msgctxt "new tab page"
 msgid "Chat with popular AI models, anonymized by us."
 msgstr "Chat met populaire AI-modellen, door ons geanonimiseerd."
+
+# smartling.placeholder_format=C
+#. After asking ChatGPT for an export, it sends the file by email.
+msgctxt "Second step in the chat import modal"
+msgid "ChatGPT will email you the file within 24 hours."
+msgstr "ChatGPT stuurt je het bestand binnen 24 uur per e-mail."
 
 # smartling.placeholder_format=C
 #. Text for a button button that allows users to access their recent chat conversations. The translation should convey the meaning of 'recent activity' or 'recently generated conversations', not historical events or periods.
@@ -6112,8 +6225,7 @@ msgstr "Sluit over 1 minuut"
 #. Shown under the title. Sync & Backup is the feature name.
 msgctxt "Body of the confirmation shown when closing sync setup"
 msgid "Closing this window will stop connecting Sync & Backup."
-msgstr ""
-"Als je dit venster sluit, wordt het verbinden met Sync & Backup gestopt."
+msgstr "Als je dit venster sluit, wordt het verbinden met Sync & Backup gestopt."
 
 # smartling.placeholder_format=C
 #. Label for a feature that saves user settings to the cloud.
@@ -6784,6 +6896,18 @@ msgid "Couldn't capture screenshot"
 msgstr "Kon screenshot niet vastleggen"
 
 # smartling.placeholder_format=C
+#. Shown above the reason, e.g. the file isn't a ChatGPT export, or chat history is full.
+msgctxt "Title of the import result modal when no chat was imported"
+msgid "Couldn't import chats"
+msgstr "Kon chats niet importeren"
+
+# smartling.placeholder_format=C
+#. Shown when the import failed for another reason, e.g. a damaged file.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "Couldn't import this file. Try again."
+msgstr "Kon dit bestand niet importeren. Probeer het opnieuw."
+
+# smartling.placeholder_format=C
 #. Inline error shown on the recovery code screen when exportSyncSettings rejects.
 msgctxt "Error message when the recovery code fails to generate"
 msgid "Couldn't load your recovery code. Please close this and try again."
@@ -6914,6 +7038,15 @@ msgid ""
 msgstr ""
 "Maakt een kopie van de chat die bekeken en opgeslagen kan worden door "
 "iedereen die de link opent."
+
+# smartling.placeholder_format=C
+#. Shown before creating a link to a single Duck.ai response. Anyone with the link can view and save the copy.
+msgid ""
+"Creates a copy of the response that can be viewed and saved by anyone who "
+"opens the link."
+msgstr ""
+"Maakt een kopie van het antwoord die iedereen die de link opent kan bekijken "
+"en opslaan."
 
 # smartling.placeholder_format=C
 #. Explains that anyone with the link can view the shared copy.
@@ -8127,6 +8260,18 @@ msgctxt "onboarding_slide"
 msgid "Don't let friends get tracked!"
 msgstr "Zorg dat je vrienden niet worden gevolgd!"
 
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that stops the AI from opening the web page shown in the card
+msgctxt "DuckChat link permission prompt"
+msgid "Don't open"
+msgstr "Niet openen"
+
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that stops the AI from opening any of the web pages listed in the card
+msgctxt "DuckChat link permission prompt"
+msgid "Don't open any"
+msgstr "Geen enkele openen"
+
 #  Chrome default search engine instruction
 # smartling.placeholder_format=C
 #. Link to instructions explaining how to add DuckDuckGo to the list of search engines in your browser.
@@ -8464,6 +8609,12 @@ msgstr "Dropdoelen"
 msgctxt "Drop PDF files to be uploaded to the Duck.ai chat conversation"
 msgid "Drop your PDF files"
 msgstr "Slaap je PDF-bestanden"
+
+# smartling.placeholder_format=C
+#. Shown on larger screens, where the exported file can be dragged onto this area. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the area that takes a dropped file, in the chat import modal"
+msgid "Drop your file here %s"
+msgstr "Sleep je bestand hierheen %1$s"
 
 # smartling.placeholder_format=C
 #. Text shown when user is dragging files over the AI chat interface to add images to the current AI chat message being composed.
@@ -10235,6 +10386,13 @@ msgid "Export conversation"
 msgstr "Gesprek exporteren"
 
 # smartling.placeholder_format=C
+#. ChatGPT is a product name, don't translate it.
+msgctxt ""
+"Title of the chat import modal that explains how to export chats from ChatGPT"
+msgid "Export from ChatGPT"
+msgstr "Exporteren vanuit ChatGPT"
+
+# smartling.placeholder_format=C
 #. In the context of an AI Chat, tooltip text for the button that exports the whole voice chat transcript to a text file.
 msgctxt "AI Chat - Tooltip for export chat action"
 msgid "Export transcript"
@@ -11488,6 +11646,12 @@ msgid "Get an answer for <strong>%s</strong>"
 msgstr "Krijg een antwoord voor <strong>%1$s</strong>"
 
 # smartling.placeholder_format=C
+#. Tooltip shown on hover or keyboard focus over the 2nd Opinion button under an AI answer. The button re-asks the same question to a different AI model.
+msgctxt "Tooltip for an action button"
+msgid "Get an answer from a different AI model"
+msgstr "Krijg een antwoord van een ander AI-model"
+
+# smartling.placeholder_format=C
 #. Find answers to common problems in our help documentation
 msgctxt "SERP footer content"
 msgid "Get answers at DuckDuckGo Help."
@@ -11791,6 +11955,12 @@ msgstr "Ga naar Opties."
 #. Tells users where in the settings menu they can change their default search engine.
 msgid "Go to Search Engine."
 msgstr "Ga naar de zoekmachine."
+
+# smartling.placeholder_format=C
+#. Where to find the export in ChatGPT. Settings, Data Controls, Export data and Export are ChatGPT's own menu labels: use the labels ChatGPT shows in this language if they differ.
+msgctxt "First step in the chat import modal, under a link to chatgpt.com"
+msgid "Go to Settings › Data Controls › Export data › Export"
+msgstr "Ga naar Instellingen › Gegevensbeheer › Gegevens exporteren › Exporteren"
 
 # smartling.placeholder_format=C
 #. Accessibility label for the ball icon shown between the two teams' goalscorers in a soccer match timeline.
@@ -12141,8 +12311,8 @@ msgid ""
 "Have a follow-up? Ask it in %sDuck.ai%s, our private AI chat with a choice "
 "of popular AIs like ChatGPT, Claude, and more."
 msgstr ""
-"Heb je een vervolgvraag? Stel je vraag in %1$sDuck.ai%2$s, onze privé-AI-"
-"chat met een keuze uit populaire AI's zoals ChatGPT, Claude en meer."
+"Heb je een vervolgvraag? Stel je vraag in %1$sDuck.ai%2$s, onze "
+"privé-AI-chat met een keuze uit populaire AI's zoals ChatGPT, Claude en meer."
 
 # smartling.placeholder_format=C
 #. Description of the daily/hourly weather condition, as returned from the (WeatherKit) API
@@ -13269,6 +13439,12 @@ msgid "Images: %s"
 msgstr "Afbeeldingen: %1$s"
 
 # smartling.placeholder_format=C
+#. Title-case button label. Opens a modal that explains how to export from ChatGPT and takes the exported file.
+msgctxt "Button on the Import from ChatGPT settings row"
+msgid "Import"
+msgstr "Importeren"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import Your Chats"
@@ -13281,10 +13457,42 @@ msgid "Import all your chats"
 msgstr "Importeer al je chatgesprekken"
 
 # smartling.placeholder_format=C
+#. Title-case label for the setting that imports chat history from another AI assistant's data export into Duck.ai.
+msgctxt ""
+"Title of the Import Chats from ChatGPT row on the Duck.ai chat settings page"
+msgid "Import from ChatGPT"
+msgstr "Importeren vanuit ChatGPT"
+
+# smartling.placeholder_format=C
 #. Header for manual import step.
 msgctxt "duckai_migration"
 msgid "Import your chat history"
 msgstr "Importeer je chatgeschiedenis"
+
+# smartling.placeholder_format=C
+#. Headline in the About Chat History modal saying that chats from ChatGPT can be imported into Duck.ai.
+msgctxt "Chat history about modal list item headline"
+msgid "Import your chats from ChatGPT"
+msgstr "Importeer je chats vanuit ChatGPT"
+
+# smartling.placeholder_format=C
+#. Shown in a chat imported from another AI assistant, where the imported history ends. The first %s is the assistant's product name, e.g. 'ChatGPT'; the second is the Duck.ai model the chat continues with, e.g. 'GPT-5 mini'.
+msgctxt "Divider in an imported chat, under the last imported message"
+msgid "Imported from %s · Switched to %s"
+msgstr "Geïmporteerd uit %1$s · Overgeschakeld naar %2$s"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export and adds its chats to chat history.
+msgctxt ""
+"Status under the Import from ChatGPT settings row while an import runs"
+msgid "Importing"
+msgstr "Bezig met importeren"
+
+# smartling.placeholder_format=C
+#. Shown while Duck.ai reads the chosen export file and adds its chats to chat history.
+msgctxt "Title of the modal shown while chats are imported"
+msgid "Importing"
+msgstr "Bezig met importeren"
 
 # smartling.placeholder_format=C
 #. Title shown while importing chats.
@@ -15638,6 +15846,12 @@ msgid "Missing web search"
 msgstr "Ontbrekende zoekopdracht op het web"
 
 # smartling.placeholder_format=C
+#. Warning beside a site name in an in-chat permission card in Duck.ai: the name mixes letters from different alphabets (for example Latin and Cyrillic), so it may imitate a familiar site. The letters from the less expected alphabet are highlighted in the name
+msgctxt "DuckChat link permission prompt"
+msgid "Mixes letters from different alphabets"
+msgstr "Bevat letters uit verschillende alfabetten"
+
+# smartling.placeholder_format=C
 #. The market capitalization of the currently selected stock
 msgctxt "Stocks module"
 msgid "Mkt Cap"
@@ -15943,6 +16157,13 @@ msgctxt ""
 "Note on the Olympics module as to where they can find more information"
 msgid "More stats on %s"
 msgstr "Meer statistieken voor %1$s"
+
+# smartling.placeholder_format=C
+#. Screen-reader label for the right arrow button that shows more suggested chat prompt cards.
+msgctxt ""
+"Accessible label for the next arrow button beside the suggestion cards"
+msgid "More suggestions"
+msgstr "Meer suggesties"
 
 # smartling.placeholder_format=C
 #. Filters the duration of videos in search results.
@@ -17463,6 +17684,14 @@ msgid "Onboarding complete"
 msgstr "Onboarding voltooid"
 
 # smartling.placeholder_format=C
+#. Shown before creating a share link. Explains who can read the encrypted copy of the chat.
+msgid ""
+"Once encrypted, only you and the link recipient can read the shared chat."
+msgstr ""
+"Na versleuteling kunnen alleen jij en degene die de link ontvangt de "
+"gedeelde chat lezen."
+
+# smartling.placeholder_format=C
 #. Message shown to the user while they are waiting for a connection to a new voice chat session to be established.
 msgctxt "voice chat"
 msgid "One moment please..."
@@ -17472,6 +17701,17 @@ msgstr "Een momentje ..."
 #. Drawn on the board of 'Dax Bricks', a small brick-breaking game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for a moment at the top when the player catches a rare falling power-up that gives one more life (a life is drawn as a small Dax).
 msgid "One more Dax!"
 msgstr "Nog een Dax!"
+
+# smartling.placeholder_format=C
+#. Error message displayed when one attached file has more pages than supported. Placeholder is the maximum supported page count. E.g. One of the files added has more pages than we support. Please add files with 15 pages or fewer.
+msgctxt ""
+"Error message when an attached file exceeds the supported page count limit"
+msgid ""
+"One of the files added has more pages than we support. Please add files with "
+"%s pages or fewer."
+msgstr ""
+"Een van de toegevoegde bestanden bevat meer pagina's dan we ondersteunen. "
+"Voeg bestanden toe met %1$s pagina's of minder."
 
 # smartling.placeholder_format=C
 #. Error message displayed when one attached file has more pages than supported. Placeholder is the maximum supported page count. E.g. One of the files attached has more pages than we support. Please upload files with 15 pages or fewer.
@@ -17602,6 +17842,12 @@ msgid "Oops..."
 msgstr "Oeps..."
 
 # smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that lets the AI open the web page shown in the card, once
+msgctxt "DuckChat link permission prompt"
+msgid "Open"
+msgstr "Open"
+
+# smartling.placeholder_format=C
 #. The price the markets opens at
 msgctxt "Stocks module"
 msgid "Open"
@@ -17618,6 +17864,30 @@ msgstr "Open"
 msgctxt "Accessible label for opening an attached file"
 msgid "Open %s"
 msgstr "Open %1$s"
+
+# smartling.placeholder_format=C
+#. Screen-reader label for the checkbox beside one web page in an in-chat permission card in Duck.ai. %s is the site name, e.g. 'Open example.com'
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s"
+msgstr "Open %1$s"
+
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that opens only the web pages the user ticked. %s is how many are ticked, 2 or more
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages"
+msgstr "%1$s pagina's openen"
+
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that opens the ticked web pages, shown when at least one of them has a warning. %s is how many are ticked, 2 or more
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages anyway"
+msgstr "%1$s pagina's toch openen"
+
+# smartling.placeholder_format=C
+#. Title of an in-chat permission card in Duck.ai, shown when the AI wants to open several web pages at once. %s is the number of pages, always 2 or more, e.g. 'Open 3 pages?'
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages?"
+msgstr "%1$s pagina's openen?"
 
 # smartling.placeholder_format=C
 #. The placeholder is a business name, e.g. 'Open Ikea website'.
@@ -17655,6 +17925,18 @@ msgstr "Open 'Locatie' en zorg dat de locatie is %1$singeschakeld%2$s."
 msgctxt "precise_user_location"
 msgid "Open 'Privacy', then 'Location Services'."
 msgstr "Open 'Privacy' en vervolgens 'Locatie services'."
+
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that opens the one web page the user ticked
+msgctxt "DuckChat link permission prompt"
+msgid "Open 1 page"
+msgstr "1 pagina openen"
+
+# smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that opens the one ticked web page, shown when that page has a warning
+msgctxt "DuckChat link permission prompt"
+msgid "Open 1 page anyway"
+msgstr "1 pagina toch openen"
 
 # smartling.placeholder_format=C
 #. Indicates a business is open 24 hours a day.
@@ -17723,6 +18005,12 @@ msgid "Open and upbeat"
 msgstr "Open en opgewekt"
 
 # smartling.placeholder_format=C
+#. Button in an in-chat permission card in Duck.ai that lets the AI open the web page shown, even though the card warns that its site name mixes letters from different alphabets. Shown in place of 'Open'
+msgctxt "DuckChat link permission prompt"
+msgid "Open anyway"
+msgstr "Toch openen"
+
+# smartling.placeholder_format=C
 #. shown when DDG is selected after eu preference menu on android
 msgctxt "welcome message eu search preference android"
 msgid "Open app"
@@ -17751,6 +18039,12 @@ msgstr "Open checklist Aan de slag"
 msgctxt "open_in_third_party_app"
 msgid "Open in %s"
 msgstr "Openen in %1$s"
+
+# smartling.placeholder_format=C
+#. Text under the title of the in-chat card that asks before the AI opens one web page. The site name and full web address are shown below it
+msgctxt "DuckChat link permission prompt"
+msgid "Open it only if you recognize the site."
+msgstr "Open de site alleen als je die herkent."
 
 # smartling.placeholder_format=C
 #. Opens Private Memory settings.
@@ -17830,6 +18124,12 @@ msgstr "Open het paneel 'Hoe Duck.ai werkt'"
 msgctxt "precise_user_location"
 msgid "Open the Safari menu and select %sSettings for DuckDuckGo...%s"
 msgstr "Open het Safari-menu en selecteer %1$sInstellingen voor DuckDuckGo...%2$s"
+
+# smartling.placeholder_format=C
+#. Title of an in-chat permission card in Duck.ai, shown when the AI wants to open one web page whose address contains a long code that the user did not share themselves
+msgctxt "DuckChat link permission prompt"
+msgid "Open this page?"
+msgstr "Deze pagina openen?"
 
 # smartling.placeholder_format=C
 #. The browser opened a web page in a new tab. Shown in a Duck.ai answer, under the model name, after a green check icon and before the browser feature's icon and name, once the user's browser has done this for the answer.
@@ -19460,6 +19760,13 @@ msgid "Previous question"
 msgstr "Vorige vraag"
 
 # smartling.placeholder_format=C
+#. Screen-reader label for the left arrow button that shows the previous set of suggested chat prompt cards.
+msgctxt ""
+"Accessible label for the previous arrow button beside the suggestion cards"
+msgid "Previous suggestions"
+msgstr "Vorige suggesties"
+
+# smartling.placeholder_format=C
 #. Accessibility label for the button that scrolls the rich caption tab row left to reveal earlier tabs.
 msgctxt "Rich caption tabbed snippet, horizontal tab scroll"
 msgid "Previous tabs"
@@ -20086,6 +20393,12 @@ msgid "Read this tab"
 msgstr "Deze tab gelezen"
 
 # smartling.placeholder_format=C
+#. %s is the name of the export file the user picked, e.g. conversations.json.
+msgctxt "Progress message in the Importing modal, next to a spinner"
+msgid "Reading %s..."
+msgstr "Bezig met het lezen van %1$s..."
+
+# smartling.placeholder_format=C
 #. Text displayed while the AI assistant is reading a specific local document, such as an uploaded file or attached page context, while generating a response.
 msgctxt "Assistant response progress report"
 msgid "Reading document"
@@ -20581,8 +20894,7 @@ msgstr "Onthoudt belangrijke informatie, zodat je jezelf niet hoeft te herhalen.
 #. What Private Memory does.
 msgctxt "Point in the dialog that turns Private Memory on"
 msgid "Remembers key information, so you don’t have to repeat yourself."
-msgstr ""
-"Onthoudt belangrijke informatie, zodat je jezelf niet hoeft te herhalen."
+msgstr "Onthoudt belangrijke informatie, zodat je jezelf niet hoeft te herhalen."
 
 # smartling.placeholder_format=C
 #. Button to be reminded later to update, shown in a banner that appears in Duck.ai when a subscribed user is using an old version of the DuckDuckGo browser.
@@ -21830,8 +22142,7 @@ msgstr "Search Assist kon het volledige antwoord niet laden."
 # smartling.placeholder_format=C
 #. Error message in the full-screen Search Assist answer when the detailed answer failed to load. A 'Try Again' button follows it. Search Assist is the name of the AI answer feature.
 msgid "Search Assist couldn't load the full answer. Try again."
-msgstr ""
-"Search Assist kon het volledige antwoord niet laden. Probeer het opnieuw."
+msgstr "Search Assist kon het volledige antwoord niet laden. Probeer het opnieuw."
 
 # smartling.placeholder_format=C
 #. First paragraph of a section inviting users to learn more about the Assist instant answer (based on generative AI)
@@ -22324,6 +22635,14 @@ msgid "See What’s New"
 msgstr "Bekijk wat er nieuw is"
 
 # smartling.placeholder_format=C
+#. Shown once the share link has been created. %s is a link that opens Duck.ai Settings, labeled Settings.
+msgctxt ""
+"Share modal info bullet pointing to the shared-links list; %s is a link "
+"labeled Settings"
+msgid "See all of your shared chats in %s."
+msgstr "Bekijk al je gedeelde chats in %1$s."
+
+# smartling.placeholder_format=C
 #. Click "What is this?" - http://i.imgur.com/KhmRHth.png
 #. Then at the bottom of the cloud save box - http://i.imgur.com/4Jo3jAf.png
 msgctxt "cloudsave"
@@ -22394,6 +22713,12 @@ msgstr "Kijk op de %1$sreferentiepagina voor URL-parameters%2$s voor meer inform
 msgctxt "SERP footer content"
 msgid "See what’s new"
 msgstr "Bekijk wat er nieuw is"
+
+# smartling.placeholder_format=C
+#. Title-case button label. Opens the file picker to choose the file exported from ChatGPT.
+msgctxt "Button in the chat import modal"
+msgid "Select"
+msgstr "Selecteren"
 
 # smartling.placeholder_format=C
 #. Text for a button that appears in the context menu of a chat in chat history, that allows the user to select the chat and begin batch selection mode.
@@ -22611,6 +22936,12 @@ msgid "Select Window or Display"
 msgstr "Selecteer venster of beeldscherm"
 
 # smartling.placeholder_format=C
+#. Checkbox label above a list of web pages in an in-chat permission card in Duck.ai. Ticks every page that has no warning
+msgctxt "DuckChat link permission prompt"
+msgid "Select all"
+msgstr "Alles selecteren"
+
+# smartling.placeholder_format=C
 #. Bot challenge instructions
 msgctxt "Anomaly modal"
 msgid "Select all squares containing a duck:"
@@ -22621,6 +22952,12 @@ msgstr "Selecteer alle vakjes met een eend:"
 msgctxt "precise_user_location"
 msgid "Select an option to %sallow%s location access"
 msgstr "Selecteer een optie om%2$s locatietoegang %1$stoe te staan"
+
+# smartling.placeholder_format=C
+#. Text under the title of the in-chat card that asks before the AI opens several web pages. Each page below it has a checkbox the user ticks to allow it
+msgctxt "DuckChat link permission prompt"
+msgid "Select only sites you recognize."
+msgstr "Selecteer alleen sites die je herkent."
 
 # smartling.placeholder_format=C
 #. Read by screen readers with the answer option the user has chosen on a clarifying question that allows only one answer. It is not visible; the option shows a check mark instead.
@@ -23142,6 +23479,16 @@ msgid "Shared chats are currently unavailable."
 msgstr "Gedeelde chats zijn momenteel niet beschikbaar."
 
 # smartling.placeholder_format=C
+#. Shown after creating a share link. Explains who can read the stored encrypted copy of the chat.
+msgid ""
+"Shared chats are encrypted and stored on a secure DuckDuckGo server. Once "
+"encrypted, only you and the link recipient can read the shared chat."
+msgstr ""
+"Gedeelde chats worden versleuteld en opgeslagen op een beveiligde "
+"DuckDuckGo-server. Na versleuteling kunnen alleen jij en degene die de link "
+"ontvangt de gedeelde chat lezen."
+
+# smartling.placeholder_format=C
 #. Error toast shown when opening shared chats is not available in the viewer's region.
 msgctxt "Toast when shared chats are regionally unavailable"
 msgid "Shared chats aren’t available in your region."
@@ -23451,6 +23798,12 @@ msgid "Show activity"
 msgstr "Activiteit weergeven"
 
 # smartling.placeholder_format=C
+#. Button under a long web address in an in-chat permission card in Duck.ai that shows the full address
+msgctxt "DuckChat link permission prompt"
+msgid "Show all"
+msgstr "Alles weergeven"
+
+# smartling.placeholder_format=C
 #. Screen-reader label for the button that expands the full list of a business's amenities.
 msgctxt "maps_places"
 msgid "Show all amenities"
@@ -23492,6 +23845,12 @@ msgctxt ""
 "Aria label for the inline citation button that opens a list of citations"
 msgid "Show citations"
 msgstr "Toon citaten"
+
+# smartling.placeholder_format=C
+#. Button under a long web address in an in-chat permission card in Duck.ai that folds the address back to three lines
+msgctxt "DuckChat link permission prompt"
+msgid "Show less"
+msgstr "Minder weergeven"
 
 # smartling.placeholder_format=C
 #. Button that collapses the expanded list of hotel booking offers back to the ones displayed by default
@@ -24006,6 +24365,12 @@ msgstr "Los complexe problemen op met de redeneermodus!"
 # smartling.placeholder_format=C
 msgid "Somalia"
 msgstr "Somalië"
+
+# smartling.placeholder_format=C
+#. Shown under the result when some chats in the export had no text Duck.ai could import, or failed to save.
+msgctxt "Message in the import result modal"
+msgid "Some chats couldn't be imported."
+msgstr "Sommige chats konden niet worden geïmporteerd."
 
 # smartling.placeholder_format=C
 #. A feedback suggestion
@@ -24749,6 +25114,14 @@ msgstr "Gerelateerde artikelen voorstellen om verder te lezen"
 msgctxt "Page suggestion prompt"
 msgid "Suggest some alternatives to this product."
 msgstr "Stel een aantal alternatieven voor dit product voor."
+
+# smartling.placeholder_format=C
+#. Screen-reader label for the group of suggested chat prompts shown as cards below the empty-state Duck.ai chat input.
+msgctxt ""
+"Accessible name for the group of suggestion cards under the empty-state chat "
+"input"
+msgid "Suggestions"
+msgstr "Suggesties"
 
 # smartling.placeholder_format=C
 #. Label for suggested alternative search terms, when the user is suspected of having made a typo or entered a search term incorrectly.
@@ -25523,8 +25896,7 @@ msgstr "Tik op Activeer of druk op F om te gebruiken"
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Solitaire', a small card game made by DuckDuckGo: the classic one-deck patience game, where the player moves cards between seven columns to build four piles (drawn as duck nests), one per suit, up from Ace to King, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown before the first move of a game, on a touch screen: a tap moves a card to the best place it can go, a drag moves it where the finger drops it, and holding a finger on a card sends it to its nest (home).
 msgid "Tap a card to move it. Long press sends it home"
-msgstr ""
-"Tik op een kaart om die te verplaatsen. Lang indrukken brengt hem thuis"
+msgstr "Tik op een kaart om die te verplaatsen. Lang indrukken brengt hem thuis"
 
 # smartling.placeholder_format=C
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Shown under the flag hint before the first move, on the harder levels, on a touch screen. An open tile shows a number: how many trackers are next to it. Once the player has put that many flags next to it, a tap on the number opens all its other neighbours at once.
@@ -25761,6 +26133,12 @@ msgid "The Gambia"
 msgstr "Gambia"
 
 # smartling.placeholder_format=C
+#. Error message displayed when the total size of all attached files in a conversation exceeds the allowed limit. Placeholder is the combined size limit in megabytes. E.g. The added files exceed the total size limit of 5 MB.
+msgctxt "Error message when combined file size exceeds the limit"
+msgid "The added files exceed the total size limit of %s MB."
+msgstr "De toegevoegde bestanden overschrijden de totale groottelimiet van %1$s MB."
+
+# smartling.placeholder_format=C
 #. Error message displayed when the total size of all attached files in a conversation exceeds the allowed limit. Placeholder is the combined size limit in megabytes. E.g. The attached files exceed the total size limit of 5 MB
 msgctxt "Error message when combined file size exceeds the limit"
 msgid "The attached files exceed the total size limit of %s MB"
@@ -25798,9 +26176,31 @@ msgstr ""
 "browser en alleen jij hebt er toegang toe."
 
 # smartling.placeholder_format=C
+#. Error message for unsupported file type when multiple types are accepted. First placeholder is a comma-separated list of all accepted types except the last (e.g. PNG, JPG, WebP, GIF). Second placeholder is the last accepted type (e.g. PDF). Full example: The file type is not supported. Please add a PNG, JPG, WebP, GIF or PDF.
+msgctxt ""
+"Error message when an uploaded file type is not supported, with list ending "
+"in or"
+msgid "The file type is not supported. Please add a %s or %s."
+msgstr "Dit bestandstype wordt niet ondersteund. Voeg een %1$s of %2$s toe."
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user tries to upload an unsupported file type and we know which types are accepted. Placeholder is a single accepted type. E.g. The file type is not supported. Please add a PDF.
+msgctxt "Error message when an uploaded file type is not supported"
+msgid "The file type is not supported. Please add a %s."
+msgstr "Dit bestandstype wordt niet ondersteund. Voeg een %1$s toe."
+
+# smartling.placeholder_format=C
 #. Shown on the search results card for a small game made by DuckDuckGo, when the game did not download after the user pressed Play. The user can press Play again.
 msgid "The game did not load. Try again."
 msgstr "De game is niet geladen. Probeer het opnieuw."
+
+# smartling.placeholder_format=C
+#. Error message displayed when a file that the user tried to upload is not of a supported format
+msgctxt "Error message when an uploaded file is not the right format"
+msgid "The image type is not supported. Please add a JPG, PNG, WebP, or GIF."
+msgstr ""
+"Het afbeeldingsformaat wordt niet ondersteund. Voeg een JPG, PNG, WebP of "
+"GIF toe."
 
 # smartling.placeholder_format=C
 #. Description explaining that the AI model provider deletes all chat data within 30 days.
@@ -26057,6 +26457,11 @@ msgid "This chat can't be recovered."
 msgstr "Deze chat kan niet worden hersteld."
 
 # smartling.placeholder_format=C
+#. Error in the Duck.ai share modal when a request to create a link to the entire chat is rejected.
+msgid "This chat can't be shared."
+msgstr "Deze chat kan niet worden gedeeld."
+
+# smartling.placeholder_format=C
 #. Info bullet in the Duck.ai share modal explaining the original chat stays private. 'Duck.ai' is a brand name and should not be translated.
 msgctxt "Share modal info bullet about private original chat"
 msgid "This chat stays in Duck.ai and remains private to you."
@@ -26133,6 +26538,12 @@ msgstr ""
 "opslag."
 
 # smartling.placeholder_format=C
+#. Shown when the chosen ChatGPT export is valid but contains no chats with text.
+msgctxt "Message in the import result modal, after an import failed"
+msgid "This export has no chats to import."
+msgstr "Deze export bevat geen chats om te importeren."
+
+# smartling.placeholder_format=C
 #. Error message displayed when the user tries to attach a file that exceeds the maximum allowed size. Placeholder is the size limit in megabytes. E.g. This file is too large. The maximum file size is 5 MB
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB"
@@ -26143,6 +26554,16 @@ msgstr "Dit bestand is te groot. De maximale bestandsgrootte is %1$s MB"
 msgctxt "Error message when a single file exceeds the size limit"
 msgid "This file is too large. The maximum file size is %s MB."
 msgstr "Dit bestand is te groot. De maximale bestandsgrootte is %1$s MB."
+
+# smartling.placeholder_format=C
+#. Shown when the chosen file is not a ChatGPT data export. ChatGPT sends the export as a ZIP file linked from an email.
+msgctxt "Message in the import result modal, after an import failed"
+msgid ""
+"This file isn't a ChatGPT export. Choose the ZIP file from ChatGPT's export "
+"email."
+msgstr ""
+"Dit bestand is geen ChatGPT-export. Kies het ZIP-bestand uit de e-mail met "
+"de export van ChatGPT."
 
 # smartling.placeholder_format=C
 #. Generic error message displayed when the user tries to upload an unsupported file type and we cannot determine the accepted types
@@ -26293,6 +26714,14 @@ msgstr ""
 "Andere modelaanbieders hanteren een beperkt gegevensbewaringsbeleid."
 
 # smartling.placeholder_format=C
+#. Error message displayed under the Duck.ai chat input when the user tries to add the current page, a browser tab or a linked page and its content can't be read, so nothing is added. The user can try adding it again.
+msgctxt ""
+"Error message when the content of a web page the user tried to add cannot be "
+"read"
+msgid "This page can't be read. Try adding it again."
+msgstr "Deze pagina kan niet worden gelezen. Probeer hem opnieuw toe te voegen."
+
+# smartling.placeholder_format=C
 #. Info that page may refresh during update.
 msgctxt "duckai_migration"
 msgid "This page might refresh."
@@ -26325,6 +26754,16 @@ msgstr "Deze locatie is te ver weg"
 msgctxt "Anomaly modal"
 msgid "This puzzle expired"
 msgstr "Deze puzzel is verlopen"
+
+# smartling.placeholder_format=C
+#. Shown under an assistant answer where a permission prompt was (for example, to search the web or open a page) after the page was reloaded or the request ended before the user answered it.
+msgid "This request has expired. Ask again to continue."
+msgstr "Dit verzoek is verlopen. Vraag het opnieuw om door te gaan."
+
+# smartling.placeholder_format=C
+#. Error in the Duck.ai share modal when a request to create a link to a single AI response is rejected.
+msgid "This response can't be shared."
+msgstr "Deze reactie kan niet worden gedeeld."
 
 # smartling.placeholder_format=C
 #. First paragraph explaining what Sync & Backup does on the entry screen.
@@ -28483,6 +28922,18 @@ msgid "Upload PDF"
 msgstr "PDF uploaden"
 
 # smartling.placeholder_format=C
+#. Short hint telling the user that choosing this suggestion lets them upload an image from their device and edit it with AI.
+msgctxt "Hint shown on the image-editing suggestion card"
+msgid "Upload and edit an image"
+msgstr "Upload en bewerk een afbeelding"
+
+# smartling.placeholder_format=C
+#. Shown instead of 'Drop your file here' on phones, where files can't be dragged. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
+msgctxt "Label of the file area in the chat import modal on small screens"
+msgid "Upload your file here %s"
+msgstr "Upload je bestand hier %1$s"
+
+# smartling.placeholder_format=C
 #. Screen-reader label for the icon in front of the name of the person or channel that uploaded the video.
 msgctxt "video_detail_view"
 msgid "Uploader"
@@ -29286,6 +29737,15 @@ msgid "We can use your anonymous%s location%s to show you nearby results."
 msgstr ""
 "We kunnen je anonieme%1$s locatie%2$s gebruiken om je resultaten in de buurt "
 "te laten zien."
+
+# smartling.placeholder_format=C
+#. Error message displayed when one or more attached files are encrypted and cannot be read.
+msgctxt "Error message when at least one attached file is encrypted"
+msgid ""
+"We can't read the files added because at least one of them is encrypted."
+msgstr ""
+"We kunnen de toegevoegde bestanden niet lezen omdat minstens één ervan "
+"versleuteld is."
 
 # smartling.placeholder_format=C
 #. Error message displayed when one or more attached files are encrypted and cannot be read.
@@ -30299,6 +30759,16 @@ msgid "When this report was made"
 msgstr "Wanneer dit rapport is gemaakt"
 
 # smartling.placeholder_format=C
+#. Shown before the first successful share on this device using the flow that can run third-party safety checks.
+msgid ""
+"When you share a chat, we may run 3rd-party safety checks on its content "
+"before encrypting it. Identifying metadata is never shared."
+msgstr ""
+"Wanneer je een chat deelt, kunnen we de inhoud ervan vóór versleuteling door "
+"externe partijen op veiligheidsrisico's laten controleren. Identificerende "
+"metadata wordt nooit gedeeld."
+
+# smartling.placeholder_format=C
 #. Text of a button that performs a search for the available streaming services that show a particular movie or tv show
 msgctxt "Movie/TV Show Title instant answer"
 msgid "Where To Watch"
@@ -30917,6 +31387,12 @@ msgid "You can access DuckDuckGo AI Chat directly at %s."
 msgstr "Je hebt rechtstreeks toegang tot AI-chat van DuckDuckGo op %1$s."
 
 # smartling.placeholder_format=C
+#. Error message displayed when the user tries to attach more text selections than are allowed. Placeholder is the maximum number of text selections. E.g. You can add up to 5 text selections.
+msgctxt "Error message when text selection count exceeds the limit"
+msgid "You can add up to %s text selections."
+msgstr "Je kunt tot %1$s tekstselecties toevoegen."
+
+# smartling.placeholder_format=C
 #. Search Assist is a feature that generates answers to search queries based on relevant content found on the web. Placeholder are for markup, please ignore. Please do not translate Search Assist.
 msgctxt "duckassist"
 msgid ""
@@ -30994,6 +31470,12 @@ msgid "You can continue this chat when your limit resets on %s."
 msgstr "Je kunt dit gesprek voortzetten wanneer je limiet op %1$s wordt gereset."
 
 # smartling.placeholder_format=C
+#. Tells the user the chats are now in Duck.ai, so they no longer need the export file they downloaded from the other AI app.
+msgctxt "Message in the import result modal after chats were imported"
+msgid "You can delete the exported file now"
+msgstr "Je kunt het exportbestand nu verwijderen"
+
+# smartling.placeholder_format=C
 #. Text explaning how to change a passphrase.
 msgctxt "cloudsave"
 msgid ""
@@ -31031,6 +31513,37 @@ msgstr "Je kunt blijven chatten door je maandelijkse limiet te gebruiken."
 msgctxt "Popover text notifying users of increased chat limit from 30 to 100"
 msgid "You can now save up to 100 chats on this device. Chat away!"
 msgstr "Je kunt nu tot 100 chats op dit apparaat opslaan. Chat erop los!"
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user has attached more files than are allowed in a conversation. Placeholder is the maximum number of files. E.g. You can only add 3 files per conversation.
+msgctxt "Error message when file count exceeds conversation limit"
+msgid "You can only add %s files per conversation."
+msgstr "Je kunt per gesprek maximaal %1$s bestanden bijvoegen."
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user has select more images than are allowed to be uploaded. Placeholder is the number of images that are allowed. E.g. You can only add 3 images at a time.
+msgctxt "Error message when input exceeds image upload limit"
+msgid "You can only add %s images at a time."
+msgstr "Je kunt maximaal %1$s afbeeldingen tegelijk toevoegen."
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user has attached more images across the conversation than allowed. Placeholder is the maximum number of images. E.g. You can only add 5 images per conversation.
+msgctxt "Error message when total image count exceeds conversation limit"
+msgid "You can only add %s images per conversation."
+msgstr "Je kunt per gesprek maximaal %1$s afbeeldingen toevoegen."
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user has attached more open browser tabs than are allowed on a single prompt. Placeholder is the maximum number of tabs. E.g. You can only add 3 tabs at a time.
+msgctxt ""
+"Error message when the number of attached browser tabs exceeds the limit"
+msgid "You can only add %s tabs at a time."
+msgstr "Je kunt slechts %1$s tabbladen tegelijk toevoegen."
+
+# smartling.placeholder_format=C
+#. Error message displayed when the user has select more images than are allowed to be uploaded.
+msgctxt "Error message when input exceeds image upload limit"
+msgid "You can only add 1 image at a time."
+msgstr "Je kunt maximaal 1 afbeelding tegelijk toevoegen."
 
 # smartling.placeholder_format=C
 #. Error message displayed when the user has attached more files than are allowed in a conversation. Placeholder is the maximum number of files. E.g. You can only attach 3 files per conversation
