@@ -167,6 +167,10 @@ msgctxt "Feedback prompt"
 msgid "%s characters left"
 msgstr ""
 
+#. Screen reader announcement after the user deletes multiple saved chats in Duck.ai. %s is the number of chats deleted, which is at least two.
+msgid "%s chats deleted"
+msgstr ""
+
 #. Shown under the result when several chats from the export were not imported because chat history was full. The first %s is the number of chats left out, e.g. 60; the second is the chat history limit, e.g. 100.
 msgctxt "Message in the import result modal"
 msgid "%s chats didn't fit. Chat history keeps up to %s chats."
@@ -505,6 +509,11 @@ msgstr ""
 #. One-time hint shown in a banner below the Duck.ai chat input, letting users know they can attach browser tab content to their message. '@' is a literal character the user types in the input and must not be translated or removed. The first placeholder is the bolded 'New' label (DUCKCHAT_TAB_MENTION_HINT_NEW_LABEL); the second is the attach (paperclip) icon rendered inline, matching the attach button next to the input. Example: '<b>New</b> • Type "@" or click [paperclip icon] to add a tab'.
 msgctxt "Hint banner below the AI chat input announcing the @ shortcut"
 msgid "%s • Type \"@\" or click the %s icon to add a tab."
+msgstr ""
+
+#. The user's approximate location on the maps home page: the first %s is the town or city, the second its state or region, e.g. 'Philadelphia, Pennsylvania'
+msgctxt "map"
+msgid "%s, %s"
 msgstr ""
 
 #. In the emoji skin tone picker, names the tones of an emoji showing two people, in the order they appear. The placeholders are tone names, such as 'medium'. For example: 'Medium, dark skin tone'
@@ -1208,6 +1217,11 @@ msgctxt "settings"
 msgid "ATB related (not displayed on settings page)"
 msgstr "U vezi s ATB-om (nije prikazano na stranici s postavkama)"
 
+#. Place category on the maps home page; searches the map for ATMs (cash machines). Keep it short
+msgctxt "map"
+msgid "ATMs"
+msgstr ""
+
 #. Golf rankings column: average points
 msgctxt "Sports module"
 msgid "AVG"
@@ -1620,6 +1634,16 @@ msgstr ""
 #. In the top menu under Goodies
 msgid "Add-ons"
 msgstr "Dodaci"
+
+#. Alternative text that is used for export purposes when a file has been uploaded alongside an AI chat conversation. Placeholder is for the file name. E.g. 'Added file notes.pdf'
+msgctxt "Alternative text for files added to chat conversations for users"
+msgid "Added file %s"
+msgstr ""
+
+#. Alternative text that is used both for accessibility and export purposes when an image has been uploaded alongside an AI chat conversation. Placeholder is for the image number. E.g. 'Added image 1'
+msgctxt "Alternative text for imges added to chat conversations for users"
+msgid "Added image %s"
+msgstr ""
 
 #. Loading message shown when the image generation is nearing completion.
 msgctxt "Loading state message"
@@ -2308,6 +2332,10 @@ msgctxt "video-duration"
 msgid "Any duration"
 msgstr "Bilo koje trajanje"
 
+#. Shown before and after creating a share link. Later messages are never added to the shared copy.
+msgid "Any further messages in this chat won’t be shared."
+msgstr ""
+
 #. Shown in video filtering. https://duckduckgo.com/?q=videos+of+cats&iax=videos&ia=videos
 msgctxt "video-license"
 msgid "Any license"
@@ -2325,6 +2353,10 @@ msgstr "Bilo kada"
 msgctxt ""
 "Share modal info bullet about public access, shown once the link exists"
 msgid "Anyone with the link can view and save a copy of the chat."
+msgstr ""
+
+#. Shown after creating a link to a single Duck.ai response.
+msgid "Anyone with the link can view and save a copy of the response."
 msgstr ""
 
 #. Shown before creating a share link. Further messages sent by the person sharing or by a recipient continuing their own copy will not be added to the shared chat.
@@ -2596,6 +2628,11 @@ msgstr ""
 #. Placeholder text for the Duck.ai prompt input on the Chrome New Tab Page, shown when the Search/Duck.ai toggle is set to Duck.ai.
 msgctxt "new tab page"
 msgid "Ask privately"
+msgstr ""
+
+#. Second, dimmer line of the highlight tooltip shown under 'Second opinion' when the user activates the 'Get a second opinion' onboarding step. 'Model' means an AI model.
+msgctxt "Product-tour tooltip description"
+msgid "Ask the same question to a different model."
 msgstr ""
 
 #. Text displayed while the AI assistant is looking up live scores, schedules or standings in official DuckDuckGo sports data. Distinct from searching the web. The placeholder is the sports data provider's brand name, passed in by the client, for example: 'Asking Sportradar'.
@@ -4035,6 +4072,10 @@ msgctxt "Label above a chat summary"
 msgid "Chat Summary"
 msgstr ""
 
+#. Screen reader announcement after the user deletes exactly one saved chat in Duck.ai.
+msgid "Chat deleted"
+msgstr ""
+
 #. Option for feedback when the user wants to complain that the chat does not save the user's conversations.
 msgctxt "Feedback option for chat not saving conversations"
 msgid "Chat does not save my conversations"
@@ -4058,6 +4099,10 @@ msgstr ""
 #. Option for feedback when the user finds the chat is slow.
 msgctxt "Feedback option for slow chat"
 msgid "Chat is slow"
+msgstr ""
+
+#. Screen reader announcement after the user pins a saved chat in Duck.ai.
+msgid "Chat pinned"
 msgstr ""
 
 #. Short version of the placeholder text used in chat input for user’s messages.
@@ -4096,6 +4141,10 @@ msgctxt "new tab page"
 msgid "Chat privately with Popular AIs"
 msgstr ""
 
+#. Screen reader announcement after the user renames a saved chat in Duck.ai.
+msgid "Chat renamed"
+msgstr ""
+
 #. Option for feedback when the chat response is below expectations.
 msgctxt "Feedback option for chat response below expectations"
 msgid "Chat response is below expectations"
@@ -4124,6 +4173,10 @@ msgstr ""
 #. Headline in the About Chat History modal explaining that browser behavior affects local chat storage.
 msgctxt "Chat history about modal list item headline"
 msgid "Chat storage varies by browser"
+msgstr ""
+
+#. Screen reader announcement after the user unpins a saved chat in Duck.ai.
+msgid "Chat unpinned"
 msgstr ""
 
 #. Placeholder text used in chat input for user’s messages. Example: 'Chat with GPT-3'
@@ -4805,6 +4858,13 @@ msgstr "Skupi"
 msgid "Click to expand"
 msgstr "Proširi"
 
+#. The first %s is the button label ('Keep Chatting'), shown in bold. The second %s is a clickable link with the text 'Privacy Policy & Terms of Service' that opens the policy in a new tab. Clicking the button accepts the terms and sends the user's prompt.
+msgctxt "Body copy of the redesigned terms-of-service step on Duck.ai"
+msgid ""
+"Click ‘%s’ to accept our %s. Chats are private and free, with no sign-up "
+"needed."
+msgstr ""
+
 #. Filters the type of images in search results.
 msgctxt "image-type"
 msgid "Clipart"
@@ -4964,6 +5024,11 @@ msgstr ""
 #. Shown under the title. Sync & Backup is the feature name.
 msgctxt "Body of the confirmation shown when closing sync setup"
 msgid "Closing this window will stop connecting Sync & Backup."
+msgstr ""
+
+#. Place category on the maps home page; searches the map for clothing stores. Keep it short
+msgctxt "map"
+msgid "Clothing"
 msgstr ""
 
 #. Label for a feature that saves user settings to the cloud.
@@ -5633,6 +5698,12 @@ msgctxt "Share modal info bullet about public access"
 msgid ""
 "Creates a copy of the chat that can be viewed and saved by anyone who opens "
 "the link."
+msgstr ""
+
+#. Shown before creating a link to a single Duck.ai response. Anyone with the link can view and save the copy.
+msgid ""
+"Creates a copy of the response that can be viewed and saved by anyone who "
+"opens the link."
 msgstr ""
 
 #. Explains that anyone with the link can view the shared copy.
@@ -6627,6 +6698,16 @@ msgctxt "onboarding_slide"
 msgid "Don't let friends get tracked!"
 msgstr "Ne dozvoli praćenje prijatelja!"
 
+#. Button in an in-chat permission card in Duck.ai that stops the AI from opening the web page shown in the card
+msgctxt "DuckChat link permission prompt"
+msgid "Don't open"
+msgstr ""
+
+#. Button in an in-chat permission card in Duck.ai that stops the AI from opening any of the web pages listed in the card
+msgctxt "DuckChat link permission prompt"
+msgid "Don't open any"
+msgstr ""
+
 #. Link to instructions explaining how to add DuckDuckGo to the list of search engines in your browser.
 msgid "Don't see DuckDuckGo in the list?"
 msgstr "Ne vidite DuckDuckGo na spisku?"
@@ -6929,6 +7010,11 @@ msgctxt "settings"
 msgid "Duck.ai"
 msgstr ""
 
+#. Title of the settings row with a switch that turns on or off app notifications when Duck.ai finishes a response.
+msgctxt "Title for the Duck.ai notifications setting"
+msgid "Duck.ai Notifications"
+msgstr ""
+
 #. Text on link to the Duck.ai Privacy Policy & Terms of Service page.
 msgctxt "Text on link to the Duck.ai Privacy Policy & Terms of Service page."
 msgid "Duck.ai Privacy Policy and Terms of Service"
@@ -7048,6 +7134,12 @@ msgstr ""
 #. Title shown when an update is required before proceeding.
 msgctxt "duckai_migration"
 msgid "Duck.ai is moving domains"
+msgstr ""
+
+#. Heading shown in place of the whole chat when the user is in a country (based on their IP address) where Duck.ai is not available. The user cannot do anything to resolve it.
+msgctxt ""
+"Full-page notice in Duck.ai in countries where Duck.ai is not available"
+msgid "Duck.ai is not supported in your country"
 msgstr ""
 
 #. Body text prompting user to update Duck.ai.
@@ -7316,6 +7408,11 @@ msgstr ""
 #. by opening https://duckduckgo.com/api it shows in the window title
 msgid "DuckDuckGo Instant Answer API"
 msgstr "DuckDuckGo – API instant odgovora"
+
+#. Name of the maps landing page. Shown as the browser tab title, and read by screen readers as the label of the DuckDuckGo logo next to the search box.
+msgctxt "Maps landing page name"
+msgid "DuckDuckGo Maps"
+msgstr ""
 
 #. by opening https://duckduckgo.com/newbang it shows in the window title
 msgid "DuckDuckGo New !Bang"
@@ -7588,6 +7685,11 @@ msgstr ""
 #. A positive feedback suggestion saying the feature provides the user with easy access to different AI (Artificial Intelligence) models
 msgctxt "Feedback prompt"
 msgid "Easy access to different AI models"
+msgstr ""
+
+#. A feedback suggestion on the maps landing page
+msgctxt "Feedback prompt"
+msgid "Easy to use"
 msgstr ""
 
 #. Cricket scorecard: economy rate abbreviation
@@ -8984,6 +9086,11 @@ msgctxt "Assistant role option label for Gardener"
 msgid "Gardener"
 msgstr ""
 
+#. Place category on the maps home page; searches the map for gas (petrol) stations. Keep it short
+msgctxt "map"
+msgid "Gas"
+msgstr ""
+
 #. Search Assist loading message from the first (searching) group, shown briefly before the answer starts. One message from this group is picked at random per answer.
 msgid "Gathering sources…"
 msgstr ""
@@ -9284,6 +9391,11 @@ msgid ""
 "Restoration."
 msgstr ""
 
+#. Onboarding checklist item: points the user to the button under an AI answer that asks the same question to a different AI model. Keep it short: the sidebar row shows one line and truncates longer text.
+msgctxt "Product-tour checklist item title"
+msgid "Get a second opinion"
+msgstr ""
+
 #. Description for the subscription modal where users can update their subscription to DuckDuckGo.
 msgctxt "Description of the modal to upgrade the DuckDuckGo subscription"
 msgid ""
@@ -9309,6 +9421,11 @@ msgstr ""
 msgid "Get an answer for <strong>%s</strong>"
 msgstr ""
 
+#. Tooltip shown on hover or keyboard focus over the 2nd Opinion button under an AI answer. The button re-asks the same question to a different AI model.
+msgctxt "Tooltip for an action button"
+msgid "Get an answer from a different AI model"
+msgstr ""
+
 #. Find answers to common problems in our help documentation
 msgctxt "SERP footer content"
 msgid "Get answers at DuckDuckGo Help."
@@ -9332,6 +9449,13 @@ msgstr ""
 #. Invites the user to try Private Memory.
 msgctxt "Promo card above the Duck.ai chat input"
 msgid "Get more personal answers with on-device Private Memory"
+msgstr ""
+
+#. Description under the Duck.ai Notifications setting title. Explains that the app sends a notification when an answer is ready and the user is not looking at the chat, and that the Chat History setting must be on.
+msgctxt "Description for the Duck.ai notifications setting"
+msgid ""
+"Get notified when Duck.ai finishes a response while you’re away. Requires "
+"Chat History to be on."
 msgstr ""
 
 #. 'Get' refers to downloading our free browser app
@@ -9735,6 +9859,11 @@ msgstr ""
 msgid "Grid mode disabled for this answer"
 msgstr "Rešetkasti prikaz onemogućen je za ovaj odgovor"
 
+#. Place category on the maps home page; searches the map for grocery stores
+msgctxt "map"
+msgid "Groceries"
+msgstr ""
+
 #. Indicates which Group a team belongs to in a competition such as the soccer World Cup, e.g. Group B
 msgctxt "Sports module"
 msgid "Group %s"
@@ -9810,6 +9939,11 @@ msgstr "Poluvrijeme"
 #. Drawn on the board of 'Dax Sweeper', a small game made by DuckDuckGo where the player uncovers the safe tiles of a grid and avoids hidden trackers (online trackers drawn as little creatures with one eye), in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 300 pixels wide. Top centre during play, under the level number: the board's difficulty, the last and hardest. The game has three: easy (a 9x9 grid with 10 trackers), medium (16x16 with 40) and hard (16x16 with 53). It also labels a button under 'Choose difficulty' before the game starts, which starts the game on this difficulty.
 msgctxt "difficulty"
 msgid "Hard"
+msgstr ""
+
+#. A feedback suggestion on the maps landing page
+msgctxt "Feedback prompt"
+msgid "Hard to use"
 msgstr ""
 
 #. A negative feedback suggestion where the user can provide feedback on the AI (Artificial Intelligence) chat bot providing harmful or illegal content
@@ -10290,6 +10424,11 @@ msgstr "Vruće"
 msgid ""
 "Hotel ad clicks are managed by Tripadvisor’s ad network and are not used to "
 "profile you."
+msgstr ""
+
+#. Place category on the maps home page; searches the map for hotels
+msgctxt "map"
+msgid "Hotels"
 msgstr ""
 
 #. Refers to hours of operation for a business.
@@ -11277,6 +11416,11 @@ msgctxt "Private Memory page of the Duck.ai settings"
 msgid "Just now"
 msgstr ""
 
+#. Shown above the terms-of-service copy when a new user has sent a prompt but has not yet agreed to the Duck.ai terms of service. The user's prompt is shown above it.
+msgctxt "Title of the redesigned terms-of-service step on Duck.ai"
+msgid "Just one quick thing!"
+msgstr ""
+
 #. Drawn in the top-left corner of each playing card of 'Dax Solitaire', a small card game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. One letter (two at most): the card is 36 pixels wide. The King (the highest card, drawn here as a drake with a crown). Also drawn faintly on an empty column, where only a King may go. Use the letter that playing cards show for the King in your language.
 msgid "K"
 msgstr ""
@@ -11292,6 +11436,11 @@ msgid "Kazakh"
 msgstr "Kazaški"
 
 msgid "Kazakhstan"
+msgstr ""
+
+#. The only button on the terms-of-service step. Clicking it accepts the terms and sends the user's prompt.
+msgctxt "Button in the redesigned terms-of-service step on Duck.ai"
+msgid "Keep Chatting"
 msgstr ""
 
 #. Header title shown after a pairing code is scanned/shown, while the two devices complete their handshake. Reassures the user to keep both devices on the pairing screen until it finishes.
@@ -11974,6 +12123,11 @@ msgctxt "Rich Facts label"
 msgid "Location"
 msgstr ""
 
+#. Heading of the card on the maps home page that shows the user's approximate location, e.g. 'Barcelona'
+msgctxt "map"
+msgid "Location"
+msgstr ""
+
 msgctxt "settings"
 msgid "Location"
 msgstr "Lokacija"
@@ -12626,6 +12780,11 @@ msgctxt "Feedback prompt"
 msgid "Missing bike routes"
 msgstr ""
 
+#. A feedback suggestion on the maps landing page
+msgctxt "Feedback prompt"
+msgid "Missing categories"
+msgstr ""
+
 #. A feedback suggestion
 msgctxt "Feedback prompt"
 msgid "Missing conversion unit"
@@ -12709,6 +12868,11 @@ msgstr ""
 #. A negative feedback suggestion about the AI (Artificial Intelligence) chat feature missing the ability to do web search
 msgctxt "Feedback prompt"
 msgid "Missing web search"
+msgstr ""
+
+#. Warning beside a site name in an in-chat permission card in Duck.ai: the name mixes letters from different alphabets (for example Latin and Cyrillic), so it may imitate a familiar site. The letters from the less expected alphabet are highlighted in the name
+msgctxt "DuckChat link permission prompt"
+msgid "Mixes letters from different alphabets"
 msgstr ""
 
 #. The market capitalization of the currently selected stock
@@ -12959,6 +13123,12 @@ msgctxt ""
 msgid "More stats on %s"
 msgstr ""
 
+#. Screen-reader label for the right arrow button that shows more suggested chat prompt cards.
+msgctxt ""
+"Accessible label for the next arrow button beside the suggestion cards"
+msgid "More suggestions"
+msgstr ""
+
 #. Filters the duration of videos in search results.
 msgctxt "video-duration"
 msgid "More than 20 minutes"
@@ -13036,6 +13206,11 @@ msgstr ""
 
 msgid "Music"
 msgstr "Muzika"
+
+#. Sentence added after the Chat History setting description, telling the user that Chat History must stay on for Duck.ai to notify them when a response is ready.
+msgctxt "Description for Chat History when notifications are supported"
+msgid "Must be on to use Duck.ai notifications."
+msgstr ""
 
 #. Tooltip/label for the button to mute the microphone.
 msgctxt "voice chat"
@@ -14197,6 +14372,11 @@ msgctxt "Accessible label for the tour-completion card"
 msgid "Onboarding complete"
 msgstr ""
 
+#. Shown before creating a share link. Explains who can read the encrypted copy of the chat.
+msgid ""
+"Once encrypted, only you and the link recipient can read the shared chat."
+msgstr ""
+
 #. Message shown to the user while they are waiting for a connection to a new voice chat session to be established.
 msgctxt "voice chat"
 msgid "One moment please..."
@@ -14204,6 +14384,14 @@ msgstr ""
 
 #. Drawn on the board of 'Dax Bricks', a small brick-breaking game made by DuckDuckGo, in a 5x7 pixel font that has only the letters A-Z, digits and a few marks. Keep it short: the board is 320 pixels wide. Shown for a moment at the top when the player catches a rare falling power-up that gives one more life (a life is drawn as a small Dax).
 msgid "One more Dax!"
+msgstr ""
+
+#. Error message displayed when one attached file has more pages than supported. Placeholder is the maximum supported page count. E.g. One of the files added has more pages than we support. Please add files with 15 pages or fewer.
+msgctxt ""
+"Error message when an attached file exceeds the supported page count limit"
+msgid ""
+"One of the files added has more pages than we support. Please add files with "
+"%s pages or fewer."
 msgstr ""
 
 #. Error message displayed when one attached file has more pages than supported. Placeholder is the maximum supported page count. E.g. One of the files attached has more pages than we support. Please upload files with 15 pages or fewer.
@@ -14310,6 +14498,11 @@ msgctxt "noresults"
 msgid "Oops..."
 msgstr ""
 
+#. Button in an in-chat permission card in Duck.ai that lets the AI open the web page shown in the card, once
+msgctxt "DuckChat link permission prompt"
+msgid "Open"
+msgstr ""
+
 #. The price the markets opens at
 msgctxt "Stocks module"
 msgid "Open"
@@ -14323,6 +14516,26 @@ msgstr "Otvoreno"
 #. Accessible label for the button that opens an attached file from the Duck.ai chat message. %s is the filename, e.g. 'Open document.pdf'.
 msgctxt "Accessible label for opening an attached file"
 msgid "Open %s"
+msgstr ""
+
+#. Screen-reader label for the checkbox beside one web page in an in-chat permission card in Duck.ai. %s is the site name, e.g. 'Open example.com'
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s"
+msgstr ""
+
+#. Button in an in-chat permission card in Duck.ai that opens only the web pages the user ticked. %s is how many are ticked, 2 or more
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages"
+msgstr ""
+
+#. Button in an in-chat permission card in Duck.ai that opens the ticked web pages, shown when at least one of them has a warning. %s is how many are ticked, 2 or more
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages anyway"
+msgstr ""
+
+#. Title of an in-chat permission card in Duck.ai, shown when the AI wants to open several web pages at once. %s is the number of pages, always 2 or more, e.g. 'Open 3 pages?'
+msgctxt "DuckChat link permission prompt"
+msgid "Open %s pages?"
 msgstr ""
 
 #. The placeholder is a business name, e.g. 'Open Ikea website'.
@@ -14353,6 +14566,16 @@ msgstr "Otvorite \"Lokaciju\" i pobrinite se da je lokacija %suključena%s."
 msgctxt "precise_user_location"
 msgid "Open 'Privacy', then 'Location Services'."
 msgstr "Otvorite \"Privatnost\" pa \"Lokacijske usluge\"."
+
+#. Button in an in-chat permission card in Duck.ai that opens the one web page the user ticked
+msgctxt "DuckChat link permission prompt"
+msgid "Open 1 page"
+msgstr ""
+
+#. Button in an in-chat permission card in Duck.ai that opens the one ticked web page, shown when that page has a warning
+msgctxt "DuckChat link permission prompt"
+msgid "Open 1 page anyway"
+msgstr ""
 
 #. Indicates a business is open 24 hours a day.
 msgctxt "maps_places"
@@ -14408,6 +14631,11 @@ msgctxt "voice chat voice picker"
 msgid "Open and upbeat"
 msgstr ""
 
+#. Button in an in-chat permission card in Duck.ai that lets the AI open the web page shown, even though the card warns that its site name mixes letters from different alphabets. Shown in place of 'Open'
+msgctxt "DuckChat link permission prompt"
+msgid "Open anyway"
+msgstr ""
+
 #. shown when DDG is selected after eu preference menu on android
 msgctxt "welcome message eu search preference android"
 msgid "Open app"
@@ -14432,6 +14660,11 @@ msgstr ""
 msgctxt "open_in_third_party_app"
 msgid "Open in %s"
 msgstr "Otvori u aplikaciji %s"
+
+#. Text under the title of the in-chat card that asks before the AI opens one web page. The site name and full web address are shown below it
+msgctxt "DuckChat link permission prompt"
+msgid "Open it only if you recognize the site."
+msgstr ""
 
 #. Opens Private Memory settings.
 msgctxt "Tooltip on the Read memory row in Duck.ai answer activity"
@@ -14497,6 +14730,11 @@ msgstr ""
 #. Tells how to find the settings menu in their browser. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Open the Safari menu and select %sSettings for DuckDuckGo...%s"
+msgstr ""
+
+#. Title of an in-chat permission card in Duck.ai, shown when the AI wants to open one web page whose address contains a long code that the user did not share themselves
+msgctxt "DuckChat link permission prompt"
+msgid "Open this page?"
 msgstr ""
 
 #. The browser opened a web page in a new tab. Shown in a Duck.ai answer, under the model name, after a green check icon and before the browser feature's icon and name, once the user's browser has done this for the answer.
@@ -14898,6 +15136,11 @@ msgctxt "Subheader on a module about the 2024 olympic games"
 msgid "Paris 2024"
 msgstr ""
 
+#. Place category on the maps home page; searches the map for car parks
+msgctxt "map"
+msgid "Parking"
+msgstr ""
+
 #. Amenity label: the business has its own parking (a lot or garage).
 msgctxt "maps_places"
 msgid "Parking"
@@ -15133,6 +15376,11 @@ msgstr "Peru"
 #. Heading of a group of memories in this category.
 msgctxt "Private Memory page of the Duck.ai settings"
 msgid "Pets"
+msgstr ""
+
+#. Place category on the maps home page; searches the map for pharmacies (drugstores)
+msgctxt "map"
+msgid "Pharmacies"
 msgstr ""
 
 msgid "Philippines"
@@ -15811,6 +16059,12 @@ msgctxt "Accessible label of the back arrow on a Duck.ai question card"
 msgid "Previous question"
 msgstr ""
 
+#. Screen-reader label for the left arrow button that shows the previous set of suggested chat prompt cards.
+msgctxt ""
+"Accessible label for the previous arrow button beside the suggestion cards"
+msgid "Previous suggestions"
+msgstr ""
+
 #. Accessibility label for the button that scrolls the rich caption tab row left to reveal earlier tabs.
 msgctxt "Rich caption tabbed snippet, horizontal tab scroll"
 msgid "Previous tabs"
@@ -15917,6 +16171,11 @@ msgstr "Politika privatnosti"
 #. Text used in other strings to link to the Privacy Policy content.
 msgctxt "Copy used to compose link in sentences"
 msgid "Privacy Policy"
+msgstr ""
+
+#. Link text inside the terms-of-service body copy. Opens the Duck.ai Privacy Policy and Terms of Service in a new tab.
+msgctxt "Link in the redesigned terms-of-service step on Duck.ai"
+msgid "Privacy Policy & Terms of Service"
 msgstr ""
 
 #. Text on link to the Privacy Policy & Terms of Service page.
@@ -17040,6 +17299,11 @@ msgid ""
 "is subject to our %sTerms of Service%s."
 msgstr ""
 
+#. Place category on the maps home page; searches the map for restaurants
+msgctxt "map"
+msgid "Restaurants"
+msgstr ""
+
 #. Label on the button for restoring all previous website data.
 msgctxt "new tab page"
 msgid "Restore all"
@@ -17763,6 +18027,12 @@ msgstr "Pretraži područje trenutne karte"
 msgid "Search DuckDuckGo"
 msgstr "Pretraži DuckDuckGo"
 
+#. Appears after a suggested search query under a Duck.ai chat response when the user hovers it, after a dash, e.g. 'Tapas spread for four people — Search DuckDuckGo'. Clicking the row runs that search on DuckDuckGo in a new tab.
+msgctxt ""
+"Shown beside a related search under a Duck.ai answer to say where it opens"
+msgid "Search DuckDuckGo"
+msgstr ""
+
 #. Subheading label for site filters
 msgctxt "Organic result context menu"
 msgid "Search Filter:"
@@ -17772,6 +18042,11 @@ msgstr ""
 msgctxt "vertical_map"
 msgid "Search Near My Location"
 msgstr "Pretraži blizu moje lokacije"
+
+#. Heading above place categories (Restaurants, Hotels...) on the maps home page. Each one searches the map around the user
+msgctxt "map"
+msgid "Search Nearby"
+msgstr ""
 
 #. Header above search settings.
 msgid "Search Options"
@@ -17843,6 +18118,11 @@ msgstr ""
 msgctxt "translations_module"
 msgid "Search languages"
 msgstr "Pronađi jezik"
+
+#. Placeholder in the search field of the maps home page (maps.duckduckgo.com)
+msgctxt "map"
+msgid "Search maps privately"
+msgstr ""
 
 #. A link to search results for a different search term. The placeholder value is the search term. For example: 'Search only for pizza?'
 msgid "Search only for %s?"
@@ -18007,6 +18287,11 @@ msgstr "Sedmice sezone"
 msgid "Second Opinion"
 msgstr ""
 
+#. First line of the highlight tooltip on the button under an AI answer that asks the same question to a different AI model, shown when the user activates the 'Get a second opinion' onboarding step.
+msgctxt "Product-tour tooltip title"
+msgid "Second opinion"
+msgstr ""
+
 #. Call to action that re-asks the same question to a different AI model so the user can compare answers.
 msgctxt "Tooltip for an action button"
 msgid "Second opinion"
@@ -18116,6 +18401,13 @@ msgstr ""
 #. A link to a page that provides the latest updates on DuckDuckGo products.
 msgctxt "SERP footer content"
 msgid "See What’s New"
+msgstr ""
+
+#. Shown once the share link has been created. %s is a link that opens Duck.ai Settings, labeled Settings.
+msgctxt ""
+"Share modal info bullet pointing to the shared-links list; %s is a link "
+"labeled Settings"
+msgid "See all of your shared chats in %s."
 msgstr ""
 
 #. Click "What is this?" - http://i.imgur.com/KhmRHth.png
@@ -18345,6 +18637,11 @@ msgctxt "Screenshot submenu item: pick a whole window or display to capture"
 msgid "Select Window or Display"
 msgstr ""
 
+#. Checkbox label above a list of web pages in an in-chat permission card in Duck.ai. Ticks every page that has no warning
+msgctxt "DuckChat link permission prompt"
+msgid "Select all"
+msgstr ""
+
 #. Bot challenge instructions
 msgctxt "Anomaly modal"
 msgid "Select all squares containing a duck:"
@@ -18353,6 +18650,11 @@ msgstr "Izaberite sve kvadrate s patkom:"
 #. Tells users which setting to change to enable location service. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Select an option to %sallow%s location access"
+msgstr ""
+
+#. Text under the title of the in-chat card that asks before the AI opens several web pages. Each page below it has a checkbox the user ticks to allow it
+msgctxt "DuckChat link permission prompt"
+msgid "Select only sites you recognize."
 msgstr ""
 
 #. Read by screen readers with the answer option the user has chosen on a clarifying question that allows only one answer. It is not visible; the option shows a check mark instead.
@@ -18434,6 +18736,11 @@ msgstr ""
 
 msgctxt "Feedback prompt"
 msgid "Send Feedback"
+msgstr ""
+
+#. Shown over the Duck.ai message box when a user needs to send a question long enough to get a second opinion from another AI model.
+msgctxt "Product-tour highlight tooltip"
+msgid "Send a text prompt with at least 3 words."
 msgstr ""
 
 #. Link to a feedback form.
@@ -18779,6 +19086,12 @@ msgctxt "Toast when shared chats are globally unavailable"
 msgid "Shared chats are currently unavailable."
 msgstr ""
 
+#. Shown after creating a share link. Explains who can read the stored encrypted copy of the chat.
+msgid ""
+"Shared chats are encrypted and stored on a secure DuckDuckGo server. Once "
+"encrypted, only you and the link recipient can read the shared chat."
+msgstr ""
+
 #. Error toast shown when opening shared chats is not available in the viewer's region.
 msgctxt "Toast when shared chats are regionally unavailable"
 msgid "Shared chats aren’t available in your region."
@@ -19031,6 +19344,11 @@ msgctxt "Tooltip for the chevron next to the model name of a Duck.ai answer"
 msgid "Show activity"
 msgstr ""
 
+#. Button under a long web address in an in-chat permission card in Duck.ai that shows the full address
+msgctxt "DuckChat link permission prompt"
+msgid "Show all"
+msgstr ""
+
 #. Screen-reader label for the button that expands the full list of a business's amenities.
 msgctxt "maps_places"
 msgid "Show all amenities"
@@ -19065,6 +19383,11 @@ msgstr ""
 msgctxt ""
 "Aria label for the inline citation button that opens a list of citations"
 msgid "Show citations"
+msgstr ""
+
+#. Button under a long web address in an in-chat permission card in Duck.ai that folds the address back to three lines
+msgctxt "DuckChat link permission prompt"
+msgid "Show less"
 msgstr ""
 
 #. Button that collapses the expanded list of hotel booking offers back to the ones displayed by default
@@ -19125,6 +19448,13 @@ msgstr ""
 #. Tooltip and screen-reader label for the tab on the edge of the expanded map's collapsed side panel, which opens the panel of places again.
 msgctxt "maps_places"
 msgid "Show sidebar"
+msgstr ""
+
+#. Accessible label for a button under a Duck.ai chat response. It shows the icons of the websites the answer used and opens a popover listing them.
+msgctxt ""
+"Aria label for the row of website icons under a Duck.ai answer that opens "
+"its list of sources"
+msgid "Show sources"
 msgstr ""
 
 #. Description of the settings row that controls the Duck.ai onboarding tips / getting-started checklist.
@@ -19689,6 +20019,11 @@ msgctxt "Stocks module"
 msgid "Source: Refinitiv"
 msgstr ""
 
+#. Accessible label for the popover listing the websites (title and domain) that a Duck.ai chat response used.
+msgctxt "Aria label for the list of websites a Duck.ai answer used"
+msgid "Sources"
+msgstr ""
+
 msgctxt "Sports module"
 msgid "South"
 msgstr "Jug"
@@ -19808,6 +20143,21 @@ msgstr ""
 #. Onboarding checklist item, the tour's opening step: highlights the Suggestions pill so the user sends their first prompt. Completed when a message is sent.
 msgctxt "Product-tour checklist item title"
 msgid "Start a new chat"
+msgstr ""
+
+#. Shown with a New Chat button when Duck.ai cannot offer a second opinion in the current chat.
+msgctxt "Product-tour highlight tooltip"
+msgid "Start a new chat to get a second opinion."
+msgstr ""
+
+#. Product tour tooltip above the New Chat button when the current conversation has no model picker.
+msgctxt "Product-tour highlight tooltip"
+msgid "Start a new chat to try a different model."
+msgstr ""
+
+#. Product tour tooltip above the New Chat button when the current conversation has no reasoning control.
+msgctxt "Product-tour highlight tooltip"
+msgid "Start a new chat to try reasoning."
 msgstr ""
 
 #. A prompt to start a new web search.
@@ -20087,6 +20437,13 @@ msgstr ""
 #. Prompt sent to the AI when the user taps the "Find me alternatives" page-suggestion chip.
 msgctxt "Page suggestion prompt"
 msgid "Suggest some alternatives to this product."
+msgstr ""
+
+#. Screen-reader label for the group of suggested chat prompts shown as cards below the empty-state Duck.ai chat input.
+msgctxt ""
+"Accessible name for the group of suggestion cards under the empty-state chat "
+"input"
+msgid "Suggestions"
 msgstr ""
 
 #. Label for suggested alternative search terms, when the user is suspected of having made a typo or entered a search term incorrectly.
@@ -20511,6 +20868,11 @@ msgctxt "Secondary button on the Sync & Backup intro screen"
 msgid "Sync With Another Device"
 msgstr ""
 
+#. Onboarding checklist item, the tour's last step: opens the Sync setup so the user can access chat history on their other devices. Checked off when the Sync setup or Sync settings dialog closes, whether or not the user turned Sync on, so it names the feature rather than claiming Sync is on. Keep it short: the sidebar row shows one line and truncates longer text.
+msgctxt "Product-tour checklist item title"
+msgid "Sync across devices"
+msgstr ""
+
 #. Title shown when sync service is temporarily unavailable.
 msgctxt "Sync unavailable modal title"
 msgid "Sync and Backup is temporarily unavailable"
@@ -20894,6 +21256,11 @@ msgstr ""
 msgid "The Gambia"
 msgstr ""
 
+#. Error message displayed when the total size of all attached files in a conversation exceeds the allowed limit. Placeholder is the combined size limit in megabytes. E.g. The added files exceed the total size limit of 5 MB.
+msgctxt "Error message when combined file size exceeds the limit"
+msgid "The added files exceed the total size limit of %s MB."
+msgstr ""
+
 #. Error message displayed when the total size of all attached files in a conversation exceeds the allowed limit. Placeholder is the combined size limit in megabytes. E.g. The attached files exceed the total size limit of 5 MB
 msgctxt "Error message when combined file size exceeds the limit"
 msgid "The attached files exceed the total size limit of %s MB"
@@ -20923,8 +21290,25 @@ msgid ""
 "you can access it."
 msgstr ""
 
+#. Error message for unsupported file type when multiple types are accepted. First placeholder is a comma-separated list of all accepted types except the last (e.g. PNG, JPG, WebP, GIF). Second placeholder is the last accepted type (e.g. PDF). Full example: The file type is not supported. Please add a PNG, JPG, WebP, GIF or PDF.
+msgctxt ""
+"Error message when an uploaded file type is not supported, with list ending "
+"in or"
+msgid "The file type is not supported. Please add a %s or %s."
+msgstr ""
+
+#. Error message displayed when the user tries to upload an unsupported file type and we know which types are accepted. Placeholder is a single accepted type. E.g. The file type is not supported. Please add a PDF.
+msgctxt "Error message when an uploaded file type is not supported"
+msgid "The file type is not supported. Please add a %s."
+msgstr ""
+
 #. Shown on the search results card for a small game made by DuckDuckGo, when the game did not download after the user pressed Play. The user can press Play again.
 msgid "The game did not load. Try again."
+msgstr ""
+
+#. Error message displayed when a file that the user tried to upload is not of a supported format
+msgctxt "Error message when an uploaded file is not the right format"
+msgid "The image type is not supported. Please add a JPG, PNG, WebP, or GIF."
 msgstr ""
 
 #. Description explaining that the AI model provider deletes all chat data within 30 days.
@@ -21125,6 +21509,10 @@ msgctxt "Error message when a saved chat cannot be found"
 msgid "This chat can't be recovered."
 msgstr ""
 
+#. Error in the Duck.ai share modal when a request to create a link to the entire chat is rejected.
+msgid "This chat can't be shared."
+msgstr ""
+
 #. Info bullet in the Duck.ai share modal explaining the original chat stays private. 'Duck.ai' is a brand name and should not be translated.
 msgctxt "Share modal info bullet about private original chat"
 msgid "This chat stays in Duck.ai and remains private to you."
@@ -21316,6 +21704,13 @@ msgid ""
 "model providers follow a limited data retention model."
 msgstr ""
 
+#. Error message displayed under the Duck.ai chat input when the user tries to add the current page, a browser tab or a linked page and its content can't be read, so nothing is added. The user can try adding it again.
+msgctxt ""
+"Error message when the content of a web page the user tried to add cannot be "
+"read"
+msgid "This page can't be read. Try adding it again."
+msgstr ""
+
 #. Info that page may refresh during update.
 msgctxt "duckai_migration"
 msgid "This page might refresh."
@@ -21342,6 +21737,14 @@ msgstr "Mjesto je predaleko"
 #. Title of modal shown when user submits a bot challenge after it expired
 msgctxt "Anomaly modal"
 msgid "This puzzle expired"
+msgstr ""
+
+#. Shown under an assistant answer where a permission prompt was (for example, to search the web or open a page) after the page was reloaded or the request ended before the user answered it.
+msgid "This request has expired. Ask again to continue."
+msgstr ""
+
+#. Error in the Duck.ai share modal when a request to create a link to a single AI response is rejected.
+msgid "This response can't be shared."
 msgstr ""
 
 #. First paragraph explaining what Sync & Backup does on the entry screen.
@@ -22004,6 +22407,12 @@ msgctxt "noresults"
 msgid "Try Again"
 msgstr ""
 
+#. Button below the heading that says Duck.ai is not supported in the user's country. It opens the DuckDuckGo search homepage, which still works in their country.
+msgctxt ""
+"Full-page notice in Duck.ai in countries where Duck.ai is not available"
+msgid "Try DuckDuckGo"
+msgstr ""
+
 #. Call-to-action button label on the VPN instant answer shown on the search results page. Starts a free trial of the DuckDuckGo VPN (part of the paid subscription). One of several CTAs rotated over time.
 msgctxt "DuckDuckGo VPN instant answer"
 msgid "Try Free"
@@ -22461,6 +22870,11 @@ msgstr "Isključi:"
 #. Tells users which setting to change to enable location service. Part of a list of instructions on how to enable location service.
 msgctxt "precise_user_location"
 msgid "Turn on %sPrecise Location%s for more accurate results"
+msgstr ""
+
+#. Short message shown when the user taps the Duck.ai Notifications setting while Chat History is off. Notifications need Chat History.
+msgctxt "Toast when Duck.ai notifications cannot be turned on"
+msgid "Turn on Chat History to use Duck.ai notifications"
 msgstr ""
 
 #. A headline letting the user choose between two video player options
@@ -23076,6 +23490,11 @@ msgctxt "Promotional CTA for PDF upload feature"
 msgid "Upload PDF"
 msgstr ""
 
+#. Short hint telling the user that choosing this suggestion lets them upload an image from their device and edit it with AI.
+msgctxt "Hint shown on the image-editing suggestion card"
+msgid "Upload and edit an image"
+msgstr ""
+
 #. Shown instead of 'Drop your file here' on phones, where files can't be dragged. %s is the list of accepted file types, '(zip or json)', shown in lighter text.
 msgctxt "Label of the file area in the chat import modal on small screens"
 msgid "Upload your file here %s"
@@ -23561,6 +23980,11 @@ msgctxt "Assistant response progress report"
 msgid "Waiting for the browser"
 msgstr ""
 
+#. Tooltip above the message box while the product tour waits to show a control on the current reply.
+msgctxt "Product-tour highlight tooltip"
+msgid "Waiting for the reply to finish…"
+msgstr ""
+
 msgid "Wales"
 msgstr "Vels"
 
@@ -23707,6 +24131,12 @@ msgid "We can use your anonymous%s location%s to show you nearby results."
 msgstr ""
 "Možemo koristiti Vašu anonimnu %s lokaciju%s za prikazivanje mjesnih "
 "rezultata."
+
+#. Error message displayed when one or more attached files are encrypted and cannot be read.
+msgctxt "Error message when at least one attached file is encrypted"
+msgid ""
+"We can't read the files added because at least one of them is encrypted."
+msgstr ""
 
 #. Error message displayed when one or more attached files are encrypted and cannot be read.
 msgctxt "Error message when at least one attached file is encrypted"
@@ -24517,6 +24947,12 @@ msgctxt ""
 msgid "When this report was made"
 msgstr ""
 
+#. Shown before the first successful share on this device using the flow that can run third-party safety checks.
+msgid ""
+"When you share a chat, we may run 3rd-party safety checks on its content "
+"before encrypting it. Identifying metadata is never shared."
+msgstr ""
+
 #. Text of a button that performs a search for the available streaming services that show a particular movie or tv show
 msgctxt "Movie/TV Show Title instant answer"
 msgid "Where To Watch"
@@ -25018,6 +25454,11 @@ msgctxt "Information about direct access to DuckDuckGo AI Chat"
 msgid "You can access DuckDuckGo AI Chat directly at %s."
 msgstr ""
 
+#. Error message displayed when the user tries to attach more text selections than are allowed. Placeholder is the maximum number of text selections. E.g. You can add up to 5 text selections.
+msgctxt "Error message when text selection count exceeds the limit"
+msgid "You can add up to %s text selections."
+msgstr ""
+
 #. Search Assist is a feature that generates answers to search queries based on relevant content found on the web. Placeholder are for markup, please ignore. Please do not translate Search Assist.
 msgctxt "duckassist"
 msgid ""
@@ -25109,6 +25550,32 @@ msgstr ""
 #. Text displayed in a popover informing existing users that the chat save limit has been increased to 100.
 msgctxt "Popover text notifying users of increased chat limit from 30 to 100"
 msgid "You can now save up to 100 chats on this device. Chat away!"
+msgstr ""
+
+#. Error message displayed when the user has attached more files than are allowed in a conversation. Placeholder is the maximum number of files. E.g. You can only add 3 files per conversation.
+msgctxt "Error message when file count exceeds conversation limit"
+msgid "You can only add %s files per conversation."
+msgstr ""
+
+#. Error message displayed when the user has select more images than are allowed to be uploaded. Placeholder is the number of images that are allowed. E.g. You can only add 3 images at a time.
+msgctxt "Error message when input exceeds image upload limit"
+msgid "You can only add %s images at a time."
+msgstr ""
+
+#. Error message displayed when the user has attached more images across the conversation than allowed. Placeholder is the maximum number of images. E.g. You can only add 5 images per conversation.
+msgctxt "Error message when total image count exceeds conversation limit"
+msgid "You can only add %s images per conversation."
+msgstr ""
+
+#. Error message displayed when the user has attached more open browser tabs than are allowed on a single prompt. Placeholder is the maximum number of tabs. E.g. You can only add 3 tabs at a time.
+msgctxt ""
+"Error message when the number of attached browser tabs exceeds the limit"
+msgid "You can only add %s tabs at a time."
+msgstr ""
+
+#. Error message displayed when the user has select more images than are allowed to be uploaded.
+msgctxt "Error message when input exceeds image upload limit"
+msgid "You can only add 1 image at a time."
 msgstr ""
 
 #. Error message displayed when the user has attached more files than are allowed in a conversation. Placeholder is the maximum number of files. E.g. You can only attach 3 files per conversation
