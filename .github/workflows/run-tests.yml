@@ -2,6 +2,11 @@ name: Run Tests
 
 on: pull_request
 
+# The test job installs the newest CPAN modules (cpanm --installdeps .),
+# so it runs with a read-only token.
+permissions:
+  contents: read
+
 jobs:
   run_tests:
     name: Run Tests
